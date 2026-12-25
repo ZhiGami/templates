@@ -1,0 +1,520 @@
+{
+ "abbreviations": {
+  "label": "缩略语",
+  "scope": "unspecified"
+ },
+ "about-author": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "abridged-edition": {
+  "scope": "review"
+ },
+ "abstract": {
+  "label": "摘要",
+  "scope": "unspecified"
+ },
+ "abstract-document": {
+  "scope": "review"
+ },
+ "abstract-en": {
+  "label": "英文摘要",
+  "scope": "unspecified"
+ },
+ "abstract-supplement": {
+  "scope": "review"
+ },
+ "abstract-zh": {
+  "label": "中文摘要",
+  "scope": "unspecified"
+ },
+ "achievements": {
+  "label": "成果",
+  "scope": "unspecified"
+ },
+ "acknowledgements": {
+  "label": "致谢",
+  "scope": "unspecified"
+ },
+ "acknowledgements-blind": {
+  "label": "致谢",
+  "scope": "blind"
+ },
+ "advisor-group": {
+  "scope": "review"
+ },
+ "advisor-opinion": {
+  "label": "导师意见",
+  "scope": "unspecified"
+ },
+ "advisory-comments": {
+  "scope": "review"
+ },
+ "ai-declaration": {
+  "label": "AI 使用声明",
+  "scope": "unspecified"
+ },
+ "ai-disclosure": {
+  "label": "AI 使用声明",
+  "scope": "unspecified"
+ },
+ "ai-disclosure-blind": {
+  "label": "AI 使用声明",
+  "scope": "blind"
+ },
+ "appendix": {
+  "label": "附录",
+  "scope": "unspecified"
+ },
+ "appendix-b": {
+  "label": "附录 B",
+  "scope": "unspecified"
+ },
+ "appendix-c": {
+  "label": "附录 C",
+  "scope": "unspecified"
+ },
+ "appendix-d": {
+  "label": "附录 D",
+  "scope": "unspecified"
+ },
+ "appendix-landscape": {
+  "scope": "review"
+ },
+ "artwork": {
+  "label": "作品",
+  "scope": "unspecified"
+ },
+ "artwork-blind": {
+  "label": "作品",
+  "scope": "blind"
+ },
+ "assignment": {
+  "label": "任务书",
+  "scope": "unspecified"
+ },
+ "assignment-materials": {
+  "scope": "review"
+ },
+ "assignment-note": {
+  "scope": "review"
+ },
+ "assignment-plan": {
+  "scope": "review"
+ },
+ "assignment-purpose": {
+  "scope": "review"
+ },
+ "assignment-references": {
+  "scope": "review"
+ },
+ "assignment-resources": {
+  "scope": "review"
+ },
+ "assignment-schedule": {
+  "scope": "review"
+ },
+ "assignment-scope": {
+  "scope": "review"
+ },
+ "author-bio": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "authorisation": {
+  "label": "使用授权",
+  "scope": "unspecified"
+ },
+ "authorization": {
+  "label": "使用授权",
+  "scope": "unspecified"
+ },
+ "back-cover": {
+  "label": "封底",
+  "scope": "unspecified"
+ },
+ "bibliography": {
+  "label": "参考文献",
+  "scope": "unspecified"
+ },
+ "biography": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "body": {
+  "label": "正文",
+  "scope": "unspecified"
+ },
+ "committee": {
+  "label": "答辩委员会",
+  "scope": "unspecified"
+ },
+ "committee-opinion": {
+  "scope": "review"
+ },
+ "conclusion": {
+  "label": "结论",
+  "scope": "unspecified"
+ },
+ "conclusions": {
+  "label": "结论",
+  "scope": "unspecified"
+ },
+ "copyright": {
+  "label": "版权",
+  "scope": "unspecified"
+ },
+ "cover": {
+  "scope": "review"
+ },
+ "cv": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "declaration": {
+  "label": "独立声明",
+  "scope": "unspecified"
+ },
+ "dedication": {
+  "label": "献词",
+  "scope": "unspecified"
+ },
+ "defense-committee-opinion": {
+  "scope": "review"
+ },
+ "defense-decision": {
+  "label": "答辩决议",
+  "scope": "unspecified"
+ },
+ "defense-group-comments": {
+  "scope": "review"
+ },
+ "design-description": {
+  "scope": "review"
+ },
+ "design-summary": {
+  "scope": "review"
+ },
+ "discussion": {
+  "scope": "review"
+ },
+ "editorial-assistance": {
+  "scope": "review"
+ },
+ "end-notes": {
+  "label": "尾注",
+  "scope": "unspecified"
+ },
+ "endnotes": {
+  "label": "尾注",
+  "scope": "unspecified"
+ },
+ "epigraph": {
+  "scope": "review"
+ },
+ "errata": {
+  "label": "勘误",
+  "scope": "unspecified"
+ },
+ "evaluation": {
+  "label": "评价表",
+  "scope": "unspecified"
+ },
+ "examined-supplement": {
+  "scope": "review"
+ },
+ "extended-abstract": {
+  "label": "长摘要",
+  "scope": "unspecified"
+ },
+ "extended-abstract-en": {
+  "label": "英文长摘要",
+  "scope": "unspecified"
+ },
+ "fields-of-study": {
+  "scope": "review"
+ },
+ "figures": {
+  "label": "插图清单",
+  "scope": "unspecified"
+ },
+ "foreign-article": {
+  "label": "外文原文",
+  "scope": "unspecified"
+ },
+ "foreword": {
+  "label": "序言",
+  "scope": "unspecified"
+ },
+ "funding": {
+  "label": "资助",
+  "scope": "unspecified"
+ },
+ "glossary": {
+  "label": "术语表",
+  "scope": "unspecified"
+ },
+ "illustration-list": {
+  "label": "插图清单",
+  "scope": "unspecified"
+ },
+ "illustrations": {
+  "label": "插图清单",
+  "scope": "unspecified"
+ },
+ "index": {
+  "label": "索引",
+  "scope": "unspecified"
+ },
+ "innovations": {
+  "label": "创新点",
+  "scope": "unspecified"
+ },
+ "integrity": {
+  "label": "诚信声明",
+  "scope": "unspecified"
+ },
+ "integrity-review": {
+  "scope": "review"
+ },
+ "introduction": {
+  "label": "引言",
+  "scope": "unspecified"
+ },
+ "japanese-main-title": {
+  "scope": "review"
+ },
+ "landscape": {
+  "label": "横版页",
+  "scope": "unspecified"
+ },
+ "literature-review": {
+  "label": "文献综述",
+  "scope": "unspecified"
+ },
+ "methods": {
+  "scope": "review"
+ },
+ "notation": {
+  "label": "符号表",
+  "scope": "unspecified"
+ },
+ "notes": {
+  "label": "注释",
+  "scope": "unspecified"
+ },
+ "opening-report": {
+  "label": "开题报告",
+  "scope": "unspecified"
+ },
+ "outline": {
+  "label": "目录",
+  "scope": "unspecified"
+ },
+ "parallel-translation": {
+  "label": "译文",
+  "scope": "unspecified"
+ },
+ "partner-logo": {
+  "scope": "review"
+ },
+ "plain-word-summary": {
+  "scope": "review"
+ },
+ "postscript": {
+  "label": "后记",
+  "scope": "unspecified"
+ },
+ "practice": {
+  "scope": "review"
+ },
+ "preface": {
+  "label": "序言",
+  "scope": "unspecified"
+ },
+ "print-cover": {
+  "scope": "review"
+ },
+ "private-supplements": {
+  "scope": "review"
+ },
+ "projects": {
+  "scope": "review"
+ },
+ "proposal-conditions": {
+  "scope": "review"
+ },
+ "proposal-content": {
+  "scope": "review"
+ },
+ "proposal-context": {
+  "scope": "review"
+ },
+ "proposal-goal": {
+  "scope": "review"
+ },
+ "proposal-plan": {
+  "scope": "review"
+ },
+ "publications": {
+  "label": "成果",
+  "scope": "unspecified"
+ },
+ "publications-blind": {
+  "label": "成果",
+  "scope": "blind"
+ },
+ "recommendations": {
+  "scope": "review"
+ },
+ "reference-thesis": {
+  "scope": "review"
+ },
+ "research-outputs": {
+  "label": "成果",
+  "scope": "unspecified"
+ },
+ "research-outputs-blind": {
+  "label": "成果",
+  "scope": "blind"
+ },
+ "research-proposal": {
+  "label": "开题报告",
+  "scope": "unspecified"
+ },
+ "research-publications": {
+  "label": "成果",
+  "scope": "unspecified"
+ },
+ "resolution": {
+  "label": "答辩决议",
+  "scope": "unspecified"
+ },
+ "results": {
+  "scope": "review"
+ },
+ "resume": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "review": {
+  "label": "文献综述",
+  "scope": "unspecified"
+ },
+ "review-adviser": {
+  "scope": "review"
+ },
+ "review-bibliography": {
+  "label": "综述文献",
+  "scope": "unspecified"
+ },
+ "review-comments": {
+  "scope": "review"
+ },
+ "review-committee": {
+  "scope": "review"
+ },
+ "review-reader": {
+  "scope": "review"
+ },
+ "review-references": {
+  "label": "综述文献",
+  "scope": "unspecified"
+ },
+ "signature": {
+  "label": "签字页",
+  "scope": "unspecified"
+ },
+ "spine": {
+  "label": "书脊",
+  "scope": "unspecified"
+ },
+ "spine-only": {
+  "label": "书脊",
+  "scope": "unspecified"
+ },
+ "student-works": {
+  "scope": "review"
+ },
+ "supervisor-comments": {
+  "label": "导师意见",
+  "scope": "unspecified"
+ },
+ "supervisor-report": {
+  "label": "导师意见",
+  "scope": "unspecified"
+ },
+ "supervisor-review": {
+  "label": "导师意见",
+  "scope": "unspecified"
+ },
+ "supplemental-files": {
+  "scope": "review"
+ },
+ "symbols": {
+  "label": "符号表",
+  "scope": "unspecified"
+ },
+ "tables": {
+  "label": "表格清单",
+  "scope": "unspecified"
+ },
+ "task-goals": {
+  "scope": "review"
+ },
+ "task-sheet": {
+  "label": "任务书",
+  "scope": "unspecified"
+ },
+ "task-work": {
+  "scope": "review"
+ },
+ "term-index": {
+  "label": "索引",
+  "scope": "unspecified"
+ },
+ "timeline": {
+  "scope": "review"
+ },
+ "title-page": {
+  "label": "题名页",
+  "scope": "unspecified"
+ },
+ "title-page-en": {
+  "label": "英文题名页",
+  "scope": "unspecified"
+ },
+ "toc": {
+  "label": "目录",
+  "scope": "unspecified"
+ },
+ "translation": {
+  "label": "译文",
+  "scope": "unspecified"
+ },
+ "unsigned-declaration": {
+  "scope": "review"
+ },
+ "vita": {
+  "label": "简历",
+  "scope": "unspecified"
+ },
+ "vita-awards": {
+  "scope": "review"
+ },
+ "vita-degrees": {
+  "scope": "review"
+ },
+ "vita-experience": {
+  "scope": "review"
+ },
+ "vita-interests": {
+  "scope": "review"
+ },
+ "vita-schools": {
+  "scope": "review"
+ },
+ "work-introduction": {
+  "scope": "review"
+ }
+}

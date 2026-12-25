@@ -110,6 +110,7 @@
   "starter": {
    "abstract": true,
    "english": false,
+   "opening": "inline",
    "bibliographySize": 10.5,
    "entrySpacing": 3.5,
    "university": "安徽师范大学"
@@ -390,7 +391,7 @@
   "starter": {
    "running": {
     "odd": "安徽大学硕士学位论文",
-    "even": "{chapter}"
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 9,
@@ -444,9 +445,7 @@
    }
   },
   "citationStyle": "cn-8f69049a874d",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "ahu-undergraduate-thesis",
@@ -705,6 +704,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -810,10 +810,25 @@
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 6,
+   "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "cohort",
+    "major"
+   ],
    "university": "安阳学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -838,11 +853,27 @@
     "caption": {
      "size": 12
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "安阳学院毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -871,10 +902,25 @@
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 6,
+   "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "cohort",
+    "major"
+   ],
    "university": "安阳学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -903,11 +949,27 @@
     "caption": {
      "size": 12
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "安阳学院毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -930,10 +992,20 @@
    "englishSchool": "University of California, Berkeley",
    "footnoteSize": 10,
    "contentsDepth": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "major"
+   ],
    "university": "加州大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -996,8 +1068,9 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -1038,11 +1111,26 @@
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 2,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京外国语大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -1302,12 +1390,31 @@
    "contentsDepth": 3,
    "entrySpacing": 11.5,
    "contentsTitle": "目次",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京理工大学",
    "schoolCode": "10007",
    "contentsIndent": 21
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "withEnglish": 5,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -1618,12 +1725,26 @@
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京林业大学",
    "schoolCode": "10022",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -1665,7 +1786,9 @@
    }
   },
   "citationStyle": "cn-b8594db3e16f",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "bjtu-graduate-thesis",
@@ -1693,16 +1816,36 @@
    "statement_pdf"
   ],
   "starter": {
+   "running": {
+    "odd": "北京交通大学硕士学位论文 {number} {chapter}",
+    "even": "北京交通大学硕士学位论文 {number} {chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京交通大学",
    "schoolCode": "10004",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "romanStart": 2,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -1725,7 +1868,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -1935,19 +2078,37 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 4,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京师范大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -1974,9 +2135,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "bnu-regular-undergraduate-thesis",
@@ -2068,8 +2227,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    },
    "bibliographySize": 10,
    "footnoteSize": 9,
@@ -2118,7 +2277,6 @@
   },
   "citationStyle": "cn-7714-2015-bilingual",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -2263,6 +2421,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -2393,7 +2552,7 @@
   "starter": {
    "running": {
     "odd": "北京航空航天大学博士学位论文",
-    "even": "{chapter}"
+    "even": "第{cnNumber}章　{chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -2453,9 +2612,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "bucm-humanities-academic-thesis",
@@ -2571,6 +2728,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -2999,7 +3157,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "北京邮电大学硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -3007,11 +3165,29 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京邮电大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "withEnglish": 8,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -3041,9 +3217,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "bvca-vocational-graduation-thesis",
@@ -3148,6 +3322,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -3599,6 +3774,7 @@
    "englishSchool": "Changzhou University",
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -3640,11 +3816,27 @@
     "heading3": {
      "after": 9
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科生毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-81591eee1581",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -3674,10 +3866,22 @@
    "english": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "常州大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -3734,6 +3938,7 @@
    "english": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -3777,11 +3982,27 @@
     "heading3": {
      "after": 9
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科生毕业设计（论文）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-e54ad18d4732",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -3815,6 +4036,7 @@
    "english": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -3859,11 +4081,27 @@
     "heading3": {
      "after": 9
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-4adda44dafd0",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -3997,6 +4235,7 @@
    "bibliographySize": 12,
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -4027,12 +4266,27 @@
       "value": 18
      }
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科生毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cczu-regular-masters",
@@ -4151,6 +4405,7 @@
    "english": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -4181,11 +4436,27 @@
       "value": 18
      }
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科生毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-81591eee1581",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -4219,6 +4490,7 @@
    "english": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -4263,11 +4535,27 @@
     "heading3": {
      "after": 9
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "常州大学本科毕业论文（设计）",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-4adda44dafd0",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -4356,7 +4644,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "成都理工大学硕士学位论文"
    },
    "footnoteSize": 9,
@@ -4408,9 +4696,7 @@
    }
   },
   "citationStyle": "cn-b879624b2661",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "cdut-geophysics-undergraduate-thesis",
@@ -4446,6 +4732,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "地球物理学院本科毕业生学士学位论文"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
@@ -4491,7 +4781,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
    "存在动态页面设置"
   ]
  },
@@ -4535,7 +4824,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "长安大学硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -4587,9 +4876,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "chd-undergraduate-thesis",
@@ -4618,7 +4905,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "长安大学本科毕业设计（论文）"
    },
    "bibliographySize": 10.5,
@@ -4676,9 +4963,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "cidp-undergraduate-thesis",
@@ -4814,11 +5099,27 @@
    "contentsDepth": 3,
    "entrySpacing": 8.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "adviser",
+    "date",
+    "rank",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国计量大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -4890,10 +5191,26 @@
    "entrySpacing": 3,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国计量大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -4941,7 +5258,9 @@
    }
   },
   "citationStyle": "cn-8f69049a874d",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "cmu-csd-phd-thesis",
@@ -4972,10 +5291,19 @@
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 6.45,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "卡内基梅隆大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5039,10 +5367,21 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 8,
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "卡内基梅隆大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "romanStart": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5260,10 +5599,24 @@
    "language": "en",
    "englishSchool": "Colorado School of Mines",
    "bibliographySize": 12,
+   "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "adviser",
+    "major"
+   ],
    "university": "科罗拉多矿业学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "romanStart": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5305,11 +5658,20 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 12,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "哥伦比亚大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5348,11 +5710,20 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 24,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "康奈尔大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5414,12 +5785,28 @@
    "footnoteSize": 9,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国药科大学",
    "schoolCode": "10316",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -5486,6 +5873,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -5568,17 +5956,32 @@
   ],
   "starter": {
    "running": {
-    "odd": "重庆大学硕士学位论文{chapter}",
-    "even": "重庆大学硕士学位论文{chapter}"
+    "odd": "重庆大学硕士学位论文 {number} {chapter}",
+    "even": "重庆大学硕士学位论文 {number} {chapter}"
    },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 9.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "重庆大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "withEnglish": 2,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -5604,7 +6007,6 @@
   },
   "citationStyle": "cn-5fb7a06fb92d",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -5719,21 +6121,42 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "重庆大学本科学生毕业论文（设计）"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 6.5,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "重庆大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {},
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -5765,7 +6188,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "重庆邮电大学硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -5773,10 +6196,26 @@
    "contentsDepth": 3,
    "entrySpacing": 9.5,
    "frontRoman": "upperRoman",
-   "university": "Chongqing University of Posts and Telecommunications"
+   "university": "Chongqing University of Posts and Telecommunications",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ]
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -5798,7 +6237,7 @@
   },
   "citationStyle": "cn-995e7e32abde",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -5832,7 +6271,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "重庆邮电大学本科毕业设计（论文）"
    },
    "bibliographySize": 10.5,
@@ -5887,9 +6326,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "cqut-masters-thesis",
@@ -5935,6 +6372,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{number}.{chapter}",
+    "even": "重庆理工大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
@@ -5983,9 +6424,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cqut-undergraduate-thesis",
@@ -6123,8 +6562,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "中南大学硕士学位论文 {chapter}",
-    "even": "中南大学硕士学位论文 {chapter}"
+    "odd": "中南大学硕士学位论文 第 {number} 章 {chapter}",
+    "even": "中南大学硕士学位论文 第 {number} 章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
@@ -6170,9 +6609,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "csust-professional-masters-thesis",
@@ -6215,7 +6652,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -6261,9 +6698,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "csust-undergraduate-thesis",
@@ -6532,11 +6967,25 @@
    "footnoteSize": 10.5,
    "contentsDepth": 2,
    "entrySpacing": 10,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "中央财经大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -6575,7 +7024,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "cug-wuhan-undergraduate-thesis",
@@ -6603,6 +7054,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
    "bibliographySize": 12,
    "entrySpacing": 8,
    "coverKeys": [
@@ -6644,12 +7096,19 @@
      "before": 20,
      "after": 20
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "动态或图文页眉"
   ]
  },
  {
@@ -6676,6 +7135,10 @@
    "spine"
   ],
   "starter": {
+   "running": {
+    "odd": "中国地质大学（北京）硕士学位论文",
+    "even": "{number} {chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -6735,9 +7198,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cugb-professional-master-thesis",
@@ -6763,6 +7224,10 @@
    "spine"
   ],
   "starter": {
+   "running": {
+    "odd": "中国地质大学（北京）工程硕士学位论文",
+    "even": "{number} {chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -6815,9 +7280,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cuhk-graduate-thesis",
@@ -6893,19 +7356,33 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "{number} {chapter}",
     "even": "工商管理硕士专业学位论文"
    },
    "bibliographySize": 10.5,
    "contentsDepth": 2,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国矿业大学",
    "schoolCode": "10290",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -6929,7 +7406,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -6950,8 +7427,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "{number} {chapter}",
+    "even": "{number} {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -6994,9 +7471,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "cup-beijing-continuing-undergraduate-thesis",
@@ -7141,6 +7616,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -7378,10 +7854,22 @@
    "contentsDepth": 6,
    "entrySpacing": 10,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "adviser",
+    "major"
+   ],
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -7813,11 +8301,22 @@
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "date"
+   ],
    "university": "大连海事大学",
    "contentsIndent": 18
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -7955,10 +8454,24 @@
    "footnoteSize": 10.5,
    "contentsDepth": 2,
    "entrySpacing": 10,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "graduationYear",
+    "major"
+   ],
    "university": "东北财经大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -8100,10 +8613,12 @@
    "spine_width_mm"
   ],
   "starter": {
+   "evenFooter": "left",
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 2,
    "entrySpacing": 6,
+   "frontRoman": "upperRoman",
    "bodyHeader": true,
    "coverKeys": [
     "title",
@@ -8124,7 +8639,7 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 2,
+   "front": 3,
    "end": 0,
    "variants": [
     "standard"
@@ -8169,14 +8684,16 @@
        "width": 0,
        "color": "000000"
       }
+     },
+     "footer": {
+      "center": "",
+      "right": "{page}"
      }
     }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "ecnu-ecology-undergraduate-2027",
@@ -8229,6 +8746,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -8315,11 +8833,24 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major"
+   ],
    "university": "华东政法大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -8354,7 +8885,9 @@
    }
   },
   "citationStyle": "chicago-notes-bibliography",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "ecust-graduate-thesis",
@@ -8558,7 +9091,7 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
    "variants": [
     "standard"
@@ -8594,6 +9127,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -8634,11 +9168,21 @@
    "englishSchool": "ETH Zurich",
    "footnoteSize": 9,
    "contentsDepth": 3,
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "苏黎世联邦理工学院",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -8701,6 +9245,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -9021,11 +9566,27 @@
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "entrySpacing": 0,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "福建师范大学",
    "contentsIndent": 11
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -9046,7 +9607,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页脚"
+   "动态或图文页脚",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -9158,10 +9720,21 @@
    "english": true,
    "footnoteSize": 7.5,
    "contentsDepth": 3,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser"
+   ],
    "university": "复旦大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -9251,6 +9824,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -9415,6 +9989,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -9672,6 +10247,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{title}",
+    "even": "福州大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "entrySpacing": 7,
@@ -9713,9 +10292,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "gcc-continuing-education-undergraduate-thesis",
@@ -9852,10 +10429,26 @@
    "contentsDepth": 3,
    "entrySpacing": 11.4,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major"
+   ],
    "university": "广东茂名农林科技职业学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -10237,8 +10830,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 12,
    "frontRoman": "upperRoman",
@@ -10270,9 +10863,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "gxust-regular-undergraduate-thesis",
@@ -10563,10 +11154,22 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 3,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "major"
+   ],
    "university": "贵州轻工职业技术学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -10631,6 +11234,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -10696,14 +11300,37 @@
    "spine"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "海南大学硕士学位论文",
+    "even": "{number} {chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "海南大学",
    "schoolCode": "10589"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -10729,12 +11356,19 @@
      "before": 12,
      "after": 12
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -10933,6 +11567,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -11030,6 +11665,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -11134,6 +11770,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -11736,11 +12373,27 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 3,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "河北师范大学",
    "contentsIndent": 11
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -11759,7 +12412,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "hebut-graduate-thesis",
@@ -12026,6 +12681,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 2.6,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -12075,11 +12731,27 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "河北工业大学毕业论文",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-ce61fe2d48f3",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -12374,7 +13046,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "合肥工业大学硕士学位论文"
    },
    "bibliographySize": 12,
@@ -12432,9 +13104,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "hfut-undergraduate-thesis",
@@ -12561,11 +13231,24 @@
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 7,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "合肥大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -12681,18 +13364,35 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "河海大学硕士学位论文"
    },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 6,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "河海大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -12722,9 +13422,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "hhu-undergraduate-stem",
@@ -12862,11 +13560,27 @@
    "entrySpacing": 5.4,
    "contentsSize": 12,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "哈尔滨工业大学",
    "schoolCode": "10213"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -12936,11 +13650,27 @@
    "contentsDepth": 3,
    "entrySpacing": 5.4,
    "contentsSize": 12,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "哈尔滨工业大学",
    "schoolCode": "10213"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -13013,11 +13743,27 @@
    "entrySpacing": 5.4,
    "contentsSize": 12,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "哈尔滨工业大学",
    "schoolCode": "10213"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -13087,11 +13833,27 @@
    "contentsDepth": 3,
    "entrySpacing": 5.4,
    "contentsSize": 12,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "哈尔滨工业大学",
    "schoolCode": "10213"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -13135,6 +13897,7 @@
    "language": "en",
    "englishDegree": "master",
    "englishSchool": "The University of Hong Kong",
+   "opening": "abstract",
    "contentsDepth": 3,
    "contentsTitle": "Table of Contents",
    "university": "香港大学"
@@ -13174,6 +13937,7 @@
   "starter": {
    "language": "en",
    "englishSchool": "The University of Hong Kong",
+   "opening": "abstract",
    "contentsDepth": 4,
    "contentsTitle": "Table of Contents",
    "university": "香港大学"
@@ -13319,6 +14083,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -13487,6 +14252,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -13701,6 +14467,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -13720,8 +14487,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "动态或图文页眉"
   ]
  },
  {
@@ -13789,6 +14555,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -13801,8 +14568,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "动态或图文页眉"
   ]
  },
  {
@@ -13841,11 +14607,26 @@
    "contentsDepth": 4,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "湖南大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -13898,6 +14679,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
    "bodyHeader": true,
    "coverKeys": [
     "title",
@@ -13915,6 +14697,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -14168,11 +14951,27 @@
    "contentsDepth": 3,
    "entrySpacing": 8.5,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "哈尔滨工程大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -14236,7 +15035,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "哈尔滨工程大学高等学历继续教育本科生毕业论文"
    },
    "bibliographySize": 12,
@@ -14279,7 +15078,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -14305,6 +15103,10 @@
    "print_spine"
   ],
   "starter": {
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "哈尔滨工程大学本科生毕业论文"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "entrySpacing": 1.2,
@@ -14346,7 +15148,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
    "存在动态页面设置"
   ]
  },
@@ -14397,8 +15198,9 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 2,
+   "front": 3,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -14454,11 +15256,24 @@
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 3,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "哈尔滨理工大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {},
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
@@ -14592,10 +15407,27 @@
    "english": true,
    "language": "en",
    "englishSchool": "Henan Normal University",
+   "frontRoman": "upperRoman",
+   "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "河南师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -14618,13 +15450,27 @@
     "heading3": {
      "before": 4
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "河南师范大学本科毕业论文",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "htu-english-linguistics-undergraduate-thesis",
@@ -15320,10 +16166,24 @@
    "footnoteSize": 10.5,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "湖南师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -15386,10 +16246,24 @@
    "footnoteSize": 10.5,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "湖南师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -15465,12 +16339,29 @@
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "华中科技大学",
    "schoolCode": "10487",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -15489,7 +16380,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -15532,6 +16424,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -15747,6 +16640,7 @@
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -15793,12 +16687,27 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "硕士学位论文 {title}",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "hzau-undergraduate-thesis",
@@ -15846,6 +16755,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{title}",
+    "even": "华中农业大学学士学位论文"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
@@ -15866,8 +16779,9 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 2,
+   "front": 3,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -15898,7 +16812,6 @@
   },
   "citationStyle": "cn-d4fd74c57111",
   "review": [
-   "动态或图文页眉",
    "存在动态页面设置"
   ]
  },
@@ -16147,6 +17060,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -16208,11 +17122,21 @@
    "englishSchool": "University of Illinois Urbana-Champaign",
    "footnoteSize": 10,
    "contentsDepth": 2,
+   "coverKeys": [
+    "title",
+    "author",
+    "major"
+   ],
    "university": "伊利诺伊大学",
    "contentsIndent": 14
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -16555,10 +17479,24 @@
    "contentsDepth": 2,
    "entrySpacing": 11.4,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "cohort",
+    "major"
+   ],
    "university": "九江学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -16588,7 +17526,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "jlau-graduate-thesis",
@@ -16705,6 +17645,10 @@
    "original_scan"
   ],
   "starter": {
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
+   },
    "bibliographySize": 10.5,
    "contentsDepth": 4,
    "entrySpacing": 5.5,
@@ -16769,9 +17713,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "jnu-graduate-thesis",
@@ -16899,11 +17841,24 @@
    "contentsDepth": 4,
    "entrySpacing": 0,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "暨南大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -16950,14 +17905,16 @@
        "width": 0,
        "color": "000000"
       }
+     },
+     "footer": {
+      "center": "",
+      "right": "{page}"
      }
     }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "jnu-undergraduate-course-paper",
@@ -17155,11 +18112,28 @@
    "contentsDepth": 3,
    "entrySpacing": 6,
    "contentsSize": 12,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "江苏大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "withEnglish": 2,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -17241,10 +18215,27 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "江苏科技大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -17253,12 +18244,18 @@
       "value": 20
      }
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "－ {page} －"
+     }
+    }
    }
   },
   "citationStyle": "cn-atomic-energy",
   "review": [
    "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -17391,8 +18388,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -17445,9 +18442,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "jxufe-ce-engineering-undergraduate-thesis",
@@ -17474,6 +18469,8 @@
    "english": true,
    "bibliographySize": 10.5,
    "entrySpacing": 7.5,
+   "frontRoman": "upperRoman",
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -17514,13 +18511,27 @@
      "before": 10,
      "after": 0
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "江西财经大学高等学历继续教育本科毕业论文",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "jxufe-master-thesis",
@@ -17565,6 +18576,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -17822,6 +18834,7 @@
    "english": true,
    "bibliographySize": 12,
    "contentsDepth": 3,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -17871,7 +18884,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "kcl-informatics-phd-thesis",
@@ -18137,7 +19152,7 @@
    "english": true,
    "running": {
     "odd": "昆明理工大学硕士学位论文",
-    "even": "{chapter}"
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
@@ -18190,9 +19205,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "kmust-science-engineering-graduate-thesis",
@@ -18226,12 +19239,28 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "昆明理工大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "major"
+   ],
    "university": "昆明理工大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -18265,10 +19294,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "kyoto-biostudies-doctoral",
@@ -18282,11 +19308,21 @@
    "footnoteSize": 9,
    "contentsDepth": 2,
    "entrySpacing": 6,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "京都大学",
    "contentsIndent": 14
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -18783,15 +19819,35 @@
    "single_side"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "辽宁大学博士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 6,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "辽宁大学",
    "schoolCode": "10140"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -18811,12 +19867,19 @@
     "caption": {
      "size": 12
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "cn-8f69049a874d",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -19014,10 +20077,22 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 8,
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "wordCount"
+   ],
    "university": "曼彻斯特大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -19052,11 +20127,21 @@
    "englishSchool": "University of Michigan",
    "contentsDepth": 6,
    "entrySpacing": 12,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "密歇根大学",
    "contentsIndent": 16
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -19104,11 +20189,21 @@
    "englishSchool": "University of Michigan",
    "contentsDepth": 6,
    "entrySpacing": 12,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "密歇根大学",
    "contentsIndent": 16
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -19158,10 +20253,20 @@
    "englishSchool": "Massachusetts Institute of Technology",
    "footnoteSize": 10,
    "contentsDepth": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "麻省理工学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -19203,10 +20308,19 @@
    "englishSchool": "Monash University",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "莫纳什大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -19225,7 +20339,8 @@
   },
   "citationStyle": "apa",
   "review": [
-   "动态或图文页脚"
+   "动态或图文页脚",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -19264,9 +20379,15 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "{chapter}",
+    "even": "绵阳师范学院硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 7,
+   "frontRoman": "lowerRoman",
    "coverKeys": [
     "title",
     "author",
@@ -19309,12 +20430,18 @@
      "before": 7,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -19340,8 +20467,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
@@ -19363,7 +20490,7 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
    "variants": [
     "standard"
@@ -19398,9 +20525,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "nankai-graduate-thesis",
@@ -19540,7 +20665,7 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
    "variants": [
     "standard"
@@ -19628,7 +20753,7 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
    "variants": [
     "standard"
@@ -19733,6 +20858,7 @@
    "mode": "measured",
    "front": 4,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -19889,18 +21015,35 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "华北电力大学博士学位论文"
    },
    "footnoteSize": 9,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "华北电力大学",
    "schoolCode": "10054",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -19931,9 +21074,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "ncepu-international-doctoral-thesis",
@@ -19970,18 +21111,33 @@
    "englishDegree": "doctoral",
    "englishSchool": "North China Electric Power University",
    "running": {
-    "odd": "{chapter}",
+    "odd": "Chapter {number} {chapter}",
     "even": "Doctoral Dissertation of North China Electric Power University"
    },
    "footnoteSize": 9,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "华北电力大学",
    "schoolCode": "10054",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -20012,9 +21168,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "ncepu-masters-thesis",
@@ -20049,12 +21203,29 @@
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "华北电力大学",
    "schoolCode": "10054",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -20301,8 +21472,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    },
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
@@ -20328,7 +21499,6 @@
   "design": {},
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -20937,10 +22107,24 @@
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "东北师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -20991,7 +22175,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "nenu-natural-sciences-graduate-thesis",
@@ -21146,10 +22332,24 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "东北师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -21187,7 +22387,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -21291,11 +22492,27 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "东北大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -21364,11 +22581,28 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "东北大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -21397,12 +22631,18 @@
      "before": 7,
      "after": 7
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "－{page}－"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "动态或图文页眉"
   ]
  },
  {
@@ -21449,6 +22689,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -21525,10 +22766,16 @@
    "spine"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "lowerRoman",
    "coverKeys": [
     "title",
     "author",
@@ -21547,6 +22794,7 @@
    "mode": "measured",
    "front": 6,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -21579,13 +22827,18 @@
      "before": 6,
      "after": 8
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "njau-natural-graduate-thesis",
@@ -21616,10 +22869,16 @@
    "spine"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "lowerRoman",
    "coverKeys": [
     "title",
     "author",
@@ -21638,6 +22897,7 @@
    "mode": "measured",
    "front": 6,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -21670,13 +22930,18 @@
      "before": 6,
      "after": 8
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "njau-regular-undergraduate-thesis",
@@ -21852,7 +23117,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "njfu-undergraduate-thesis",
@@ -21994,6 +23261,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -22069,6 +23337,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -22132,8 +23401,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 9,
@@ -22184,9 +23453,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "njnu-undergraduate-stem-thesis",
@@ -22202,8 +23469,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 9,
@@ -22252,9 +23519,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "njtech-english-undergraduate-thesis-2027",
@@ -22285,7 +23550,7 @@
    "englishSchool": "Nanjing Tech University",
    "running": {
     "odd": "南京工业大学本科生毕业设计（论文）",
-    "even": "{chapter}"
+    "even": "Chapter {number} {chapter}"
    },
    "bibliographySize": 12,
    "contentsDepth": 3,
@@ -22305,6 +23570,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -22346,9 +23612,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "njtech-undergraduate-thesis-2027",
@@ -22375,7 +23639,7 @@
    "english": true,
    "running": {
     "odd": "南京工业大学本科生毕业设计（论文）",
-    "even": "{chapter}"
+    "even": "第{cnNumber}章 　{chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
@@ -22437,9 +23701,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "nju-graduate-2026",
@@ -22910,15 +24172,36 @@
    "spine"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "硕士学位论文 {title}",
+    "even": "{number} {chapter} 硕士学位论文"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "南京理工大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -22941,13 +24224,18 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "njust-undergraduate-thesis",
@@ -22971,15 +24259,38 @@
    "separate_appendix"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "毕业设计（论文）报告 {title}",
+    "even": "{number} {chapter} 毕业设计（论文）报告"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "南京理工大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -22997,13 +24308,18 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "njxzc-electronics-undergraduate-thesis",
@@ -23497,10 +24813,23 @@
    "english": true,
    "bibliographySize": 12,
    "contentsDepth": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "department",
+    "adviser",
+    "englishTitle"
+   ],
    "contentsIndent": 14
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -23688,6 +25017,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "lowerRoman",
    "coverKeys": [
     "title",
     "author",
@@ -23738,12 +25068,19 @@
      "before": 10,
      "after": 10
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
+   "动态或图文页眉"
   ]
  },
  {
@@ -23872,6 +25209,7 @@
    "mode": "measured",
    "front": 4,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -24025,11 +25363,23 @@
    "footnoteSize": 9,
    "contentsDepth": 6,
    "entrySpacing": 5.25,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date"
+   ],
    "university": "南京信息工程大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -24165,6 +25515,7 @@
    "reference_sort"
   ],
   "starter": {
+   "opening": "inline",
    "contentsDepth": 1,
    "university": "南京信息工程大学",
    "contentsIndent": 11
@@ -24205,6 +25556,7 @@
    "college_en"
   ],
   "starter": {
+   "opening": "contents",
    "bibliographySize": 9,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -24362,8 +25714,9 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 2,
+   "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -24447,7 +25800,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "西北农林科技大学硕士学位论文"
    },
    "footnoteSize": 9,
@@ -24505,9 +25858,7 @@
    }
   },
   "citationStyle": "cn-1b47b4c1f81a",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "nwafu-undergraduate-thesis",
@@ -24551,7 +25902,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "西北农林科技大学 本科毕业论文"
    },
    "footnoteSize": 9,
@@ -24602,9 +25953,7 @@
    }
   },
   "citationStyle": "cn-1618248c838d",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "nwnu-ce-undergraduate-thesis",
@@ -24645,6 +25994,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -24709,7 +26059,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章　{chapter}",
     "even": "西北工业大学硕士学位论文"
    },
    "bibliographySize": 12,
@@ -24766,7 +26116,7 @@
   },
   "citationStyle": "cn-47c71bee52b2",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -24890,7 +26240,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "西北大学博士学位论文"
    },
    "bibliographySize": 10.5,
@@ -24898,10 +26248,27 @@
    "contentsDepth": 3,
    "entrySpacing": 5.25,
    "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "西北大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -24926,9 +26293,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "nwu-undergraduate-thesis",
@@ -25045,9 +26410,14 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "宁夏大学硕士学位论文 第 {number} 章 {chapter}",
+    "even": "宁夏大学硕士学位论文 第 {number} 章 {chapter}"
+   },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -25101,10 +26471,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "nxu-math-undergraduate-thesis",
@@ -25233,6 +26600,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -25536,6 +26904,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -25566,10 +26935,21 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 7,
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "wordCount"
+   ],
    "university": "牛津大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -25620,10 +27000,26 @@
    "english": true,
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
-   "university": "北京大学"
+   "university": "北京大学",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ]
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -25652,7 +27048,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -25736,10 +27133,20 @@
    "englishSchool": "The Hong Kong Polytechnic University",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "香港理工大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -25749,7 +27156,9 @@
    }
   },
   "citationStyle": "apa",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "pumc-graduate-thesis",
@@ -25774,8 +27183,8 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -25829,9 +27238,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "qdu-regular-undergraduate",
@@ -25951,8 +27358,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "青海大学硕士学位论文 {chapter}",
-    "even": "青海大学硕士学位论文 {chapter}"
+    "odd": "青海大学硕士学位论文 第{cnNumber}章 {chapter}",
+    "even": "青海大学硕士学位论文 第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -25998,9 +27405,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "qhu-regular-undergraduate-thesis",
@@ -26049,6 +27454,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -26132,10 +27538,25 @@
    "contentsDepth": 3,
    "entrySpacing": 10,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "cohort",
+    "major"
+   ],
    "university": "齐鲁工业大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -26209,11 +27630,20 @@
    "englishSchool": "Rice University",
    "contentsDepth": 3,
    "entrySpacing": 15.6,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "莱斯大学",
    "contentsIndent": 18
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -26394,11 +27824,25 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "cohort"
+   ],
    "university": "上海商学院",
    "contentsIndent": 21
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "firstLine": 21,
@@ -26428,6 +27872,7 @@
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
    "动态或图文页脚",
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -26786,10 +28231,26 @@
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "华南师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -26824,7 +28285,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "scnu-electronic-information-professional-masters",
@@ -26863,10 +28326,26 @@
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "华南师范大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -26901,7 +28380,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "scnu-undergraduate-thesis",
@@ -27105,11 +28586,24 @@
    "entrySpacing": 8,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "adviser",
+    "englishTitle"
+   ],
    "university": "四川大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -27159,7 +28653,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "scu-computer-undergraduate-thesis-2026",
@@ -27189,11 +28685,30 @@
    "contentsSize": 12,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "四川大学",
    "contentsIndent": 18
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -27244,7 +28759,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "scut-academic-doctor",
@@ -27290,7 +28807,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "华南理工大学博士学位论文"
    },
    "bibliographySize": 10.5,
@@ -27350,9 +28867,7 @@
    }
   },
   "citationStyle": "cn-scut-public-admin",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "scut-academic-master",
@@ -27396,7 +28911,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "华南理工大学硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -27456,9 +28971,7 @@
    }
   },
   "citationStyle": "cn-scut-public-admin",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "scut-professional-doctor",
@@ -27505,7 +29018,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "华南理工大学博士学位论文"
    },
    "bibliographySize": 10.5,
@@ -27565,9 +29078,7 @@
    }
   },
   "citationStyle": "cn-scut-public-admin",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "scut-professional-master",
@@ -27612,7 +29123,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "华南理工大学硕士学位论文"
    },
    "bibliographySize": 10.5,
@@ -27672,9 +29183,7 @@
    }
   },
   "citationStyle": "cn-scut-public-admin",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "scut-self-study-undergraduate-thesis",
@@ -27763,18 +29272,32 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "华南理工大学学士学位论文"
    },
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 8.2,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "cohort",
+    "major"
+   ],
    "university": "华南理工大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -27808,7 +29331,6 @@
   },
   "citationStyle": "cn-scut-public-admin",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -27978,6 +29500,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -28056,6 +29579,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -28079,6 +29603,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -28111,14 +29636,16 @@
        "width": 0,
        "color": "000000"
       }
+     },
+     "footer": {
+      "center": "",
+      "right": "{page}"
      }
     }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "sdu-continuing-undergraduate-thesis",
@@ -28188,11 +29715,25 @@
    "entrySpacing": 5.1,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "山东大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -28279,15 +29820,33 @@
    "rights"
   ],
   "starter": {
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "山东科技大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "山东科技大学",
    "contentsIndent": 11
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 5,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -28320,7 +29879,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -28346,8 +29905,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "山东科技大学毕业设计（论文） {chapter}",
-    "even": "山东科技大学毕业设计（论文） {chapter}"
+    "odd": "山东科技大学毕业设计（论文） 第 {number} 章 {chapter}",
+    "even": "山东科技大学毕业设计（论文） 第 {number} 章 {chapter}"
    },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
@@ -28393,9 +29952,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "sdust-wenfa-master-thesis",
@@ -28446,11 +30003,27 @@
    "contentsDepth": 3,
    "entrySpacing": 9.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "山东科技大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -28473,6 +30046,7 @@
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
   "review": [
    "动态或图文页眉",
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -28616,10 +30190,26 @@
    "bibliographySize": 12,
    "entrySpacing": 5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "rank",
+    "major",
+    "englishTitle"
+   ],
    "university": "东南大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -28685,6 +30275,7 @@
    "mode": "measured",
    "front": 4,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -28750,8 +30341,14 @@
    "spine"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "{chapter}",
+    "even": "{title}"
+   },
    "footnoteSize": 9,
    "contentsDepth": 3,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -28785,12 +30382,18 @@
     "heading3": {
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -29502,10 +31105,16 @@
    "doctoral"
   ],
   "starter": {
+   "evenFooter": "right",
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 2,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -29554,13 +31163,18 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "left": "{page}",
+      "center": ""
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "shnu-humanities-undergraduate-thesis",
@@ -29663,6 +31277,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -29680,6 +31295,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -29752,6 +31368,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -29947,6 +31564,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -30006,6 +31624,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -30072,6 +31691,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -30159,6 +31779,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -30235,12 +31856,28 @@
    "contentsDepth": 3,
    "entrySpacing": 8,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "石河子大学",
    "schoolCode": "10759",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -30476,6 +32113,7 @@
    "english": true,
    "bibliographySize": 12,
    "contentsDepth": 3,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -30490,6 +32128,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "romanStart": 3,
    "variants": [
     "standard"
    ]
@@ -30542,11 +32181,28 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "上海交通大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -30602,8 +32258,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "上海交通大学学位论文 {chapter}",
-    "even": "上海交通大学学位论文 {chapter}"
+    "odd": "上海交通大学学位论文 第{cnNumber}章 {chapter}",
+    "even": "上海交通大学学位论文 第{cnNumber}章 {chapter}"
    },
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
@@ -30652,9 +32308,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "smu-graduate-thesis",
@@ -30687,10 +32341,26 @@
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "南方医科大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -30744,10 +32414,20 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "major"
+   ],
    "university": "南方医科大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -30929,6 +32609,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -30993,11 +32674,22 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 5,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "major"
+   ],
    "university": "首尔大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -31052,10 +32744,20 @@
    "englishSchool": "Stanford University",
    "footnoteSize": 10,
    "contentsDepth": 4,
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "斯坦福大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "firstLine": 18,
@@ -31071,7 +32773,6 @@
   },
   "citationStyle": "apa",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -31534,11 +33235,28 @@
    "abstract": true,
    "english": true,
    "contentsDepth": 3,
+   "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "上海工程技术大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -31564,11 +33282,27 @@
      "before": 6,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "上海工程技术大学毕业设计（论文） {title}",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
   "review": [
-   "动态或图文页眉",
    "动态或图文页脚"
   ]
  },
@@ -31733,11 +33467,25 @@
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 4,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "上海财经大学",
    "contentsIndent": 13
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -31768,9 +33516,7 @@
    }
   },
   "citationStyle": "cn-82d50e6588d4",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "suse-continuing-undergraduate-thesis",
@@ -32072,17 +33818,33 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "西南石油大学学术学位硕士研究生学位论文",
+    "even": "{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "major"
+   ],
    "university": "西南石油大学",
    "schoolCode": "10615",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32112,9 +33874,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "swpu-undergraduate-thesis",
@@ -32151,6 +33911,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{title}",
+    "even": "西南石油大学本科毕业设计（论文）"
+   },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
@@ -32206,9 +33970,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "swu-academic-graduate-thesis",
@@ -32251,8 +34013,8 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "西南大学硕士学位论文{chapter}",
-    "even": "西南大学硕士学位论文{chapter}"
+    "odd": "西南大学硕士学位论文 {number}. {chapter}",
+    "even": "西南大学硕士学位论文 {number}. {chapter}"
    },
    "contentsDepth": 2,
    "entrySpacing": 0,
@@ -32276,6 +34038,7 @@
    "mode": "measured",
    "front": 4,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -32283,7 +34046,6 @@
   "design": {},
   "citationStyle": "cn-16baef1dd374",
   "review": [
-   "章号前缀未自动复现",
    "存在动态页面设置"
   ]
  },
@@ -32325,6 +34087,7 @@
    "contentsDepth": 2,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -32344,6 +34107,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -32363,11 +34127,27 @@
      "before": 10,
      "after": 2
     }
+   },
+   "rules": {
+    "page": {
+     "header": {
+      "left": "",
+      "center": "西南大学硕士学位论文",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 0,
+       "color": "000000"
+      }
+     }
+    }
    }
   },
   "citationStyle": "cn-d6ba92890ecc",
   "review": [
-   "动态或图文页眉",
    "存在动态页面设置"
   ]
  },
@@ -32420,8 +34200,9 @@
   },
   "cover": {
    "mode": "measured",
-   "front": 1,
+   "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -32451,15 +34232,31 @@
    "signed_declaration"
   ],
   "starter": {
+   "evenFooter": "left",
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 6,
    "entrySpacing": 9.16,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "西南财经大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32492,12 +34289,20 @@
      "before": 18,
      "after": 15
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
   "review": [
    "动态或图文页眉",
-   "动态或图文页脚"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -32517,11 +34322,23 @@
    "footnoteSize": 9,
    "contentsDepth": 6,
    "entrySpacing": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "major"
+   ],
    "university": "西南财经大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32554,7 +34371,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "swufe-undergraduate-thesis",
@@ -32573,11 +34392,25 @@
    "footnoteSize": 9,
    "contentsDepth": 6,
    "entrySpacing": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "西南财经大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32610,7 +34443,9 @@
    }
   },
   "citationStyle": "cn-16baef1dd374",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "sxdtdx-continuing-undergraduate-thesis",
@@ -32714,6 +34549,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -32784,13 +34620,34 @@
   "starter": {
    "language": "en",
    "englishSchool": "Shanxi University",
+   "running": {
+    "odd": "Chapter {number} {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "entrySpacing": 10,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major"
+   ],
    "university": "山西大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32814,7 +34671,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -32843,13 +34700,35 @@
    "email"
   ],
   "starter": {
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "entrySpacing": 10,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "山西大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32873,7 +34752,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -32888,6 +34767,7 @@
    "include_contents"
   ],
   "starter": {
+   "opening": "inline",
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 6,
@@ -32926,11 +34806,18 @@
      "before": 8.1,
      "after": 8.1
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "cn-f31b2ce3c2cf",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -32960,13 +34847,35 @@
    "email"
   ],
   "starter": {
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "entrySpacing": 10,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "cohort",
+    "major",
+    "englishTitle"
+   ],
    "university": "山西大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -32990,7 +34899,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -33097,6 +35006,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -33144,10 +35054,19 @@
    "englishSchool": "University of Sydney",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "悉尼大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -33164,7 +35083,9 @@
    }
   },
   "citationStyle": "apa",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "sysu-graduate-2024",
@@ -33699,12 +35620,32 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
-   "contentsDepth": 3
+   "contentsDepth": 3,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ]
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -33721,8 +35662,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -33772,7 +35711,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "天津工业大学硕士学位论文"
    },
    "bibliographySize": 12,
@@ -33831,9 +35770,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "tiangong-self-study-undergraduate-thesis",
@@ -34120,7 +36057,7 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "天津大学硕士学位论文"
    },
    "bibliographySize": 12,
@@ -34163,9 +36100,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "tju-undergraduate-current",
@@ -34273,6 +36208,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "opening": "contents",
    "footnoteSize": 9,
    "contentsDepth": 2,
    "university": "铜陵学院"
@@ -34458,18 +36394,36 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "同济大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -34495,7 +36449,7 @@
   },
   "citationStyle": "cn-b08157bd41ac",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -34552,14 +36506,30 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}"
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    },
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "清华大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -34580,7 +36550,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -34617,6 +36587,7 @@
    "language": "en",
    "neutralDegree": true,
    "englishSchool": "Delft University of Technology",
+   "evenFooter": "right",
    "bibliographySize": 10,
    "footnoteSize": 8,
    "entrySpacing": 3,
@@ -34653,12 +36624,19 @@
     "caption": {
      "size": 8
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "left": "{page}",
+      "center": ""
+     }
+    }
    }
   },
   "citationStyle": "ieee",
   "review": [
    "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -34684,11 +36662,21 @@
    "englishSchool": "Delft University of Technology",
    "footnoteSize": 9,
    "contentsDepth": 3,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "代尔夫特理工大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -34836,10 +36824,24 @@
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "太原理工大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -34869,7 +36871,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "uaf-dissertation-thesis",
@@ -34908,10 +36912,23 @@
    "englishSchool": "University of Alaska Fairbanks",
    "bibliographySize": 12,
    "entrySpacing": 17.4,
+   "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "date"
+   ],
    "university": "阿拉斯加大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "romanStart": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -34973,11 +36990,22 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 12,
+   "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "英属哥伦比亚大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "romanStart": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -34991,11 +37019,18 @@
    "paper": {
     "width": 215.9,
     "height": 279.4
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "harvard-cite-them-right",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -35018,11 +37053,22 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 8,
+   "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "英属哥伦比亚大学",
    "contentsIndent": 15
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "romanStart": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -35041,11 +37087,18 @@
    "paper": {
     "width": 215.9,
     "height": 279.4
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "apa",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -35085,16 +37138,39 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.4,
    "contentsSize": 12,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国科学院",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35120,13 +37196,18 @@
      "before": 12,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "ucas-undergraduate",
@@ -35161,16 +37242,39 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.4,
    "contentsSize": 12,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "中国科学院",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 4,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35196,13 +37300,18 @@
      "before": 12,
      "after": 6
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "ucl-doctoral-thesis",
@@ -35218,10 +37327,19 @@
    "englishSchool": "University College London",
    "footnoteSize": 10,
    "contentsDepth": 6,
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "伦敦大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -35274,11 +37392,23 @@
    "englishSchool": "University of California San Diego",
    "contentsDepth": 3,
    "entrySpacing": 15.6,
+   "coverKeys": [
+    "title",
+    "author",
+    "major"
+   ],
    "university": "加州大学",
    "contentsIndent": 18
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 3,
+   "end": 0,
+   "romanStart": 4,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35368,18 +37498,35 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章　{chapter}",
     "even": "电子科技大学硕士 学位论文"
    },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "电子科技大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35397,7 +37544,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "章号前缀未自动复现"
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -35674,6 +37821,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 11.05,
+   "frontRoman": "upperRoman",
    "bodyHeader": true,
    "coverKeys": [
     "title",
@@ -35726,7 +37874,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -35748,11 +37895,22 @@
    "englishSchool": "University of Macau",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author",
+    "department",
+    "adviser"
+   ],
    "university": "澳门大学",
    "contentsIndent": 19
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -35765,6 +37923,7 @@
   },
   "citationStyle": "apa",
   "review": [
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -35804,10 +37963,20 @@
    "englishSchool": "University of North Carolina at Charlotte",
    "bibliographySize": 12,
    "entrySpacing": 16.4,
+   "coverKeys": [
+    "title",
+    "author",
+    "major"
+   ],
    "university": "北卡罗来纳大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "firstLine": 36,
@@ -35872,10 +38041,20 @@
    "englishSchool": "University of Melbourne",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "墨尔本大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35893,7 +38072,9 @@
    }
   },
   "citationStyle": "apa",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "unsw-hdr-thesis",
@@ -35934,10 +38115,20 @@
    "footnoteSize": 10,
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "新南威尔士大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -35947,7 +38138,9 @@
    }
   },
   "citationStyle": "apa",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "uo-dissertation-thesis",
@@ -35993,10 +38186,21 @@
    "englishSchool": "University of Oregon",
    "bibliographySize": 12,
    "entrySpacing": 15.6,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "major"
+   ],
    "university": "俄勒冈大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -36073,7 +38277,7 @@
    "english": true,
    "running": {
     "odd": "中国石油大学（华东）学术硕士学位论文",
-    "even": "{chapter}"
+    "even": "第 {number} 章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 10.5,
@@ -36117,9 +38321,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "upc-east-undergraduate-thesis",
@@ -36146,6 +38348,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
+   },
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 6,
@@ -36197,9 +38403,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "uq-hdr-thesis",
@@ -36222,10 +38426,19 @@
    "englishSchool": "University of Queensland",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author"
+   ],
    "university": "昆士兰大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -36243,7 +38456,9 @@
    }
   },
   "citationStyle": "apa",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "usf-dissertation-thesis",
@@ -36284,10 +38499,21 @@
    "bibliographySize": 12,
    "entrySpacing": 15.6,
    "frontRoman": "lowerRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "南佛罗里达大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -36361,16 +38587,34 @@
    "abstract": true,
    "english": true,
    "running": {
-    "odd": "{chapter}",
+    "odd": "第{cnNumber}章 {chapter}",
     "even": "上海理工大学硕士学位论文"
    },
    "bibliographySize": 12,
    "entrySpacing": 7,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "上海理工大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -36400,9 +38644,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "usst-undergraduate-thesis",
@@ -36421,10 +38663,16 @@
    "endnotes"
   ],
   "starter": {
+   "evenFooter": "left",
+   "running": {
+    "odd": "{title}",
+    "even": "上海理工大学本科毕业论文（设计）"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "frontRoman": "lowerRoman",
    "coverKeys": [
     "title",
     "author",
@@ -36465,12 +38713,18 @@
      "before": 7.5,
      "after": 0
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -36514,11 +38768,27 @@
    "footnoteSize": 9,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京科技大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -36545,6 +38815,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -36585,11 +38856,26 @@
    "footnoteSize": 9,
    "entrySpacing": 11,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "北京科技大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 6,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -36616,6 +38902,7 @@
   },
   "citationStyle": "cn-39cb280966de",
   "review": [
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -37015,10 +39302,20 @@
    "contentsDepth": 6,
    "entrySpacing": 6,
    "contentsTitle": "Table of Contents",
+   "coverKeys": [
+    "title",
+    "author",
+    "department"
+   ],
    "university": "多伦多大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -37240,11 +39537,26 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 1,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "major",
+    "englishTitle"
+   ],
    "university": "西湖大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 1,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -37302,10 +39614,23 @@
    "abstract": true,
    "english": false,
    "entrySpacing": 3.6,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "潍坊工程职业学院"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -37371,10 +39696,15 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{title}",
+    "even": "武汉大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.5,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -37392,6 +39722,7 @@
    "mode": "measured",
    "front": 4,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -37414,10 +39745,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-author-date",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "whut-bachelor-thesis",
@@ -37655,12 +39983,27 @@
    "contentsDepth": 3,
    "entrySpacing": 5.1,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "温州医科大学",
    "schoolCode": "10343",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "contentsFirst": true,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -37711,7 +40054,9 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": []
+  "review": [
+   "文后有动态栏目或带页码的附页"
+  ]
  },
  {
   "id": "wyu-undergraduate-design-report",
@@ -37747,11 +40092,26 @@
    "contentsDepth": 3,
    "entrySpacing": 10,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "rank",
+    "major"
+   ],
    "university": "五邑大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -37896,11 +40256,24 @@
    "contentsDepth": 3,
    "entrySpacing": 11.4,
    "bodyHeader": true,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "cohort"
+   ],
    "university": "西安美术学院",
    "contentsIndent": 20
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -38066,8 +40439,14 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "西安建筑科技大学硕士学位论文"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -38097,12 +40476,18 @@
     "heading3": {
      "font": "SimSun"
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "cn-01cbd2604a93",
   "review": [
-   "动态或图文页眉",
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -38139,11 +40524,28 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "rank",
+    "major",
+    "englishTitle"
+   ],
    "university": "西安电子科技大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -38205,11 +40607,28 @@
    "contentsDepth": 3,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "rank",
+    "major",
+    "englishTitle"
+   ],
    "university": "西安电子科技大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 8,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -38289,6 +40708,7 @@
    "mode": "measured",
    "front": 1,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -38355,15 +40775,36 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "西安交通大学本科毕业设计（论文）"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5,
+   "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "西安交通大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -38392,13 +40833,18 @@
      "before": 7.2,
      "after": 0
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "xju-science-academic-master-thesis",
@@ -38430,11 +40876,22 @@
    "contentsDepth": 3,
    "entrySpacing": 5.5,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "major"
+   ],
    "university": "新疆大学",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 1,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -38470,7 +40927,8 @@
   },
   "citationStyle": "cn-3f1632ecc13f",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -38513,6 +40971,7 @@
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 6,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -38530,6 +40989,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "romanStart": 3,
    "variants": [
     "standard"
    ]
@@ -38605,11 +41065,22 @@
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 11.4,
+   "coverKeys": [
+    "title",
+    "author",
+    "adviser",
+    "date"
+   ],
    "university": "湖南理工职业技术学院",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -38672,9 +41143,14 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "entrySpacing": 6,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -38691,6 +41167,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 2,
    "variants": [
     "standard"
    ]
@@ -38716,9 +41193,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "xpu-academic-masters-thesis",
@@ -38752,10 +41227,16 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "西安工程大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 7,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -38805,13 +41286,18 @@
      "before": 8,
      "after": 5
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "xsyu-undergraduate-thesis",
@@ -39004,6 +41490,7 @@
    "mode": "measured",
    "front": 3,
    "end": 0,
+   "romanStart": 3,
    "variants": [
     "standard"
    ]
@@ -39261,6 +41748,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "romanStart": 3,
    "variants": [
     "standard"
    ]
@@ -39710,11 +42198,25 @@
    "english": true,
    "contentsDepth": 3,
    "entrySpacing": 0,
+   "coverKeys": [
+    "title",
+    "author",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major"
+   ],
    "university": "云南大学",
    "contentsIndent": 24
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -39736,6 +42238,7 @@
   "review": [
    "动态或图文页眉",
    "动态或图文页脚",
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -39877,7 +42380,7 @@
   ],
   "starter": {
    "running": {
-    "odd": "{chapter}",
+    "odd": "第 {number} 章 {chapter}",
     "even": "扬州大学硕士学位论文"
    },
    "bibliographySize": 12,
@@ -39933,9 +42436,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "yzu-undergraduate-thesis",
@@ -39949,6 +42450,7 @@
    "numbering_scheme"
   ],
   "starter": {
+   "opening": "inline",
    "bibliographySize": 12,
    "footnoteSize": 9,
    "entrySpacing": 6,
@@ -40039,6 +42541,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "{chapter}",
+    "even": "浙江农林大学硕士学位论文"
+   },
    "bibliographySize": 10.5,
    "contentsDepth": 4,
    "entrySpacing": 11.5,
@@ -40088,9 +42594,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "zafu-landscape-architecture-undergraduate-thesis",
@@ -40142,6 +42646,7 @@
    "mode": "measured",
    "front": 2,
    "end": 0,
+   "contentsFirst": true,
    "variants": [
     "standard"
    ]
@@ -40296,11 +42801,27 @@
    "contentsDepth": 4,
    "entrySpacing": 5.25,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "englishTitle"
+   ],
    "university": "仲恺农业工程学院",
    "contentsIndent": 12
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "withEnglish": 3,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -40374,10 +42895,26 @@
    "contentsDepth": 3,
    "entrySpacing": 4,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "majorEn",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "浙江工商大学"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -40417,7 +42954,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -40725,11 +43263,27 @@
    "bibliographySize": 10.5,
    "entrySpacing": 6,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "浙江师范大学",
    "schoolCode": "10345"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -40756,7 +43310,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -40794,11 +43349,27 @@
    "english": true,
    "bibliographySize": 10.5,
    "entrySpacing": 6,
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "浙江师范大学",
    "schoolCode": "10345"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 2,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "margins": {
@@ -40826,7 +43397,8 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页眉"
+   "动态或图文页眉",
+   "文后有动态栏目或带页码的附页"
   ]
  },
  {
@@ -41068,7 +43640,13 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "evenFooter": "left",
+   "running": {
+    "odd": "浙江大学硕士学位论文 {number} {chapter}",
+    "even": "浙江大学硕士学位论文 {number} {chapter}"
+   },
    "footnoteSize": 9,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -41109,13 +43687,18 @@
      "before": 10,
      "after": 5
     }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "center": "",
+      "right": "{page}"
+     }
+    }
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "zju-materials-undergraduate-thesis",
@@ -41258,11 +43841,28 @@
    },
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
+   "coverKeys": [
+    "title",
+    "author",
+    "authorEn",
+    "adviserEn",
+    "student",
+    "department",
+    "adviser",
+    "date",
+    "major",
+    "englishTitle"
+   ],
    "university": "浙江工业大学",
    "schoolCode": "10337"
   },
   "cover": {
-   "mode": "editable"
+   "mode": "measured",
+   "front": 4,
+   "end": 0,
+   "variants": [
+    "standard"
+   ]
   },
   "design": {
    "roles": {
@@ -41287,6 +43887,7 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
+   "文后有动态栏目或带页码的附页",
    "存在动态页面设置"
   ]
  },
@@ -41317,6 +43918,7 @@
   ],
   "starter": {
    "footnoteSize": 9,
+   "frontRoman": "upperRoman",
    "bodyHeader": true,
    "coverKeys": [
     "title",
@@ -41381,7 +43983,6 @@
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
   "review": [
-   "动态或图文页脚",
    "存在动态页面设置"
   ]
  },
@@ -41659,7 +44260,7 @@
    "english": true,
    "running": {
     "odd": "{title}",
-    "even": "{chapter}"
+    "even": "第{cnNumber}章 {chapter}"
    },
    "bibliographySize": 12,
    "footnoteSize": 9,
@@ -41709,9 +44310,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "章号前缀未自动复现"
-  ]
+  "review": []
  },
  {
   "id": "zuel-law-academic-master-thesis",

@@ -309,7 +309,8 @@
    "id": "ahnu-law-continuing-undergraduate-thesis",
    "hash": "e646b94940770753d428630354f252c31150f29f5b6e6dda9adea3879ce95c01",
    "purpose": "thesis",
-   "version": "2026.12.19"
+   "version": "2026.12.19",
+   "opening": "inline"
   },
   {
    "id": "ahnu-master-thesis",
@@ -361,8 +362,7 @@
    "roman": "upperRoman",
    "running": {
     "odd": "安徽大学硕士学位论文",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -522,7 +522,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 2,
-    "rest": 3
+    "rest": 3,
+    "contentsFirst": true
    }
   },
   {
@@ -533,7 +534,12 @@
    "cover": {
     "front": 2,
     "rest": 3
-   }
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "apa-7-professional",
@@ -671,13 +677,31 @@
    "id": "ayxy-ce-humanities-undergraduate-thesis",
    "hash": "243e2d042f49f54b715fc8141bd9d95074859f15f36a822ba302e5b226ea2181",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "end": 1
+   },
+   "header": [
+    "center",
+    "安阳学院毕业论文（设计）"
+   ]
   },
   {
    "id": "ayxy-ce-stem-undergraduate-thesis",
    "hash": "e76538fd9deb6725aa142e9ce6e036a5a97e78c432b3ca4c9ef7d974f2d8af92",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "end": 1
+   },
+   "header": [
+    "center",
+    "安阳学院毕业论文（设计）"
+   ]
   },
   {
    "id": "babel-international-journal-of-translation-en-submission",
@@ -708,6 +732,10 @@
    "hash": "33d3e3a5c012f1a6ab617ee1458e6cc39c0431ca16a743bb5eaf04230deedc60",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -719,8 +747,9 @@
    "purpose": "thesis",
    "version": "2026.12.19",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4,
+    "romanStart": 2
    },
    "footer": [
     "center",
@@ -732,7 +761,16 @@
    "id": "bfsu-undergraduate-thesis",
    "hash": "b29570b8d19b893c1c0395b0287d400f9bd582c9bca26b308dbbcda823b7f072",
    "purpose": "thesis",
-   "version": "2026.12.18.2"
+   "version": "2026.12.18.2",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "contentsFirst": true,
+    "anchor": [
+     "title",
+     "englishTitle"
+    ]
+   }
   },
   {
    "id": "bigc-masters-thesis",
@@ -801,6 +839,14 @@
    "hash": "88ca3bf67a68dca2c51d5a718dcfe5f1fad7683b87ce074e61892d9b8801f755",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 4,
+    "rest": 4,
+    "withEnglish": {
+     "front": 5,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
@@ -867,6 +913,11 @@
    "hash": "e84dcb34f5b98e042f579ef1e763b93cbfe7ac66869ba99019f3e2a38bb26c8f",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "北京林业大学本科毕业论文"
@@ -888,10 +939,21 @@
    "hash": "521140ab8b2d899c6d9d17bc77ef1f35357e2f66837209e30efaaf614abba920",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 5,
+    "romanStart": 2
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "lowerRoman",
+   "running": {
+    "odd": "北京交通大学硕士学位论文 {number} {chapter}",
+    "even": "北京交通大学硕士学位论文 {number} {chapter}"
+   }
   },
   {
    "id": "bjtu-undergraduate-2027",
@@ -949,15 +1011,22 @@
    "hash": "928619502724851ed50de5f9557d16fe5008ca0c373a3d3412210f880d37a495",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    }
   },
   {
@@ -1020,9 +1089,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    }
   },
   {
@@ -1064,7 +1132,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -1106,8 +1175,7 @@
    "roman": "upperRoman",
    "running": {
     "odd": "北京航空航天大学博士学位论文",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第{cnNumber}章　{chapter}"
    }
   },
   {
@@ -1135,7 +1203,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -1249,15 +1318,22 @@
    "hash": "d519a5209d16f037223fd4111a47410af687e6fd4820de27310efc57ec4d6fa8",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 7,
+    "withEnglish": {
+     "front": 8,
+     "rest": 7
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "北京邮电大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "北京邮电大学硕士学位论文"
    }
   },
   {
@@ -1293,8 +1369,14 @@
    "version": "2026.12.16.3",
    "cover": {
     "front": 2,
-    "rest": 3
-   }
+    "rest": 3,
+    "romanStart": 2
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "capital-medical-university-regular-article-cn-submission",
@@ -1396,7 +1478,16 @@
    "id": "ccmu-graduate-thesis",
    "hash": "b05d888ece3c08096137d0fc1efb02bdfac890eb48b0be62de16e57d20d97a6c",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 3,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    },
+    "contentsFirst": true
+   }
   },
   {
    "id": "ccnu-doctoral-thesis",
@@ -1438,13 +1529,21 @@
    "cover": {
     "front": 1,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "常州大学本科生毕业论文（设计）"
+   ]
   },
   {
    "id": "cczu-design-landscape-undergraduate",
    "hash": "b311416c1fc9f2b0c62d235f9348aaf45475e9ae0c3f42ffd6f0a115345aa348",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
    "footer": [
     "center",
     "{page}"
@@ -1458,7 +1557,11 @@
    "cover": {
     "front": 1,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "常州大学本科生毕业设计（论文）"
+   ]
   },
   {
    "id": "cczu-huaide-theory-practice-research-project-midterm",
@@ -1474,7 +1577,11 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "常州大学本科毕业论文（设计）"
+   ]
   },
   {
    "id": "cczu-innovation-thesis-substitution-application",
@@ -1505,6 +1612,10 @@
     "front": 1,
     "rest": 4
    },
+   "header": [
+    "center",
+    "常州大学本科生毕业论文（设计）"
+   ],
    "footer": [
     "center",
     "{page}"
@@ -1533,7 +1644,11 @@
    "cover": {
     "front": 1,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "常州大学本科生毕业论文（设计）"
+   ]
   },
   {
    "id": "cczu-stem-undergraduate",
@@ -1543,7 +1658,11 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "常州大学本科毕业论文（设计）"
+   ]
   },
   {
    "id": "cdcas-continuing-undergraduate-thesis",
@@ -1584,9 +1703,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "成都理工大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "成都理工大学硕士学位论文"
    }
   },
   {
@@ -1602,7 +1720,11 @@
     "center",
     "{page}"
    ],
-   "roman": "upperRoman"
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "地球物理学院本科毕业生学士学位论文"
+   }
   },
   {
    "id": "cell-press-star-manuscript",
@@ -1655,9 +1777,8 @@
    ],
    "roman": "lowerRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "长安大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "长安大学硕士学位论文"
    }
   },
   {
@@ -1675,9 +1796,8 @@
    ],
    "roman": "lowerRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "长安大学本科毕业设计（论文）",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "长安大学本科毕业设计（论文）"
    }
   },
   {
@@ -2130,13 +2250,26 @@
    "id": "cjlu-graduate-thesis",
    "hash": "05551a842dbdbfb7ba1b79d39497116b452fb28d92428084476d07a8e5306adf",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 4
+    }
+   }
   },
   {
    "id": "cjlu-undergraduate-thesis",
    "hash": "cf3b77c8f4abe1313e23c197f0432b15e0ca58e3ee7b7817245c2f978f5582b1",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 3,
+    "rest": 5
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "中国计量大学本科毕业设计（论文）"
@@ -2176,6 +2309,10 @@
    "hash": "68a1cbccaa54c3c7f2998814c77652cdfc59f85916ffb0a3ec824a4e88454cbb",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -2185,7 +2322,17 @@
    "id": "cmu-engineering-thesis",
    "hash": "a90af47e3f88a51f2447f64c5f6a15b429cf7dcad885ecae2d6211bb99e0c33d",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 3,
+    "rest": 3,
+    "romanStart": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "cnu-graduate-thesis",
@@ -2235,16 +2382,26 @@
    "hash": "5e085fdb898f25b4bd392df788214b44b8a47a130e54d4f20f184ab41b28b1fe",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3,
+    "romanStart": 3
+   },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "columbia-gsas-phd",
    "hash": "4a1527bb22fde38f92e3c66f01198439166175faaf09006f8ec610a8f4f0e98f",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -2334,6 +2491,10 @@
    "hash": "fd24920e24ed225afa6fa14946e50189b5a45ad81be7f8d191da26348dfd0169",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
    "footer": [
     "center",
     "{page}"
@@ -2344,6 +2505,11 @@
    "hash": "57eafd2668778444d9c2092f5ead174717138e98464487f8ecceffe9d48fb0ae",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 8,
+    "rest": 4,
+    "contentsFirst": true
+   },
    "footer": [
     "center",
     "{page}"
@@ -2361,7 +2527,8 @@
    "version": "2026.12.18.2",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -2373,15 +2540,22 @@
    "hash": "ffcc3b904c00557b8b14397611ac947bc39082c7fd732665d49b3d5e55a35d67",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "withEnglish": {
+     "front": 2,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "重庆大学硕士学位论文{chapter}",
-    "even": "重庆大学硕士学位论文{chapter}",
-    "checkPrefix": true
+    "odd": "重庆大学硕士学位论文 {number} {chapter}",
+    "even": "重庆大学硕士学位论文 {number} {chapter}"
    }
   },
   {
@@ -2403,22 +2577,40 @@
    "id": "cqu-regular-undergraduate-thesis",
    "hash": "ef5ab11474aa8c6b5532f9e7d398433d6749072a35e5bbb75533efd4802dc846",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
-  },
-  {
-   "id": "cqupt-graduate-thesis",
-   "hash": "3219b0017912d7ed4d774c1020c2de063623f3ba854e96e1b265eb6d80b5aee9",
-   "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "重庆邮电大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "{number} {chapter}",
+    "even": "重庆大学本科学生毕业论文（设计）"
+   }
+  },
+  {
+   "id": "cqupt-graduate-thesis",
+   "hash": "3219b0017912d7ed4d774c1020c2de063623f3ba854e96e1b265eb6d80b5aee9",
+   "purpose": "thesis",
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 4,
+    "rest": 5
+   },
+   "trailingReview": true,
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "重庆邮电大学硕士学位论文"
    }
   },
   {
@@ -2436,9 +2628,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "重庆邮电大学本科毕业设计（论文）",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "重庆邮电大学本科毕业设计（论文）"
    }
   },
   {
@@ -2453,7 +2644,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{number}.{chapter}",
+    "even": "重庆理工大学硕士学位论文"
+   }
   },
   {
    "id": "cqut-undergraduate-thesis",
@@ -2497,9 +2692,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "中南大学硕士学位论文 {chapter}",
-    "even": "中南大学硕士学位论文 {chapter}",
-    "checkPrefix": true
+    "odd": "中南大学硕士学位论文 第 {number} 章 {chapter}",
+    "even": "中南大学硕士学位论文 第 {number} 章 {chapter}"
    }
   },
   {
@@ -2529,9 +2723,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "硕士学位论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "硕士学位论文"
    }
   },
   {
@@ -2587,6 +2780,11 @@
    "hash": "51575e2d9edd364c667be8ca314f3673b2e00adb618a9c2ebc31b9cef8ae7478",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -2600,7 +2798,12 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ]
   },
   {
    "id": "cugb-academic-graduate-thesis",
@@ -2614,7 +2817,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "中国地质大学（北京）硕士学位论文",
+    "even": "{number} {chapter}"
+   }
   },
   {
    "id": "cugb-professional-master-thesis",
@@ -2628,7 +2835,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "中国地质大学（北京）工程硕士学位论文",
+    "even": "{number} {chapter}"
+   }
   },
   {
    "id": "cuhk-graduate-thesis",
@@ -2662,15 +2873,19 @@
    "hash": "1e4f1aaf049b649858fc00e5549f7b28dee96e93ebf03c4d7a60af321701d52e",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 10
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "工商管理硕士专业学位论文",
-    "checkPrefix": true
+    "odd": "{number} {chapter}",
+    "even": "工商管理硕士专业学位论文"
    }
   },
   {
@@ -2688,9 +2903,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "{number} {chapter}",
+    "even": "{number} {chapter}"
    }
   },
   {
@@ -2731,12 +2945,14 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 2
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "cup-beijing-undergraduate-2027",
@@ -2787,6 +3003,10 @@
    "hash": "24491683c8269090c1325ccc2fe38faa76acf166a3299d91f3feabbbc55099d6",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 2
+   },
    "header": [
     "center",
     "{title}"
@@ -2887,6 +3107,10 @@
    "hash": "918d1de444ed1f02810c306709e35121e1a068af43cc70b61285d61adff1814a",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
    "header": [
     "center",
     "{title}"
@@ -2935,6 +3159,11 @@
    "hash": "2fd1153c595783eb7ac08e6e634116487f27c6a2fe8326e38334a97927e160d1",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -2985,13 +3214,19 @@
    "purpose": "thesis",
    "version": "2026.12.22",
    "cover": {
-    "front": 2,
-    "rest": 5
+    "front": 3,
+    "rest": 4
    },
    "header": [
     "center",
     "华东师范大学硕士学位论文"
-   ]
+   ],
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "ecnu-ecology-undergraduate-2027",
@@ -3000,7 +3235,8 @@
    "version": "2026.12.22.2",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "contentsFirst": true
    },
    "header": [
     "left",
@@ -3065,6 +3301,11 @@
    "hash": "e60bc62a2f62f2be456f716a6bb31f8625333010a778bc608067709908f014e5",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -3101,8 +3342,8 @@
    "purpose": "thesis",
    "version": "2026.12.22",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4
    },
    "footer": [
     "center",
@@ -3116,8 +3357,14 @@
    "version": "2026.12.16.3",
    "cover": {
     "front": 2,
-    "rest": 4
-   }
+    "rest": 4,
+    "romanStart": 2
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "education-and-economy-cn-submission",
@@ -3249,7 +3496,12 @@
    "id": "eth-zurich-cadmo-thesis",
    "hash": "afb9ef58ae210a815d18872eced70b4a41f523461e364ce10edf8b28a12715c5",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 3,
+    "end": 1
+   }
   },
   {
    "id": "eth-zurich-doctoral-thesis",
@@ -3258,7 +3510,8 @@
    "version": "2026.12.16.3",
    "cover": {
     "front": 1,
-    "rest": 3
+    "rest": 3,
+    "contentsFirst": true
    }
   },
   {
@@ -3339,7 +3592,17 @@
    "id": "fjnu-undergraduate-thesis",
    "hash": "e1958735c1ebde86a57d08ed86e52dc349d5ad5d8a58dfc2f8848210e19a81df",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "end": 1,
+    "anchor": [
+     "author",
+     "author"
+    ]
+   },
+   "trailingReview": true
   },
   {
    "id": "fjny-off-campus-internship-inspection-record",
@@ -3455,6 +3718,11 @@
    "hash": "54298d773fdc9f75d405a3a001d06278c17f9bf9132f12092d3cc1e5afc9f8f1",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -3479,7 +3747,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -3510,7 +3779,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -3525,7 +3795,8 @@
    "version": "2026.12.18",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -3592,7 +3863,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{title}",
+    "even": "福州大学硕士学位论文"
+   }
   },
   {
    "id": "gbt-7713-3-technical-report",
@@ -3648,6 +3923,11 @@
    "hash": "ea0a23514e8fa85ff15433d74c1b85f736e6f33d7a6c94662613b190fe8ea6ee",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 4,
+    "rest": 5,
+    "contentsFirst": true
+   },
    "footer": [
     "center",
     "{page}"
@@ -3836,9 +4116,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -3892,6 +4171,11 @@
    "hash": "e615f0ed5997d66b5253fbc65befb73005fea09a044128370f114e43b419a7fc",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -3904,7 +4188,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -3923,7 +4208,22 @@
    "id": "hainanu-graduate-thesis",
    "hash": "12755646c2423e7af8aa391eb274cd8a73bdd4d0824aad57f6e335252db474db",
    "purpose": "thesis",
-   "version": "2026.12.22.3"
+   "version": "2026.12.22.3",
+   "cover": {
+    "front": 3,
+    "rest": 5
+   },
+   "trailingReview": true,
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "海南大学硕士学位论文",
+    "even": "{number} {chapter}"
+   }
   },
   {
    "id": "hainanu-self-study-undergraduate-thesis",
@@ -3972,7 +4272,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -4004,7 +4305,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 3,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -4029,7 +4331,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -4172,6 +4475,11 @@
    "hash": "b7a1e692b24c5c916737714920186aba0351ce905c2adc0c6f6be1d57d0c8e9d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -4187,13 +4495,29 @@
    "id": "hebut-graduate-thesis",
    "hash": "93c6075d698b514c17c4c1df451a0054123657777246999b2611f29fd93f9377",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 5,
+    "withEnglish": {
+     "front": 8,
+     "rest": 5
+    }
+   }
   },
   {
    "id": "hebut-mpa-thesis",
    "hash": "0c8a1cec137aa8991f0342be40b13e87462b99aa3c3d9ca9dae96e9aa2bb5e08",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 5,
+    "withEnglish": {
+     "front": 8,
+     "rest": 5
+    }
+   }
   },
   {
    "id": "hebut-undergraduate-thesis",
@@ -4203,7 +4527,11 @@
    "cover": {
     "front": 4,
     "rest": 5
-   }
+   },
+   "header": [
+    "center",
+    "河北工业大学毕业论文"
+   ]
   },
   {
    "id": "henan-agricultural-university-journal-cn-submission",
@@ -4230,7 +4558,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -4308,9 +4637,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "合肥工业大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "合肥工业大学硕士学位论文"
    }
   },
   {
@@ -4353,7 +4681,15 @@
    "id": "hfuu-undergraduate-thesis",
    "hash": "5a4ade65e4254dcfdfa205cdaa01c0e4a9248706f81b78ab7d17506bb79a8b76",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4
+   },
+   "header": [
+    "center",
+    "合肥大学毕业设计（论文）"
+   ]
   },
   {
    "id": "hfuu-undergraduate-thesis-proposal",
@@ -4372,15 +4708,22 @@
    "hash": "7d5c7ae4407faef3a2efbc0d14d7a5d7b8ddb06b284d34096f1b247b53dfdbb7",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 5
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "河海大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "河海大学硕士学位论文"
    }
   },
   {
@@ -4430,37 +4773,71 @@
    "id": "hit-doctor-humanities",
    "hash": "d196f1139cc574eed59834c96f94d089677bdf87704e0b7eafe73eb4eecfbf15",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "withEnglish": {
+     "front": 3,
+     "rest": 5
+    }
+   }
   },
   {
    "id": "hit-doctor-stem",
    "hash": "1d22634c0951658b03fe29480ee40b9825691360de53a2ddb98a133bdd149868",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "withEnglish": {
+     "front": 3,
+     "rest": 5
+    }
+   }
   },
   {
    "id": "hit-master-humanities",
    "hash": "860f9ee1a82dd9d0460be716fe0c06b721b9b98c34b7488fe903a37d6ec91cd3",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   }
   },
   {
    "id": "hit-master-stem",
    "hash": "f7c95078c6daefd88dc43d56223087afbc0bf50ac2577479f0a95f37ec5a5056",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   }
   },
   {
    "id": "hku-malcs-dissertation",
    "hash": "2031f58ce0db783bce20c5fe8f1a7cd39c5f1c885ef400a2ae8793a471b71651",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "opening": "abstract"
   },
   {
    "id": "hku-research-degree-thesis",
    "hash": "5503834b164d248e5b029b49b76677530e16a5217995496c6fdec6d4948e8ae0",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "opening": "abstract",
    "footer": [
     "center",
     "{page}"
@@ -4488,12 +4865,14 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 5
+    "rest": 5,
+    "romanStart": 2
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "hncu-undergraduate-proposal",
@@ -4544,7 +4923,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -4585,8 +4965,13 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 7
-   }
+    "rest": 7,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ]
   },
   {
    "id": "hntou-undergraduate-interim-report",
@@ -4607,14 +4992,23 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 6
-   }
+    "rest": 6,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ]
   },
   {
    "id": "hnu-professional-graduate-thesis",
    "hash": "76c9e04d87ec725951a3d6228c93c6a7a598cecf64a71db2fd60e760dac8325c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 8,
+    "rest": 7
+   },
    "footer": [
     "center",
     "{page}"
@@ -4632,7 +5026,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 6
+    "rest": 6,
+    "romanStart": 2
    },
    "header": [
     "center",
@@ -4641,7 +5036,8 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "hnust-continuing-undergraduate-degree-thesis",
@@ -4702,6 +5098,14 @@
    "hash": "254e701411470c26343b983c7413f4cf300fcefd225a855b8a2b0776f190ae3f",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 4
+    }
+   },
    "header": [
     "center",
     "哈尔滨工程大学硕士学位论文"
@@ -4726,9 +5130,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "哈尔滨工程大学高等学历继续教育本科生毕业论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "哈尔滨工程大学高等学历继续教育本科生毕业论文"
    }
   },
   {
@@ -4749,7 +5152,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "哈尔滨工程大学本科生毕业论文"
+   }
   },
   {
    "id": "hrbmu-graduate-thesis",
@@ -4757,8 +5164,9 @@
    "purpose": "thesis",
    "version": "2026.12.18",
    "cover": {
-    "front": 2,
-    "rest": 5
+    "front": 3,
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -4772,6 +5180,10 @@
    "hash": "24f1610bd8d6b89f92ae268e1e212e8930cb8348d53bc17f2b33b80d935333b8",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 1,
+    "rest": 4
+   },
    "header": [
     "center",
     "哈尔滨理工大学高等学历继续教育毕业论文"
@@ -4810,7 +5222,20 @@
    "id": "htu-english-linguistics-culture-translation-undergraduate-thesis",
    "hash": "871bd3881c68f5bdd5cf103395319a67ffdf2a56140ba46b13aaf5422fc63fc5",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4
+   },
+   "header": [
+    "center",
+    "河南师范大学本科毕业论文"
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "htu-english-linguistics-undergraduate-thesis",
@@ -5024,6 +5449,11 @@
    "hash": "572c2288f67e77d5a44ba75c5a0afabbaad6bde41359c8e4bb022d5aa418cb64",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -5039,6 +5469,11 @@
    "hash": "3eb033c22a39861308d87c8931e572c5e80ed2ec2735bcb40cc70f088bf5b13d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -5054,6 +5489,11 @@
    "hash": "761fa8839993c30995f634b56cbab27f7c34f8f8b38877ee2ce5808e65514ea4",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -5097,7 +5537,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -5165,6 +5606,10 @@
     "front": 3,
     "rest": 4
    },
+   "header": [
+    "center",
+    "硕士学位论文 {title}"
+   ],
    "footer": [
     "center",
     "{page}"
@@ -5177,14 +5622,19 @@
    "purpose": "thesis",
    "version": "2026.12.22",
    "cover": {
-    "front": 2,
-    "rest": 5
+    "front": 3,
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
     "{page}"
    ],
-   "roman": "upperRoman"
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{title}",
+    "even": "华中农业大学学士学位论文"
+   }
   },
   {
    "id": "hziee-management-undergraduate-thesis",
@@ -5195,6 +5645,10 @@
     "front": 1,
     "rest": 4
    },
+   "header": [
+    "center",
+    "杭州电子科技大学信息工程学院本科毕业论文"
+   ],
    "footer": [
     "left",
     "• {page} -"
@@ -5209,6 +5663,10 @@
     "front": 1,
     "rest": 4
    },
+   "header": [
+    "center",
+    "杭州电子科技大学信息工程学院本科毕业设计"
+   ],
    "footer": [
     "left",
     "• {page} -"
@@ -5239,7 +5697,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -5375,7 +5834,11 @@
    "id": "illinois-graduate-thesis",
    "hash": "d0d819ab0c3c21ebbdf653b8e7718c283e3242f509c8f96390f0db968156f429",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   }
   },
   {
    "id": "imac-undergraduate-creative-proposal",
@@ -5687,6 +6150,11 @@
    "hash": "650079d870b9f31377168b892d98f2cbc475693d46956b86e31f66ec75d92284",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -5735,9 +6203,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -5805,7 +6272,19 @@
    "id": "jnu-self-exam-undergraduate-thesis",
    "hash": "b7beb74eda7500ddff8b67a86f8ac96dec7f0107d5b53ba3051a154a3fe60f00",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
+   "header": [
+    "center",
+    "{title}"
+   ],
+   "footer": [
+    "right",
+    "{page}"
+   ]
   },
   {
    "id": "jnu-teacher-education-lesson-design",
@@ -6289,7 +6768,15 @@
    "id": "jsu-graduate-thesis",
    "hash": "f13293df735eb2bfb2e7a9666ad054cb3093dfafb5b455eae6c50ea126230e28",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "withEnglish": {
+     "front": 2,
+     "rest": 4
+    }
+   }
   },
   {
    "id": "jsut-student-education-management-research-project-final",
@@ -6313,7 +6800,19 @@
    "id": "just-graduate-thesis",
    "hash": "9fd6e6439896f86e6ffc96496220136e346a98bc66e6e7f625d7e9b81aa7e48c",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "withEnglish": {
+     "front": 3,
+     "rest": 5
+    }
+   },
+   "footer": [
+    "center",
+    "－ {page} －"
+   ]
   },
   {
    "id": "just-stem-undergraduate",
@@ -6361,9 +6860,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -6380,7 +6878,16 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "江西财经大学高等学历继续教育本科毕业论文"
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "jxufe-master-thesis",
@@ -6389,8 +6896,14 @@
    "version": "2026.12.22.2",
    "cover": {
     "front": 3,
-    "rest": 5
-   }
+    "rest": 5,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "jxust-undergraduate-proposal",
@@ -6443,10 +6956,17 @@
    "hash": "ee0ba4a889ada678871f7345a61314ec7ddd2fe9f931b7e59669bc237bb79111",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 5,
+    "romanStart": 3
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "kcl-informatics-phd-thesis",
@@ -6529,15 +7049,27 @@
    "roman": "upperRoman",
    "running": {
     "odd": "昆明理工大学硕士学位论文",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
    "id": "kmust-science-engineering-graduate-thesis",
    "hash": "44cf1daba4632b475f10104b9be37043479911e4bf56f02fe7b7b21e34c196f2",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "昆明理工大学硕士学位论文"
+   }
   },
   {
    "id": "ktu-materials-science-medziagotyra-en-submission",
@@ -6555,7 +7087,12 @@
    "id": "kyoto-biostudies-doctoral",
    "hash": "b1dd8d66fdc8c3984765a01bb24323ef69580f63b72e8a2a51cee12aece5de0a",
    "purpose": "thesis",
-   "version": "2026.12.16.3"
+   "version": "2026.12.16.3",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "contentsFirst": true
+   }
   },
   {
    "id": "kyoto-chemistry-masters-thesis",
@@ -6703,7 +7240,22 @@
    "id": "lnu-natural-sciences-doctoral-thesis",
    "hash": "2cde9b8e4c11efc2883ee0c1cdf6f8a241b5bfd3c276299f9a88c94c0065475d",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4
+   },
+   "trailingReview": true,
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "辽宁大学博士学位论文"
+   }
   },
   {
    "id": "lszjy-continuing-graduation-practice-monthly",
@@ -6813,7 +7365,12 @@
    "id": "manchester-pgr-thesis",
    "hash": "3824042323d1d9141f138026f501a6419c80e52005335d9fc8d923a9c28ebfa3",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 6,
+    "contentsFirst": true
+   }
   },
   {
    "id": "manufacturing-technology-cz-en-submission",
@@ -6874,6 +7431,11 @@
    "hash": "ad787958f4005084d2fe20ea75d5c1040b35764e8fddf7633805b19e231c8fa5",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 3,
+    "contentsFirst": true
+   },
    "footer": [
     "center",
     "{page}"
@@ -6883,7 +7445,12 @@
    "id": "michigan-rackham-dma-composition",
    "hash": "cb15cefcc59e30737878852ff86b26250e2a90b65845a1db91d2125d433a8dbf",
    "purpose": "thesis",
-   "version": "2026.12.19"
+   "version": "2026.12.19",
+   "cover": {
+    "front": 2,
+    "rest": 3,
+    "contentsFirst": true
+   }
   },
   {
    "id": "micro-2026-research",
@@ -6907,7 +7474,11 @@
    "id": "mit-institute-thesis",
    "hash": "b3638fbcc52c0732c2b5fc891428408418cbcc4b39b42971727182bb00342fb1",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   }
   },
   {
    "id": "mju-mba-thesis-proposal",
@@ -6967,7 +7538,12 @@
    "id": "monash-graduate-research-thesis",
    "hash": "a483babc3239e32c630a3d38d5bdf7534bf74d41ff51eca18da736deaee032aa",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true
   },
   {
    "id": "montenegrin-journal-of-economics-en-submission",
@@ -6982,7 +7558,18 @@
    "version": "2026.12.22",
    "cover": {
     "front": 6,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman",
+   "running": {
+    "odd": "{chapter}",
+    "even": "绵阳师范学院硕士学位论文"
    }
   },
   {
@@ -7009,8 +7596,8 @@
    "purpose": "thesis",
    "version": "2026.12.18",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4
    },
    "footer": [
     "center",
@@ -7018,9 +7605,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -7039,8 +7625,8 @@
    "purpose": "thesis",
    "version": "2026.12.16.3",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4
    },
    "footer": [
     "center",
@@ -7058,8 +7644,8 @@
    "purpose": "thesis",
    "version": "2026.12.16.3",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4
    },
    "footer": [
     "center",
@@ -7084,7 +7670,8 @@
    "version": "2026.12.18",
    "cover": {
     "front": 4,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -7160,7 +7747,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -7179,15 +7767,18 @@
    "hash": "a4fd0dae8203eb6018c06b88561b0b031688f22a0eded0ed2a0712910b0f41c5",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 5
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华北电力大学博士学位论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "华北电力大学博士学位论文"
    }
   },
   {
@@ -7195,15 +7786,18 @@
    "hash": "ccbed9b62d41e673cc7eff9304e27b243309c6585a14bde10e73b20e2e350aa9",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 5
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "Doctoral Dissertation of North China Electric Power University",
-    "checkPrefix": true
+    "odd": "Chapter {number} {chapter}",
+    "even": "Doctoral Dissertation of North China Electric Power University"
    }
   },
   {
@@ -7217,6 +7811,10 @@
    "hash": "2f5bc4bcc381ef21d2a2350ba25c0588e8f26c71da8f2be2bd13be698e401e35",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 5
+   },
    "header": [
     "center",
     "华北电力大学硕士学位论文"
@@ -7291,9 +7889,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -7314,7 +7911,12 @@
    "cover": {
     "front": 1,
     "rest": 2
-   }
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "ncvcct-integrated-training-report",
@@ -7354,7 +7956,11 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "header": [
+    "center",
+    "{title}"
+   ]
   },
   {
    "id": "nefu-undergraduate-thesis",
@@ -7416,6 +8022,14 @@
    "hash": "fdba34bf9cd56fa3931404bfaca452e7ede62981ea58d2ae935298e10a1edde8",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 4
+    }
+   },
    "header": [
     "center",
     "东北师范大学硕士学位论文"
@@ -7431,6 +8045,11 @@
    "hash": "4d7619fb7def47747c7ddbfa381e35a1d54b4e12559298401b564bdeef2ec4b4",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 7
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "东北师范大学学士学位论文"
@@ -7446,6 +8065,14 @@
    "hash": "4fb9ec97694fd3467b9fd917786146822876cee15559ddfeb515b067c95aebc4",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "withEnglish": {
+     "front": 4,
+     "rest": 4
+    }
+   },
    "header": [
     "center",
     "东北师范大学硕士学位论文"
@@ -7461,6 +8088,11 @@
    "hash": "6cc2e66a6c2555cdf404285f6ca12957b06691d056dffa263c94b0018c7046ae",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -7493,6 +8125,10 @@
    "hash": "2cb9e604ae0d57f9ba485543af8b18310e1ab4445bcd61ff0110287327cc1fd5",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 7
+   },
    "footer": [
     "center",
     "{page}"
@@ -7503,7 +8139,15 @@
    "id": "neu-shenyang-graduate",
    "hash": "38da5b22e8df35a849aa9d374e91372a27e70c5f59773b815982365451abdc74",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 8,
+    "rest": 11
+   },
+   "footer": [
+    "center",
+    "－{page}－"
+   ]
   },
   {
    "id": "neurips-review",
@@ -7530,7 +8174,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -7549,7 +8194,18 @@
    "version": "2026.12.22",
    "cover": {
     "front": 6,
-    "rest": 7
+    "rest": 7,
+    "contentsFirst": true
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman",
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "{title}"
    }
   },
   {
@@ -7559,7 +8215,18 @@
    "version": "2026.12.22",
    "cover": {
     "front": 6,
-    "rest": 7
+    "rest": 7,
+    "contentsFirst": true
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman",
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
    }
   },
   {
@@ -7582,6 +8249,11 @@
    "hash": "8fefaa39375e2f672b966f2724b133336cbd5b1c1e56141c01bf24d118403fa5",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -7616,7 +8288,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 3,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -7626,7 +8299,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "contentsFirst": true
    }
   },
   {
@@ -7644,9 +8318,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -7664,9 +8337,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -7676,7 +8348,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -7685,8 +8358,7 @@
    "roman": "upperRoman",
    "running": {
     "odd": "南京工业大学本科生毕业设计（论文）",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "Chapter {number} {chapter}"
    }
   },
   {
@@ -7705,8 +8377,7 @@
    "roman": "upperRoman",
    "running": {
     "odd": "南京工业大学本科生毕业设计（论文）",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第{cnNumber}章 　{chapter}"
    }
   },
   {
@@ -7804,13 +8475,41 @@
    "id": "njust-graduate-thesis",
    "hash": "db79965f5e599020893086d1e1d3da94ba3da0d5326e88591a038dcbee8de1df",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 8,
+    "rest": 5
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "硕士学位论文 {title}",
+    "even": "{number} {chapter} 硕士学位论文"
+   }
   },
   {
    "id": "njust-undergraduate-thesis",
    "hash": "4ff9faa1534b603e4933b9a32ac61124189b2f87fa32e6b413d669dc58483449",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 8,
+    "rest": 5
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "毕业设计（论文）报告 {title}",
+    "even": "{number} {chapter} 毕业设计（论文）报告"
+   }
   },
   {
    "id": "njxzc-electronics-undergraduate-literature-translation",
@@ -7830,7 +8529,12 @@
    "header": [
     "center",
     "南京晓庄学院 2027 届本科毕业设计（论文）"
-   ]
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "njxzc-electronics-undergraduate-thesis-assignment",
@@ -7946,7 +8650,16 @@
    "id": "ntu-taiwan-graduate-thesis",
    "hash": "acfac410da1de69ffa960696e12bf7b65a3d4f5764d9c6f6d1fe0617d7f57b86",
    "purpose": "thesis",
-   "version": "2026.12.19"
+   "version": "2026.12.19",
+   "cover": {
+    "front": 1,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "ntu-teacher-education-undergraduate-design",
@@ -7993,7 +8706,12 @@
    "cover": {
     "front": 3,
     "rest": 6
-   }
+   },
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "nuaa-undergraduate-2026",
@@ -8060,7 +8778,8 @@
    "version": "2026.12.18.2",
    "cover": {
     "front": 4,
-    "rest": 11
+    "rest": 11,
+    "contentsFirst": true
    }
   },
   {
@@ -8101,6 +8820,10 @@
    "hash": "f64c803d3303811ef7e5acbee5bfef58affa1e1e508576b789c36aa781af38be",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -8126,6 +8849,7 @@
    "hash": "1b63c7363a9a0c74442812bb5764cf9a999bf9272ee701d543192c3b2c1d710b",
    "purpose": "thesis",
    "version": "2026.12.18.3",
+   "opening": "inline",
    "footer": [
     "center",
     "{page}"
@@ -8136,6 +8860,7 @@
    "hash": "94c7c5a8917ba347a7c91b8dae5cd102a7da80d4c623b374e1c8114e8728dcb3",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "opening": "contents",
    "footer": [
     "center",
     "{page}"
@@ -8165,8 +8890,9 @@
    "purpose": "thesis",
    "version": "2026.12.19",
    "cover": {
-    "front": 2,
-    "rest": 2
+    "front": 1,
+    "rest": 3,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -8206,9 +8932,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "西北农林科技大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "西北农林科技大学硕士学位论文"
    }
   },
   {
@@ -8244,9 +8969,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "西北农林科技大学 本科毕业论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "西北农林科技大学 本科毕业论文"
    }
   },
   {
@@ -8262,7 +8986,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -8275,15 +9000,19 @@
    "hash": "ab57b2330ec1b41b0545f742c44a632840207aec329eff19d876f1ecc90df35e",
    "purpose": "thesis",
    "version": "2026.12.22.3",
+   "cover": {
+    "front": 3,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "西北工业大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章　{chapter}",
+    "even": "西北工业大学硕士学位论文"
    }
   },
   {
@@ -8310,15 +9039,22 @@
    "hash": "67d4264970865867dda925777dbe11dd59cc1cd8937b7a276e3d8b31a6b331a3",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "lowerRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "西北大学博士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "西北大学博士学位论文"
    }
   },
   {
@@ -8339,6 +9075,15 @@
    "cover": {
     "front": 3,
     "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "宁夏大学硕士学位论文 第 {number} 章 {chapter}",
+    "even": "宁夏大学硕士学位论文 第 {number} 章 {chapter}"
    }
   },
   {
@@ -8368,7 +9113,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -8445,6 +9191,10 @@
    "hash": "3f012f6779fcfb81b684ce7ad5431a15f91bd7b363be433af92a163f7d74697d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 7,
+    "rest": 6
+   },
    "footer": [
     "center",
     "{page}"
@@ -8460,6 +9210,10 @@
    "hash": "b92e933ab11d8303717eea610cadfb93139ab1659f97e1d586ef9d1711a5b57d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 7,
+    "rest": 6
+   },
    "footer": [
     "center",
     "{page}"
@@ -8539,14 +9293,24 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 3
-   }
+    "rest": 3,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "oxford-oii-dphil",
    "hash": "2adc35b3d184417209944a704d04d0d975de1803ee575b43d988ae8b06bbf52b",
    "purpose": "thesis",
-   "version": "2026.12.16.3"
+   "version": "2026.12.16.3",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   }
   },
   {
    "id": "pajais-research-article-en-submission",
@@ -8631,6 +9395,11 @@
    "hash": "350e5ce65e1ef483ce6ca78b2dbd6ef067fb14d3f77392f91e9471d38b41a33c",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -8669,6 +9438,11 @@
    "hash": "5c67a5006c6baf13abe55fbee6be3e9c273bd8ebae4f0cbed8755714d972c94a",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "cover": {
+    "front": 3,
+    "rest": 4
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -8786,9 +9560,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -8827,9 +9600,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "青海大学硕士学位论文 {chapter}",
-    "even": "青海大学硕士学位论文 {chapter}",
-    "checkPrefix": true
+    "odd": "青海大学硕士学位论文 第{cnNumber}章 {chapter}",
+    "even": "青海大学硕士学位论文 第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -8839,7 +9611,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -8857,6 +9630,11 @@
    "hash": "93acec4f96a347c6565e0d4342e711ac6c7c0cbe3a9bec7cfd266cb567808a9c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "contentsFirst": true
+   },
    "header": [
     "center",
     "齐鲁工业大学本科毕业论文（设计）"
@@ -8948,7 +9726,11 @@
    "id": "rice-dissertation-thesis",
    "hash": "37033c94ef4fde2c7b60ac3a0fab4d7d3210d710dea626e9e633e278db86d2de",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   }
   },
   {
    "id": "richtmann-journals-en-research-submission",
@@ -9051,6 +9833,12 @@
    "hash": "21789d7618a9e37e73c0d1bab24e10ea4b6d7719e0a830f8680b7c0e7925d49f",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "contentsFirst": true
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "上海商学院本科毕业论文 {title}"
@@ -9234,6 +10022,12 @@
    "hash": "f68b851091ff62cd3bc8e35f285636c3d1557a90eecb5b96a249ee778c2713f4",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 3,
+    "rest": 5,
+    "end": 1
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -9249,6 +10043,11 @@
    "hash": "306553f7aaf7ad1f80e43923b9a05edafd379966c79bc856cd888bfe0a7c1355",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 3,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -9308,6 +10107,11 @@
    "hash": "fdf758d1c1a32b9a4bf26e01b227499f5e1f00ab0906d1ee3828a1a86074ee0e",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "四川大学工程管理硕士(MEM)学位论文"
@@ -9323,6 +10127,11 @@
    "hash": "7e8a7e70600442a270a7178703ab752ad6d29f2db34ca3031d51b127405a6235",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "四川大学本科毕业论文（设计） {title}"
@@ -9354,9 +10163,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华南理工大学博士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "华南理工大学博士学位论文"
    }
   },
   {
@@ -9374,9 +10182,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华南理工大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "华南理工大学硕士学位论文"
    }
   },
   {
@@ -9400,9 +10207,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华南理工大学博士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "华南理工大学博士学位论文"
    }
   },
   {
@@ -9420,9 +10226,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华南理工大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "华南理工大学硕士学位论文"
    }
   },
   {
@@ -9451,15 +10256,18 @@
    "hash": "3c2301ea77b418b06159912fb409d3a857ebdf4133518b58e627391e19765ff4",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 4,
+    "rest": 4
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "华南理工大学学士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "华南理工大学学士学位论文"
    }
   },
   {
@@ -9512,7 +10320,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -9526,11 +10335,17 @@
    "version": "2026.12.22.2",
    "cover": {
     "front": 2,
-    "rest": 3
+    "rest": 3,
+    "contentsFirst": true
    },
    "header": [
     "center",
     "山东师范大学学士学位论文"
+   ],
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
    ]
   },
   {
@@ -9587,6 +10402,10 @@
    "hash": "6ca0e05fcd6cdde68a66c51f470447dde912863ad819b0cffc8ea14bc09326c8",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
    "header": [
     "center",
     "山东大学本科毕业论文（设计）"
@@ -9614,10 +10433,19 @@
    "hash": "67ddf1894301f1e95e481ff1556a6ac8b40eaf8e019b747e016502469820287e",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 5,
+    "rest": 7
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "山东科技大学硕士学位论文"
+   }
   },
   {
    "id": "sdust-regular-undergraduate",
@@ -9634,9 +10462,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "山东科技大学毕业设计（论文） {chapter}",
-    "even": "山东科技大学毕业设计（论文） {chapter}",
-    "checkPrefix": true
+    "odd": "山东科技大学毕业设计（论文） 第 {number} 章 {chapter}",
+    "even": "山东科技大学毕业设计（论文） 第 {number} 章 {chapter}"
    }
   },
   {
@@ -9650,6 +10477,11 @@
    "hash": "18e6913e8b537728f23340b481cf4ec1e6ecd7c7e89c2958d4d93b023549089b",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -9683,6 +10515,10 @@
    "hash": "1ef1c6f9ab169a1d89c02df750cf54333e5236cbdcead6987ab9e49afb51386c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 4,
+    "rest": 4
+   },
    "footer": [
     "center",
     "{page}"
@@ -9696,7 +10532,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 4,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 2
    },
    "header": [
     "center",
@@ -9705,7 +10542,8 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "shandong-agricultural-sciences-cn-submission",
@@ -9781,6 +10619,16 @@
    "cover": {
     "front": 4,
     "rest": 5
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{chapter}",
+    "even": "{title}"
    }
   },
   {
@@ -9982,6 +10830,16 @@
    "cover": {
     "front": 2,
     "rest": 4
+   },
+   "evenFooter": "right",
+   "footer": [
+    "left",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
    }
   },
   {
@@ -10006,12 +10864,14 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 3
+    "rest": 3,
+    "romanStart": 2
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "shou-engineering-undergraduate-literature-review",
@@ -10032,7 +10892,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -10073,7 +10934,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    }
   },
   {
@@ -10089,7 +10951,8 @@
    "version": "2026.12.18.2",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -10108,7 +10971,8 @@
    "version": "2026.12.18.2",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -10133,7 +10997,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 1,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -10145,7 +11010,16 @@
    "id": "shzu-graduate-thesis",
    "hash": "5bf8133c60820cb0dcfdb656db1e07c12e1996a755934bfd506c4b1404e771af",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "shzu-pharmacy-masters-practice-assessment",
@@ -10229,12 +11103,14 @@
    "version": "2026.12.22",
    "cover": {
     "front": 3,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 3
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "sisu-graduate-course-paper",
@@ -10258,7 +11134,15 @@
    "id": "sjtu-graduate",
    "hash": "e0c495c874c71794411268b38ece3f4ca3b2ecb0d524bd98600b864bb9d650cc",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   }
   },
   {
    "id": "sjtu-masters-midterm-report",
@@ -10311,9 +11195,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "上海交通大学学位论文 {chapter}",
-    "even": "上海交通大学学位论文 {chapter}",
-    "checkPrefix": true
+    "odd": "上海交通大学学位论文 第{cnNumber}章 {chapter}",
+    "even": "上海交通大学学位论文 第{cnNumber}章 {chapter}"
    }
   },
   {
@@ -10326,13 +11209,23 @@
    "id": "smu-graduate-thesis",
    "hash": "e7bfd7d3309235fe52232188f413a12355153bbe18720d9e3389e1fbdd18a7a6",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "end": 1
+   }
   },
   {
    "id": "smu-self-study-undergraduate-thesis",
    "hash": "e60a3ec222e5986f183660cb8b78afc7ed94ae4be3b3d7e63ec817df753ece77",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "end": 1
+   },
    "header": [
     "center",
     "南方医科大学自学考试毕业论文"
@@ -10360,12 +11253,14 @@
    "version": "2026.12.18",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 2
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "snnu-humanities-social-sciences-journal-cn-submission",
@@ -10378,6 +11273,10 @@
    "hash": "2e9958438b820019016540ac254020703bffcc2706a3adec4893bfee623ced2e",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -10460,7 +11359,15 @@
    "id": "stanford-axess-thesis",
    "hash": "d8308ab906f10293d11ee8bf5554bcce99bca4f5cc59b708894f2726501efc82",
    "purpose": "thesis",
-   "version": "2026.12.19"
+   "version": "2026.12.19",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ]
   },
   {
    "id": "statistical-research-cn-submission",
@@ -10589,6 +11496,10 @@
     "front": 3,
     "rest": 4
    },
+   "header": [
+    "center",
+    "苏州大学本科生毕业设计（论文）"
+   ],
    "footer": [
     "center",
     "-{page}-"
@@ -10604,7 +11515,16 @@
    "id": "sues-2027-undergraduate-thesis",
    "hash": "b3bcadbb6e0d542cc91242caf5eefad7522d00d92277672d6bcf98d7ac76dbd4",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 4,
+    "contentsFirst": true
+   },
+   "header": [
+    "center",
+    "上海工程技术大学毕业设计（论文） {title}"
+   ]
   },
   {
    "id": "sues-undergraduate-thesis-assessment-sheet",
@@ -10647,7 +11567,15 @@
    "id": "sufe-undergraduate-thesis",
    "hash": "a091c7768fe0d56032035df4ffa87d1c25ea5c44dbd5ecbb3e27d8c0dd683e01",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ]
   },
   {
    "id": "sufe-undergraduate-thesis-proposal",
@@ -10712,7 +11640,20 @@
    "id": "swpu-masters-thesis",
    "hash": "9a35ccc9ca6b5b2c34635311b47936272593665097e821e06b04b9e06bd1db5a",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "西南石油大学学术学位硕士研究生学位论文",
+    "even": "{title}"
+   }
   },
   {
    "id": "swpu-undergraduate-thesis",
@@ -10726,7 +11667,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{title}",
+    "even": "西南石油大学本科毕业设计（论文）"
+   }
   },
   {
    "id": "swu-academic-graduate-thesis",
@@ -10735,7 +11680,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 4,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -10743,9 +11689,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "西南大学硕士学位论文{chapter}",
-    "even": "西南大学硕士学位论文{chapter}",
-    "checkPrefix": true
+    "odd": "西南大学硕士学位论文 {number}. {chapter}",
+    "even": "西南大学硕士学位论文 {number}. {chapter}"
    }
   },
   {
@@ -10755,8 +11700,13 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "contentsFirst": true
    },
+   "header": [
+    "center",
+    "西南大学硕士学位论文"
+   ],
    "footer": [
     "center",
     "{page}"
@@ -10769,8 +11719,9 @@
    "purpose": "thesis",
    "version": "2026.12.22.2",
    "cover": {
-    "front": 1,
-    "rest": 5
+    "front": 2,
+    "rest": 4,
+    "contentsFirst": true
    },
    "footer": [
     "center",
@@ -10782,7 +11733,18 @@
    "id": "swufe-academic-master-thesis",
    "hash": "75674779594837e9ee4ba710f66541f9cc520dfe0385fb6182e48a1f5fe7e534",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 6
+   },
+   "trailingReview": true,
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "swufe-computing-undergraduate-internship-handbook",
@@ -10795,6 +11757,11 @@
    "hash": "a57b0ac5ebf8bafc39928fcaaea85ff51cb617aa93af9e7d7edbf206b699ae7e",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -10811,6 +11778,11 @@
    "hash": "713eebb29fc2fc07cd3067f3d78d628941ca9305c51212394778220176a91119",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -10843,32 +11815,80 @@
    "version": "2026.12.18",
    "cover": {
     "front": 1,
-    "rest": 3
+    "rest": 3,
+    "contentsFirst": true
    }
   },
   {
    "id": "sxu-english-graduate-thesis",
    "hash": "c97e0356a5e9b8b81ef4053bf6c747fbffa6f0d8d8f286e267921e25014c5dfb",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 8
+   },
+   "trailingReview": true,
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "Chapter {number} {chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "sxu-humanities-graduate-thesis",
    "hash": "b7df835ed9c3a11e1f146e9c3e710afed8695053b6939ca2f15b6980148bbbd8",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 8
+   },
+   "trailingReview": true,
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "sxu-regular-undergraduate-thesis",
    "hash": "70936e8e83ca4e7df38f39ce8c1f26c43a536a9cf45eb9c665dfa8121a2c6fc6",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "opening": "inline",
+   "footer": [
+    "right",
+    "{page}"
+   ]
   },
   {
    "id": "sxu-science-graduate-thesis",
    "hash": "db8419043f9df423435b4ac1888084aa1d65c9e89581015caadbd8eeebe96abb",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 3,
+    "rest": 8
+   },
+   "trailingReview": true,
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "sxu-self-study-english-undergraduate-thesis",
@@ -10878,7 +11898,12 @@
    "cover": {
     "front": 1,
     "rest": 4
-   }
+   },
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "sxu-self-study-undergraduate-proposal",
@@ -10893,8 +11918,14 @@
    "version": "2026.12.18",
    "cover": {
     "front": 1,
-    "rest": 3
-   }
+    "rest": 3,
+    "contentsFirst": true
+   },
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "sxzy-business-placement-report",
@@ -10907,6 +11938,11 @@
    "hash": "87b2eabbf02b445324481f04893e25eaed74868e802197bb33e526f1da9a1db1",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11179,7 +12215,20 @@
    "id": "thesis-zh-gb",
    "hash": "6f488cb931378170a5e06703d84bf26f788185d6c09125aa2ad10c32d8db9cd4",
    "purpose": "thesis",
-   "version": "2.0.0"
+   "version": "2.0.0",
+   "cover": {
+    "front": 1,
+    "rest": 4
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   }
   },
   {
    "id": "tiangong-graduate-thesis",
@@ -11196,9 +12245,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "天津工业大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "天津工业大学硕士学位论文"
    }
   },
   {
@@ -11226,6 +12274,10 @@
     "front": 1,
     "rest": 4
    },
+   "header": [
+    "center",
+    "太原工业学院毕业设计（论文）"
+   ],
    "footer": [
     "center",
     "{page}"
@@ -11260,9 +12312,8 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "天津大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "天津大学硕士学位论文"
    }
   },
   {
@@ -11295,6 +12346,7 @@
    "hash": "e43587fae0e862821c8441532b8c1f6163908b39e5240ea8118107ca1118f516",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "opening": "contents",
    "footer": [
     "center",
     "-{page}-"
@@ -11327,15 +12379,19 @@
    "hash": "0a1d1ee124a03035bf4ea736b3c4d3e35a3b341a3b31a714931b8e4f617cb9a7",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 7
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章　{chapter}",
+    "even": "第 {number} 章　{chapter}"
    }
   },
   {
@@ -11409,15 +12465,23 @@
    "hash": "c72d78e65a045d5bd0f01f3811267efa68386b3907394acdb3e2d92e813aa4c6",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 6,
+    "withEnglish": {
+     "front": 3,
+     "rest": 5
+    }
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -11434,13 +12498,28 @@
    "cover": {
     "front": 2,
     "rest": 4
-   }
+   },
+   "evenFooter": "right",
+   "footer": [
+    "left",
+    "{page}"
+   ]
   },
   {
    "id": "tudelft-doctoral-dissertation",
    "hash": "57ba8ef68a1a1432f639e224a02c1065061dc3f15de0d9c7e24609a32540c1c6",
    "purpose": "thesis",
-   "version": "2026.12.16.3"
+   "version": "2026.12.16.3",
+   "cover": {
+    "front": 3,
+    "rest": 3,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "tust-undergraduate-thesis",
@@ -11466,6 +12545,11 @@
    "hash": "6541d7dfcb0d09ead6dd8b65a1128d3cd53624b55c6f2ae5c8827574ea4ba22d",
    "purpose": "thesis",
    "version": "2026.12.22.3",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11477,10 +12561,16 @@
    "hash": "d7a765aaa61c94fe2e55e1e3617bd6180b54a6087a3cd3b7b7b29faea4500e8d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3,
+    "romanStart": 3
+   },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "uai-conference-2027",
@@ -11492,56 +12582,127 @@
    "id": "ubc-okanagan-graduate-thesis",
    "hash": "9de544d8f804f8f630b28f50c1d3adf135d3ffd229c89e7cfe3767fb43a7bcdd",
    "purpose": "thesis",
-   "version": "2026.12.16.3"
+   "version": "2026.12.16.3",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "romanStart": 3
+   },
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "ubc-vancouver-graduate-thesis",
    "hash": "7e08121fa23af9c7fb5a9f31c3b2e8cbbc84857544af7573b2fda645738c31f8",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5,
+    "romanStart": 3
+   },
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "ucas-graduate",
    "hash": "68fad456c952675c5f635b243a32388bc242500913a8c393c17a8884ede58caa",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 7,
+    "withEnglish": {
+     "front": 4,
+     "rest": 7
+    }
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "ucas-undergraduate",
    "hash": "ecd6ed9f83844e1084cd37eef96d1fac7a1ebe2db8c6cbc406454e1d7f4925c9",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 7,
+    "withEnglish": {
+     "front": 4,
+     "rest": 7
+    }
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第 {number} 章　{chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "ucl-doctoral-thesis",
    "hash": "8b16fac20f8e467b1617f801fba74cb0c74bfb9a0bda82455993399ad71e0ddc",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "cover": {
+    "front": 2,
+    "rest": 4
+   }
   },
   {
    "id": "ucsd-dissertation-thesis",
    "hash": "087c130a06425575bad2c412dccb8b9dcfdd82b4c2d106bc9e8147c981a8a827",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 3,
+    "rest": 4,
+    "romanStart": 4,
+    "contentsFirst": true
+   },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "lowerRoman"
   },
   {
    "id": "uestc-graduate-thesis",
    "hash": "eaf7b327e4b5f892ea95a52a30e109b4da7f2bc5b505bc8695e081d74e4680e9",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 4,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "电子科技大学硕士 学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章　{chapter}",
+    "even": "电子科技大学硕士 学位论文"
    }
   },
   {
@@ -11601,18 +12762,29 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 2
    },
    "header": [
     "right",
     "江苏大学本科毕业设计（论文）"
-   ]
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "um-doctoral-thesis-en",
    "hash": "f8167d7abe4ea4f87e56c61ce7b91e8e041cfb74d81f99bc801b44e1351e1f5c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11623,13 +12795,22 @@
    "id": "unc-charlotte-dissertation-thesis",
    "hash": "90d12ecf04d3b6c0de31c0d90338b6c34a26bc5a83a1efd4b1c56bb6ad0056e5",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   }
   },
   {
    "id": "unimelb-research-thesis",
    "hash": "e7fe0a7637ddff9b1b8e8d16fd64525d158aecdff905cb0c52c7a0495165dd61",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11647,6 +12828,11 @@
    "hash": "5514d303c2d7032eaf07715741df98907df1ce8fa944defe159e533d105c6fca",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11657,7 +12843,11 @@
    "id": "uo-dissertation-thesis",
    "hash": "2dc9fdf1e5fc3d40959f2499e952c7ab9d7fc1d0125b2c09f4a19288ed184813",
    "purpose": "thesis",
-   "version": "2026.12.22.2"
+   "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   }
   },
   {
    "id": "upc-east-graduate-thesis",
@@ -11675,8 +12865,7 @@
    "roman": "lowerRoman",
    "running": {
     "odd": "中国石油大学（华东）学术硕士学位论文",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第 {number} 章 {chapter}"
    }
   },
   {
@@ -11697,7 +12886,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "第 {number} 章 {chapter}"
+   }
   },
   {
    "id": "upc-graduate-innovation-fund-project-final-report",
@@ -11710,6 +12903,11 @@
    "hash": "716d399edc01213ac4b2f0ee68bf6f97a30e2d2982037ac65335044e2c090ec4",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 9
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11745,6 +12943,11 @@
    "hash": "e188730011fef644c4fa6f31ec6c60dcd118262ef5c3b881fec2f2514cea9e8d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 3,
+    "contentsFirst": true
+   },
    "footer": [
     "center",
     "{page}"
@@ -11762,15 +12965,22 @@
    "hash": "a4df00e65f7d35494ff2e9aaf9461857ccb9af4922fe5239a59fc3d850546872",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "上海理工大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "上海理工大学硕士学位论文"
    }
   },
   {
@@ -11781,6 +12991,16 @@
    "cover": {
     "front": 4,
     "rest": 7
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "lowerRoman",
+   "running": {
+    "odd": "{title}",
+    "even": "上海理工大学本科毕业论文（设计）"
    }
   },
   {
@@ -11788,6 +13008,11 @@
    "hash": "fda3d5b1750623e44213fbb6736bf124dc5b0da8f970dd7080eaf570f35fe277",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "cover": {
+    "front": 6,
+    "rest": 11
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11803,6 +13028,11 @@
    "hash": "f24d13240cdb7661c7f164cabc6a50e0167229fae471ef5a34ad842ba53efcfb",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 6,
+    "rest": 11
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -11927,6 +13157,10 @@
    "hash": "9712504ca098ad39058b98b3f1dc21c879ae5bf744b4b01dfe7bf48499032d51",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -12043,6 +13277,11 @@
    "hash": "0ea662b95a535c610790a01435e84cf1cc710c5b75cdc0a8574a7733ddf1ca43",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "end": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -12053,6 +13292,10 @@
    "hash": "314230ccd30d27abc69622e1180ac8ec7a5bb6a55ed909aa6bd6d7d297dfb366",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 1
+   },
    "footer": [
     "center",
     "{page}"
@@ -12089,7 +13332,17 @@
    "version": "2026.12.22",
    "cover": {
     "front": 4,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{title}",
+    "even": "武汉大学硕士学位论文"
    }
   },
   {
@@ -12129,6 +13382,12 @@
    "hash": "47bf41bd28921362d83368a77390402ffc48c7d1688acef8250c4060e0da27ab",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 1,
+    "rest": 5,
+    "contentsFirst": true
+   },
+   "trailingReview": true,
    "header": [
     "center",
     "温州医科大学硕士学位论文"
@@ -12187,6 +13446,10 @@
    "hash": "75fb58d4143a74f2f34e3630b5484d8217d9e3472f2ba183ec1cc9cc1026b064",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 4
+   },
    "footer": [
     "center",
     "{page}"
@@ -12233,6 +13496,10 @@
    "hash": "7209aff88447a369dd21fe5f9c45b5d26b0fca0307522d73e1a063070b8cc8a9",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 3
+   },
    "header": [
     "center",
     "西安美术学院学士学位毕业论文"
@@ -12279,6 +13546,16 @@
    "cover": {
     "front": 5,
     "rest": 4
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第 {number} 章 {chapter}",
+    "even": "西安建筑科技大学硕士学位论文"
    }
   },
   {
@@ -12298,6 +13575,10 @@
    "hash": "d98be30ffb7303e49f1ff5a89e1216ede9f54a71b607439ff71e9d9e4ad24fbf",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 7
+   },
    "footer": [
     "center",
     "{page}"
@@ -12309,6 +13590,10 @@
    "hash": "cc590415848240d4ca84a222269384920fd68a6a17188c5a2e6ddc95021e2a58",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "cover": {
+    "front": 8,
+    "rest": 7
+   },
    "footer": [
     "center",
     "{page}"
@@ -12346,20 +13631,45 @@
    "version": "2026.12.22.2",
    "cover": {
     "front": 1,
-    "rest": 3
+    "rest": 3,
+    "contentsFirst": true
    }
   },
   {
    "id": "xjtu-undergraduate-thesis",
    "hash": "f9b39b444d473f4978d6c8808e8f15bc2a1df7b1aff6f3dcba04c88f3b281c67",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 1,
+    "rest": 7
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "西安交通大学本科毕业设计（论文）"
+   }
   },
   {
    "id": "xju-science-academic-master-thesis",
    "hash": "41358b402a46902b5afd92e0231adfa2225d31d20f0d8cfc6861117ec25acbc7",
    "purpose": "thesis",
-   "version": "2026.12.22.3"
+   "version": "2026.12.22.3",
+   "cover": {
+    "front": 1,
+    "rest": 5
+   },
+   "trailingReview": true,
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "xju-undergraduate-thesis",
@@ -12368,7 +13678,8 @@
    "version": "2026.12.22.3",
    "cover": {
     "front": 3,
-    "rest": 4
+    "rest": 4,
+    "romanStart": 3
    },
    "header": [
     "center",
@@ -12377,13 +13688,18 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "xlgy-wind-power-vocational-design",
    "hash": "14874ef25f9827db3f7adc1aec3002625ffac9bf45aa76c3e1c5675fe147cf8b",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 3
+   },
    "footer": [
     "center",
     "{page}"
@@ -12396,12 +13712,18 @@
    "version": "2026.12.19",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "romanStart": 2
    },
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "第{cnNumber}章 {chapter}",
+    "even": "{title}"
+   }
   },
   {
    "id": "xpu-academic-masters-thesis",
@@ -12411,6 +13733,16 @@
    "cover": {
     "front": 3,
     "rest": 4
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{number} {chapter}",
+    "even": "西安工程大学硕士学位论文"
    }
   },
   {
@@ -12458,7 +13790,8 @@
    "version": "2026.12.19",
    "cover": {
     "front": 3,
-    "rest": 3
+    "rest": 3,
+    "romanStart": 3
    },
    "header": [
     "center",
@@ -12467,7 +13800,8 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "xzit-2027-undergraduate-thesis",
@@ -12509,7 +13843,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 5
+    "rest": 5,
+    "romanStart": 3
    }
   },
   {
@@ -12616,13 +13951,26 @@
    "id": "ynu-standard-undergraduate-thesis",
    "hash": "ff3fb777ba3f70bf5306d69c488984d158d55cee69cf263908315a0350426f78",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true
   },
   {
    "id": "ysu-graduate-thesis",
    "hash": "db1b608ab93c4a97fddac0bca9bb8b57acb72ba53b55d27f3140ee23101f1a09",
    "purpose": "thesis",
-   "version": "2026.12.22"
+   "version": "2026.12.22",
+   "cover": {
+    "front": 4,
+    "rest": 5,
+    "withEnglish": {
+     "front": 6,
+     "rest": 5
+    }
+   }
   },
   {
    "id": "ytu-humanities-annual-paper",
@@ -12651,16 +13999,24 @@
    ],
    "roman": "upperRoman",
    "running": {
-    "odd": "{chapter}",
-    "even": "扬州大学硕士学位论文",
-    "checkPrefix": true
+    "odd": "第 {number} 章 {chapter}",
+    "even": "扬州大学硕士学位论文"
    }
   },
   {
    "id": "yzu-undergraduate-thesis",
    "hash": "73ff09eecaeaf3b633280a38243da2d094a9ad130033351f65d83eae3c972f30",
    "purpose": "thesis",
-   "version": "2026.12.18"
+   "version": "2026.12.18",
+   "opening": "inline",
+   "header": [
+    "center",
+    "扬州大学本科生毕业设计（论文）"
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ]
   },
   {
    "id": "zafu-graduate-thesis",
@@ -12670,6 +14026,15 @@
    "cover": {
     "front": 2,
     "rest": 5
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "{chapter}",
+    "even": "浙江农林大学硕士学位论文"
    }
   },
   {
@@ -12679,7 +14044,8 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 4
+    "rest": 4,
+    "contentsFirst": true
    },
    "header": [
     "center",
@@ -12741,6 +14107,14 @@
    "hash": "a33fdbe96a7b75b25cacf07cdca0cc81143f19ed8986e99639d7ace4b16f9b33",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 2,
+    "rest": 4,
+    "withEnglish": {
+     "front": 3,
+     "rest": 4
+    }
+   },
    "footer": [
     "center",
     "{page}"
@@ -12770,6 +14144,11 @@
    "hash": "b3e708618bbf0ae7b29fbcf49535735896db393533368a5258d457f51876c795",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "cover": {
+    "front": 2,
+    "rest": 5
+   },
+   "trailingReview": true,
    "footer": [
     "right",
     "{page}"
@@ -12844,6 +14223,11 @@
    "hash": "7b1df9e854f30e56d8105d34af3ca5bdcf52dba7426abb3b856f16a67c8a4434",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 2,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -12855,6 +14239,11 @@
    "hash": "0581445b172ec090685f76c552e538f7c05d1ca435236bb7ef825ec84b669f08",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "cover": {
+    "front": 2,
+    "rest": 7
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -12924,6 +14313,16 @@
    "cover": {
     "front": 3,
     "rest": 4
+   },
+   "evenFooter": "left",
+   "footer": [
+    "right",
+    "{page}"
+   ],
+   "roman": "upperRoman",
+   "running": {
+    "odd": "浙江大学硕士学位论文 {number} {chapter}",
+    "even": "浙江大学硕士学位论文 {number} {chapter}"
    }
   },
   {
@@ -12963,6 +14362,11 @@
    "hash": "85ae8240298a2a26648d4a83e7021a863a88ca9ab2a3de8be1a3cca517c88c07",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "cover": {
+    "front": 4,
+    "rest": 6
+   },
+   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -12985,7 +14389,12 @@
    "header": [
     "center",
     "浙江工业大学本科生毕业论文（设计）"
-   ]
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "roman": "upperRoman"
   },
   {
    "id": "zjxz-2027-humanities-undergraduate-thesis",
@@ -13062,8 +14471,7 @@
    "roman": "upperRoman",
    "running": {
     "odd": "{title}",
-    "even": "{chapter}",
-    "checkPrefix": true
+    "even": "第{cnNumber}章 {chapter}"
    }
   },
   {

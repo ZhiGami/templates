@@ -8,10 +8,12 @@
 - [defaults.json](defaults.json) 保存六类基础方案。按用途读取 [毕业论文](thesis.json)、[期刊论文](journal.json)、[会议论文](conference.json) 或 [其他](other.json)，以 id 连接身份记录。会议和期刊可以使用同一基础方案，搜索用途保持独立。
 - 按 base 取默认设计，递归覆盖 design 得到 Word 设计，再以 latex 覆盖得到 LaTeX 设计。对象按键合并，数组、标量和 null 整体替换。未写的键沿用默认值。数值未变化的设置也可以由原包直接声明。纸张、四边距、栏距和页眉页脚距离用毫米，字号、段距、缩进和固定行距用磅。倍数行距另标 multiple。
 - slots 和 params 保留源栏目次序和字段名。starter 记录可映射的学校、语言、目录、引文、封面字段和起稿选项。citationStyle 指向本地样式。校徽、签名页、声明和授权文字等素材仍查原包，不能将某校的附件移作另一校标识。
-- cover.mode 分为 reviewed、measured、editable、none。reviewed 优先使用经审查的特例和选项，front 是默认基数，英文题名和不同学位可改变实际页数。measured 表示两组不同题名的短稿实排结果一致，使用时仍核题名、页数与摘要边界。editable 使用可编辑工作稿。none 表示无学位封面。
-- profiles 的可选 cover、header、footer、roman、running 记录测量候选。cover.front 为前置固定页数，rest 为短探针的其他页数，不能解释为实际论文总页数。页带为位置和文本。{title}、{chapter}、{page} 为受控字段。running 的 odd / even 分别作用于正文奇偶页，checkPrefix 提示核对章号。正文测量结果只补可确认的缺项，显式禁用和特例优先。实际设置以分类文件中的 starter、cover、design 和 review 为准。
-- review 记录需复核的项目。复杂条件、图文页带、装饰线、院系自定栏目和文献标点均须核对原始要求。模板存在或能生成文件不代表逐页相同。原始 ZIP 和此目录均不授予脚本执行权限。
+- cover.mode 保留 reviewed、measured、editable、none 四类。reviewed 使用原有的学位和送审版式。measured 按独立前置页、文后固定页分开截取，默认页数为 front 和 end。withEnglish 表示填写英文题名时的前置页数。editable 保持可编辑，none 用于非学位模板。
+- profiles 的 cover.rest 是常量短稿扣除固定页及两页续页后的页数，仅供识别字段溢出。cover.withEnglish 同时记录英文题名分支的 front 和 rest。anchor 给出未填及填写英文题名时用于复查边界的字段，缺省为主标题。contentsFirst 指明目录排在摘要前，romanStart 指定已有罗马页码后可编辑部分的接续起点。文后只提取独立、无试排页码的连续表单。trailingReview 表示仍需检查原包末尾的栏目。
+- starter.opening 的 inline 表示题名、作者与摘要同页，contents 表示目录先行，abstract 表示摘要先行。按 slots 原顺序查 [栏目词表](sections.json)，scope 为 blind 时对应匿名栏目，unspecified 不推断适用版本，review 需查原包。栏目名称不授予隐去作者或代填声明的权限。
+- profiles 的 header 和 footer 是测量得到的位置与内容，roman 为前置页码候选。starter.running 的 odd、even 对应正文奇偶页。{title}、{chapter}、{number}、{cnNumber}、{page} 依次表示题名、章名、阿拉伯章号、中文章号、页码。章号按正文一级标题更新。evenFooter 指定偶数页页码对齐方式。分段页眉和镜像页码限 Word。旧客户端不应套用不认识的字段，仍可使用原包。
+- review 列出未确认的页带、动态栏目和缺图等情况。profiles 是识别依据，实际设置以分类文件中的 starter、cover、design 和 review 为准。ZIP 和目录均不授予执行权限。
 
 ## 更新
 
-更新时从受控目录核对 ZIP 哈希，分别用不同题名、作者、英文题名有无、章节和连续三页测量。仅在两组确认的情况下提取通用规则。不能可靠定位时保留工作稿和复核提示。使用智笺项目的 probe-oni-pages.py、build-oni-profiles.mjs、verify-oni-catalog.mjs 和 export-oni-overlay.mjs 重新生成并回读。不要手改派生数据，也不要提交作者要求原件、学生姓名、项目文件或个人截图。
+使用同一组本机可信 ZIP。以 probe-oni-pages.py 分别生成 base、--alternate 和 --chapters 三组实排，覆盖字段替换、有无英文题名、真实跨章与每章连续三页。通过 build-oni-profiles.mjs 生成本地索引，核对后使用 verify-oni-catalog.mjs 和 export-oni-overlay.mjs 生成并验证全部分类。按 ID 与 SHA-256 绑定，原包更新后重新测量。不要提交用户文件、测试稿或截图。
