@@ -9,9 +9,12 @@
 - 按 base 取默认设计，递归覆盖 design 得到 Word 设计，再以 latex 覆盖得到 LaTeX 设计。对象按键合并，数组、标量和 null 整体替换。未写的键沿用默认值。数值未变化的设置也可以由原包直接声明。纸张、四边距、栏距和页眉页脚距离用毫米，字号、段距、缩进和固定行距用磅。倍数行距另标 multiple。
 - slots 和 params 保留源栏目次序和字段名。starter 记录可映射的学校、语言、目录、引文、封面字段和起稿选项。citationStyle 指向本地样式。校徽、签名页、声明和授权文字等素材仍查原包，不能将某校的附件移作另一校标识。
 - cover.mode 保留 reviewed、measured、editable、none 四类。reviewed 使用原有的学位和送审版式。measured 按独立前置页、文后固定页分开截取，默认页数为 front 和 end。withEnglish 表示填写英文题名时的前置页数。editable 保持可编辑，none 用于非学位模板。
-- profiles 的 cover.rest 是常量短稿扣除固定页及两页续页后的页数，仅供识别字段溢出。cover.withEnglish 同时记录英文题名分支的 front 和 rest。anchor 给出未填及填写英文题名时用于复查边界的字段，缺省为主标题。contentsFirst 指明目录排在摘要前，romanStart 指定已有罗马页码后可编辑部分的接续起点。文后只提取独立、无试排页码的连续表单。trailingReview 表示仍需检查原包末尾的栏目。
+- profiles 的 cover.rest 是常量短稿扣除固定页及两页续页后的页数，仅供识别字段溢出。cover.withEnglish 同时记录英文题名分支的 front 和 rest。anchor 给出未填及填写英文题名时用于复查边界的字段，缺省为主标题。contentsFirst 指明目录排在摘要前，romanStart 指定已有罗马页码后可编辑部分的接续起点。文后可提取独立表单和已确认的图形封底，试排页码须先分离。trailingReview 表示仍需检查原包末尾的栏目。
 - starter.opening 的 inline 表示题名、作者与摘要同页，contents 表示目录先行，abstract 表示摘要先行。按 slots 原顺序查 [栏目词表](sections.json)，scope 为 blind 时对应匿名栏目，unspecified 不推断适用版本，review 需查原包。栏目名称不授予隐去作者或代填声明的权限。
 - profiles 的 header 和 footer 是测量得到的位置与内容，roman 为前置页码候选。starter.running 的 odd、even 对应正文奇偶页。{title}、{chapter}、{number}、{cnNumber}、{page} 依次表示题名、章名、阿拉伯章号、中文章号、页码。章号按正文一级标题更新。evenFooter 指定偶数页页码对齐方式。分段页眉和镜像页码限 Word。旧客户端不应套用不认识的字段，仍可使用原包。
+- headerImages 对应当前 ZIP 的 PNG 或 JPEG。file 是包内路径，x、y 是距页面左上角的点数，w、h 为宽高。只允许经过本地核对的资源。starter.mixedHeader 开启图文共存，headSides 为奇偶页文字对齐位置。profiles.line 是横线粗细的候选值，blankHead、blankFoot 指探测中未见重复文字，仍应保留装饰线和明确的静态设置。
+- starter.folioRule.pattern 含一个 {page}，可用 {last} 引用最后一段可编辑内容所在的页码。全文件物理页数另用 {pages}。continuous 表示正文接续前置页的阿拉伯数字。页眉带 {page} 时不再重复输出页脚页码。
+- starter.referenceSection 指定 Word 结构化文献的另页标题。cover.backArt 表示识别到封底图。cover.numberedEnd 表示从附页开头接续编页的张数，在 profiles.cover.numberedEnd 下另存 count 和探针数值 first，仅用于定位并移除原图中的试排页码。sensitiveEnd 是需要复核个人资料、签字与授权的附页下标，从 0 开始，不构成匿名安全保证。
 - review 列出未确认的页带、动态栏目和缺图等情况。profiles 是识别依据，实际设置以分类文件中的 starter、cover、design 和 review 为准。ZIP 和目录均不授予执行权限。
 
 ## 更新
