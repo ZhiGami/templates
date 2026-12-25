@@ -9749,7 +9749,10 @@
     "title",
     "author",
     "student",
-    "adviser"
+    "adviser",
+    "graduationYear",
+    "cohort",
+    "major"
    ],
    "university": "广州商学院",
    "contentsIndent": 12
@@ -11120,6 +11123,7 @@
     "student",
     "department",
     "adviser",
+    "graduationYear",
     "cohort",
     "rank",
     "major"
@@ -11212,6 +11216,7 @@
     "author",
     "adviser",
     "date",
+    "graduationYear",
     "rank",
     "major"
    ],
@@ -16130,6 +16135,7 @@
     "department",
     "adviser",
     "date",
+    "graduationYear",
     "rank",
     "major",
     "englishTitle"
@@ -20305,6 +20311,7 @@
     "author",
     "student",
     "adviser",
+    "graduationYear",
     "major",
     "englishTitle"
    ],
@@ -23034,6 +23041,7 @@
     "student",
     "adviser",
     "date",
+    "graduationYear",
     "major"
    ],
    "university": "南京晓庄学院",
@@ -23220,7 +23228,8 @@
     "student",
     "department",
     "adviser",
-    "date"
+    "date",
+    "graduationYear"
    ],
    "contentsIndent": 14
   },
@@ -23627,7 +23636,8 @@
     "adviserEn",
     "department",
     "adviser",
-    "date"
+    "date",
+    "graduationYear"
    ],
    "contentsIndent": 14
   },
@@ -25434,6 +25444,8 @@
     "student",
     "department",
     "adviser",
+    "cohort",
+    "major",
     "englishTitle"
    ],
    "university": "中国海洋大学",
@@ -34183,6 +34195,7 @@
     "student",
     "department",
     "adviser",
+    "graduationYear",
     "cohort",
     "major"
    ],
@@ -40117,6 +40130,7 @@
     "department",
     "adviser",
     "date",
+    "graduationYear",
     "rank",
     "major",
     "englishTitle"
@@ -41908,6 +41922,7 @@
     "department",
     "adviser",
     "date",
+    "graduationYear",
     "major"
    ],
    "university": "浙江越秀外国语学院"
