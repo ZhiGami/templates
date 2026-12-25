@@ -1,0 +1,1672 @@
+[
+ {
+  "id": "aaai-27",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "aaai_accepted",
+   "aaai_ccby",
+   "aaai_allow_supplement",
+   "aaai_checklist"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "bibliographySize": 10
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 19.05,
+    "bottom": 31.75,
+    "left": 19.05,
+    "right": 19.05
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 10
+    },
+    "heading3": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6,
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": []
+ },
+ {
+  "id": "acl-arr-conference-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "limitations",
+   "ethics",
+   "acknowledgements",
+   "bibliography",
+   "sources-of-examples",
+   "appendix"
+  ],
+  "params": [],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "anonymous": true,
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {},
+   "firstLine": 22,
+   "roles": {
+    "body": {
+     "size": 11
+    },
+    "heading1": {
+     "size": 12
+    }
+   }
+  },
+  "citationStyle": "association-for-computational-linguistics",
+  "review": []
+ },
+ {
+  "id": "acm-chi-manuscript",
+  "base": "journal",
+  "slots": [
+   "teaser",
+   "teaser-blind",
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "subtitle",
+   "running_authors",
+   "running_title",
+   "meeting_line",
+   "ccs_concepts",
+   "reference_format",
+   "publication_footer"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    }
+   }
+  },
+  "citationStyle": "association-for-computing-machinery",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "acm-sigconf-submission",
+  "base": "journal",
+  "slots": [
+   "teaser",
+   "teaser-blind",
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "subtitle",
+   "running_authors",
+   "running_title",
+   "meeting_line",
+   "ccs_concepts",
+   "reference_format",
+   "publication_footer",
+   "review_copy",
+   "isca_paper_id",
+   "no_review_lines",
+   "body_10pt"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 28.928,
+    "bottom": 26.106,
+    "left": 19.05,
+    "right": 19.05
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "acm-sig-proceedings-long-author-list",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "acm-sigplan-systems-submission",
+  "base": "journal",
+  "slots": [
+   "teaser",
+   "teaser-blind",
+   "abstract",
+   "body",
+   "ai-use",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "subtitle",
+   "running_authors",
+   "running_title",
+   "meeting_line",
+   "ccs_concepts",
+   "reference_format",
+   "publication_footer",
+   "review_copy",
+   "a4",
+   "sigcomm_paper_id",
+   "sigcomm_experience"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "association-for-computing-machinery",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "aiaa-technical-conference-submission",
+  "base": "journal",
+  "slots": [
+   "author-notes",
+   "abstract",
+   "nomenclature",
+   "body",
+   "conclusion",
+   "appendix",
+   "acknowledgements",
+   "funding",
+   "data-availability",
+   "bibliography"
+  ],
+  "params": [
+   "author_role",
+   "author_grade"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en"
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading1": {
+     "size": 12
+    }
+   }
+  },
+  "citationStyle": "american-institute-of-aeronautics-and-astronautics",
+  "review": []
+ },
+ {
+  "id": "aistats-2027",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "ai-use-statement",
+   "bibliography",
+   "reproducibility-checklist",
+   "appendix"
+  ],
+  "params": [
+   "short_title",
+   "short_authors",
+   "appendix_single_column"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": []
+ },
+ {
+  "id": "bmvc-2026",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "appendix",
+   "acknowledgements",
+   "bibliography"
+  ],
+  "params": [
+   "paper_id",
+   "running_title"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    },
+    "heading1": {
+     "size": 13
+    },
+    "heading3": {
+     "size": 9
+    }
+   }
+  },
+  "citationStyle": "hand",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "cogsci-2027-full-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "a4",
+   "ai_statement"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": []
+ },
+ {
+  "id": "corl-2026",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "limitations",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 38.1,
+    "right": 38.1
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading1": {
+     "size": 12
+    }
+   }
+  },
+  "citationStyle": "elsevier-with-titles",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "cvf-conference-paper",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "cvf_venue",
+   "paper_id",
+   "wacv_track",
+   "cvf_supplement",
+   "cvf_rebuttal"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 11
+    },
+    "heading3": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "eccv-2026-lncs",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "paper_id",
+   "running_title",
+   "running_authors",
+   "output_part"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "forum-acusticum-2027",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "appendix",
+   "bibliography"
+  ],
+  "params": [
+   "copyright_holder"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 30,
+    "bottom": 32.029,
+    "left": 20,
+    "right": 20
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading1": {
+     "size": 12
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "fse-acmsmall-research",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "data-availability",
+   "data-availability-blind",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "ccs_concepts",
+   "running_title",
+   "publication_id",
+   "publication_footer",
+   "reference_format"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 29.633,
+    "bottom": 17.639,
+    "left": 16.228,
+    "right": 16.228
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "association-for-computing-machinery",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "hicss-proceedings",
+  "base": "journal",
+  "slots": [],
+  "params": [],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 28.575,
+    "left": 25.4,
+    "right": 25.4
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 11
+    },
+    "heading3": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": []
+ },
+ {
+  "id": "hpca-2027-research",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "paper_id",
+   "funding"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": []
+ },
+ {
+  "id": "icalp-2027-track-a-review",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "ai-methodology",
+   "acknowledgements",
+   "appendix",
+   "bibliography"
+  ],
+  "params": [
+   "ai_methodology"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "anonymous": true,
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
+   "firstLine": 22,
+   "roles": {
+    "body": {
+     "size": 11
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "icassp-spconf-conference",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "appendix",
+   "acknowledgements",
+   "bibliography"
+  ],
+  "params": [
+   "a4",
+   "wide_figures"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "icis-2026-conference-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "introduction",
+   "body",
+   "conclusion",
+   "acknowledgements",
+   "funding",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "short_title",
+   "submission_type"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading1": {
+     "size": 13
+    },
+    "heading2": {
+     "size": 11
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "iclr-2027",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "iclr_accepted"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "anonymous": true,
+   "bibliographySize": 10,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 28.222,
+    "bottom": 22.578,
+    "left": 38.1,
+    "right": 38.1
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 10
+    },
+    "heading3": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": {
+      "size": 10
+     }
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "icml-2027",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "icml_accepted",
+   "icml_two_column_appendix",
+   "pmlr_volume",
+   "running_head"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "bibliographySize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 10
+    },
+    "heading3": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6,
+     "footer": {
+      "size": 10
+     }
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "ieee-compsoc-conference",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "ethics-considerations",
+   "competing-interests",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "funding"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "ieee-conference",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "a4",
+   "funding"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "ieee-sps-ieeeconf-icme",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix",
+   "funding"
+  ],
+  "params": [],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 16.5,
+    "bottom": 26.5,
+    "left": 17.3,
+    "right": 17.3
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "ieee-vis-vgtc-short",
+  "base": "journal",
+  "slots": [],
+  "params": [
+   "paper_id",
+   "paper_category"
+  ],
+  "starter": {
+   "language": "en",
+   "abstract": false,
+   "english": false,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 19.05,
+    "bottom": 25.4,
+    "left": 19.05,
+    "right": 19.05
+   },
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "association-for-computing-machinery",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "ifac-technical-meeting-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "appendix",
+   "acknowledgements",
+   "bibliography"
+  ],
+  "params": [
+   "funding"
+  ],
+  "starter": {
+   "abstract": true,
+   "english": false,
+   "bibliographySize": 10,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "left": 15,
+    "right": 15
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "elsevier-harvard",
+  "review": []
+ },
+ {
+  "id": "ijcai-27",
+  "base": "journal",
+  "slots": [
+   "author-note",
+   "abstract",
+   "body",
+   "appendix",
+   "ethical-statement",
+   "acknowledgements",
+   "contribution-statement",
+   "use-of-ai",
+   "bibliography"
+  ],
+  "params": [
+   "ijcai_submission",
+   "paper_id",
+   "subject_areas",
+   "contact_only"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 19.05,
+    "bottom": 31.75,
+    "left": 19.05,
+    "right": 19.05
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading2": {
+     "size": 11
+    },
+    "heading3": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6,
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "elsevier-harvard",
+  "review": []
+ },
+ {
+  "id": "interspeech-2027",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "appendix",
+   "acknowledgements",
+   "ai-disclosure",
+   "bibliography"
+  ],
+  "params": [],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "bottom": 37,
+    "left": 20,
+    "right": 20
+   },
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    },
+    "heading1": {
+     "size": 12
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "jacow-proceedings-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "funding",
+   "author-note",
+   "body",
+   "acknowledgements",
+   "appendix",
+   "bibliography"
+  ],
+  "params": [
+   "case_sensitive_terms",
+   "references_separate"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6,
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "lipics-proceedings-final",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "acknowledgements",
+   "body",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "short_title",
+   "short_authors",
+   "classification",
+   "published_doi",
+   "article_number",
+   "related_version",
+   "supplementary",
+   "funding",
+   "conference",
+   "editors",
+   "line_numbers"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9,
+   "footnoteSize": 8.5
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    },
+    "heading1": {
+     "size": 12
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": [
+   "动态或图文页眉",
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "miccai-2026-lncs",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "paper_id",
+   "running_title",
+   "running_authors"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "footer": null
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": [
+   "动态或图文页眉"
+  ]
+ },
+ {
+  "id": "micro-2026-research",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "paper_id",
+   "funding"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 9,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    }
+   }
+  },
+  "citationStyle": "acm-sig-proceedings-long-author-list",
+  "review": []
+ },
+ {
+  "id": "ndss-conference",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "ethics-considerations",
+   "bibliography",
+   "appendix",
+   "artifact-appendix"
+  ],
+  "params": [
+   "doi"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "ieee",
+  "review": []
+ },
+ {
+  "id": "neurips-review",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [
+   "author",
+   "abstract",
+   "keywords",
+   "mode"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "anonymous": true,
+   "bibliographySize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 38.1,
+    "right": 38.1
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "pvldb-v20-submission",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "appendix",
+   "bibliography"
+  ],
+  "params": [
+   "paper_category",
+   "short_title",
+   "issue",
+   "proceedings_pages",
+   "proceedings_doi",
+   "artifact_url"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 7,
+   "footnoteSize": 7
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 18,
+   "roles": {
+    "body": {
+     "size": 9
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "association-for-computing-machinery",
+  "review": []
+ },
+ {
+  "id": "rss-2027-submission",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "appendix",
+   "acknowledgements",
+   "bibliography"
+  ],
+  "params": [
+   "paper_id",
+   "main_only"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 8,
+   "footnoteSize": 8
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": []
+ },
+ {
+  "id": "uai-conference-2027",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "author-contributions",
+   "acknowledgements",
+   "ai-use-statement",
+   "bibliography",
+   "appendix"
+  ],
+  "params": [],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10,
+   "footnoteSize": 9
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   }
+  },
+  "citationStyle": "apa",
+  "review": [
+   "动态或图文页脚"
+  ]
+ },
+ {
+  "id": "usenix-conference-paper",
+  "base": "journal",
+  "slots": [
+   "abstract",
+   "body",
+   "acknowledgements",
+   "ethics-considerations",
+   "open-science",
+   "appendix",
+   "bibliography"
+  ],
+  "params": [
+   "camera_ready"
+  ],
+  "starter": {
+   "abstract": false,
+   "english": false,
+   "language": "en",
+   "bibliographySize": 10
+  },
+  "cover": {
+   "mode": "none"
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 19.05,
+    "right": 19.05
+   },
+   "firstLine": 20,
+   "roles": {
+    "body": {
+     "size": 10
+    }
+   },
+   "rules": {
+    "page": {
+     "columns": 2,
+     "gap": 6
+    }
+   }
+  },
+  "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
+  "review": [
+   "动态或图文页脚"
+  ]
+ }
+]
