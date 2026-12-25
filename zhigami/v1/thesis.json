@@ -775,6 +775,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25,
+    "right": 25
+   }
+  },
   "design": {
    "margins": {
     "top": 25,
@@ -783,9 +795,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ayxy-ce-humanities-undergraduate-thesis",
@@ -1079,7 +1089,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -1089,9 +1116,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "bfsu-undergraduate-thesis",
@@ -1870,7 +1895,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -1890,9 +1931,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "bjtu-undergraduate-2027",
@@ -2250,6 +2289,7 @@
    "committee"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "第 {number} 章　{chapter}",
     "even": "第 {number} 章　{chapter}"
@@ -2280,7 +2320,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "size": 18,
@@ -2300,9 +2359,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "btbu-continuing-undergraduate-outline",
@@ -2342,11 +2399,28 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "btbu-continuing-undergraduate-thesis",
@@ -2390,11 +2464,28 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "btmc-undergraduate-thesis",
@@ -2424,10 +2515,15 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "内蒙古科技大学包头医学院学士学位论文",
+    "even": "{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 11.5,
+   "frontRoman": "upperRoman",
    "coverKeys": [
     "title",
     "author",
@@ -2472,9 +2568,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "bttc-literature-undergraduate-thesis",
@@ -2653,6 +2747,7 @@
    "archive_cover_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "bodyHeader": true,
@@ -2674,7 +2769,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -2714,9 +2826,7 @@
    }
   },
   "citationStyle": "cn-12216e2a4081",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "bucm-natural-sciences-academic-thesis",
@@ -2734,6 +2844,7 @@
    "heading_style"
   ],
   "starter": {
+   "mirrorMargins": true,
    "folioRule": {
     "pattern": "{page}",
     "continuous": true
@@ -2761,7 +2872,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -2801,9 +2929,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "buct-english-undergraduate-thesis",
@@ -3576,6 +3702,10 @@
    "revision_pdf"
   ],
   "starter": {
+   "folioRule": {
+    "pattern": "{page}",
+    "continuous": true
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -3650,9 +3780,7 @@
    }
   },
   "citationStyle": "cn-2fb37dfa89db",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "ccnu-doctoral-thesis",
@@ -3710,7 +3838,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 39,
+    "bottom": 35,
+    "left": 29,
+    "right": 29
+   }
+  },
   "design": {
+   "margins": {
+    "top": 39,
+    "bottom": 35,
+    "left": 29,
+    "right": 29
+   },
    "roles": {
     "heading1": {
      "before": 12,
@@ -3734,9 +3880,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ccnu-masters-thesis",
@@ -3795,7 +3939,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 39,
+    "bottom": 35,
+    "left": 28,
+    "right": 30
+   }
+  },
   "design": {
+   "margins": {
+    "top": 39,
+    "bottom": 35,
+    "left": 28,
+    "right": 30
+   },
    "roles": {
     "heading1": {
      "before": 12,
@@ -3811,9 +3973,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cczu-business-english-undergraduate",
@@ -3938,6 +4098,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "bibliographySize": 12,
    "footnoteSize": 9,
    "coverKeys": [
@@ -3957,7 +4118,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 297,
+    "height": 210
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -3978,12 +4156,14 @@
     "caption": {
      "size": 8
     }
+   },
+   "paper": {
+    "width": 297,
+    "height": 210
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cczu-fine-arts-undergraduate",
@@ -4686,11 +4866,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 30,
+    "right": 25
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cdut-academic-master-thesis",
@@ -4841,7 +5036,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 29,
+    "left": 28,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 29,
+    "left": 28
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -4863,9 +5074,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "chd-graduate-thesis",
@@ -5603,6 +5812,11 @@
    "catalogs"
   ],
   "starter": {
+   "evenFooter": "right",
+   "folioRule": {
+    "pattern": "-{page}-",
+    "continuous": true
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 4,
@@ -5655,14 +5869,16 @@
    },
    "rules": {
     "page": {
+     "footer": {
+      "left": "{page}",
+      "center": ""
+     },
      "headerDistance": 6
     }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "colorado-school-of-mines-thesis",
@@ -5877,6 +6093,7 @@
    "committee_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "硕士研究生学位论文",
     "even": "{title}"
@@ -5908,7 +6125,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -5929,9 +6165,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cpu-undergraduate-thesis",
@@ -6085,7 +6319,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -6108,9 +6358,7 @@
    }
   },
   "citationStyle": "cn-5fb7a06fb92d",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cqu-network-undergraduate-thesis",
@@ -6223,6 +6471,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "running": {
     "odd": "{number} {chapter}",
     "even": "重庆大学本科学生毕业论文（设计）"
@@ -6259,11 +6508,27 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 40,
+    "left": 35,
+    "right": 25
+   },
+   "mirror": true
+  },
+  "design": {
+   "margins": {
+    "bottom": 40,
+    "left": 35
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cqupt-graduate-thesis",
@@ -6861,6 +7126,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   }
+  },
   "headerImages": [
    {
     "file": "crest.jpg",
@@ -6928,9 +7205,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cuc-ningxia-self-study-thesis",
@@ -7189,6 +7464,10 @@
    "abstract": true,
    "english": true,
    "evenFooter": "left",
+   "running": {
+    "odd": "中国地质大学学士学位论文",
+    "even": "{author}：{title}"
+   },
    "bibliographySize": 12,
    "entrySpacing": 8,
    "coverKeys": [
@@ -7241,9 +7520,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cugb-academic-graduate-thesis",
@@ -7447,11 +7724,28 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.75,
+    "right": 31.75
+   }
+  },
   "citationStyle": "harvard-cite-them-right",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "cumt-humanities-professional-master",
@@ -7729,6 +8023,14 @@
    "degree"
   ],
   "starter": {
+   "intro": {
+    "odd": "中国石油大学（北京）硕士学位论文",
+    "even": "引言"
+   },
+   "running": {
+    "odd": "中国石油大学（北京）硕士学位论文",
+    "even": "第{number}章{chapter}"
+   },
    "bibliographySize": 10.5,
    "contentsDepth": 3,
    "entrySpacing": 5.5,
@@ -7791,9 +8093,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "cup-beijing-undergraduate-2027",
@@ -9260,11 +9560,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 28,
+    "bottom": 25
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "edinburgh-pgr-thesis",
@@ -9565,6 +9880,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "第{cnNumber}章{chapter}",
+    "even": "福建师范大学（{author}）硕士学位论文"
+   },
    "bibliographySize": 12,
    "entrySpacing": 10,
    "coverKeys": [
@@ -9610,9 +9929,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "fjnu-mfa-thesis",
@@ -9653,6 +9970,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "福建师范大学{author}硕士学位论文",
+    "even": "福建师范大学{author}硕士学位论文"
+   },
    "bibliographySize": 12,
    "entrySpacing": 10,
    "coverKeys": [
@@ -9697,9 +10018,7 @@
    }
   },
   "citationStyle": "chicago-notes-bibliography",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "fjnu-undergraduate-thesis",
@@ -9725,6 +10044,7 @@
    "omit_toc"
   ],
   "starter": {
+   "trailingAbstract": "english",
    "folioRule": {
     "pattern": "{page}",
     "continuous": true
@@ -9775,9 +10095,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "fjut-masters-degree-thesis",
@@ -10215,6 +10533,11 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "firstMode": "footer",
+   "running": {
+    "odd": "{page}",
+    "even": "{page}　第{cnNumber}章{chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -10273,10 +10596,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "fzu-general-graduate-thesis",
@@ -10764,6 +11084,10 @@
    "start_chapters"
   ],
   "starter": {
+   "running": {
+    "odd": "广东财经大学{department}　{title}",
+    "even": "广东财经大学{department}　{title}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 10.5,
    "contentsDepth": 3,
@@ -10810,9 +11134,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "gdut-undergraduate-thesis",
@@ -11076,6 +11398,10 @@
    "figure_numbering"
   ],
   "starter": {
+   "running": {
+    "odd": "广西科技大学本科毕业设计（论文）",
+    "even": "{author}　{title}"
+   },
    "bibliographySize": 12,
    "contentsDepth": 3,
    "entrySpacing": 6,
@@ -11129,9 +11455,7 @@
    }
   },
   "citationStyle": "cn-7714-2015-bilingual",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "gzhu-graduate-thesis",
@@ -12156,7 +12480,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25
+   },
    "roles": {
     "heading1": {
      "before": 32,
@@ -12172,9 +12512,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hdu-continuing-education-undergraduate-thesis",
@@ -12216,7 +12554,27 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   }
+  },
+  "inactiveGraphics": [
+   "wordmark.png"
+  ],
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "before": 32,
@@ -12249,10 +12607,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "原包未找到以下图片",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hdu-graduate-thesis",
@@ -12403,7 +12758,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "before": 32,
@@ -12439,9 +12811,7 @@
    }
   },
   "citationStyle": "chinese-gb7714-2005-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hebeinu-undergraduate-thesis",
@@ -12570,6 +12940,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "trailingAbstract": "english",
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -12613,9 +12984,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "hebut-graduate-thesis",
@@ -14366,7 +14735,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -14382,9 +14768,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hngczy-vocational-graduation-design",
@@ -14629,6 +15013,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "bodyHeader": true,
    "coverKeys": [
     "title",
     "author",
@@ -14668,14 +15053,25 @@
    },
    "rules": {
     "page": {
+     "header": {
+      "left": "",
+      "center": "",
+      "right": "",
+      "font": "SimSun",
+      "latin": "Times New Roman",
+      "size": 9,
+      "color": "000000",
+      "rule": {
+       "width": 1.5,
+       "color": "000000"
+      }
+     },
      "footer": null
     }
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "hntou-english-undergraduate-thesis",
@@ -15370,7 +15766,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 28,
+    "left": 25,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "bottom": 28,
+    "left": 25
+   },
    "roles": {
     "heading1": {
      "before": 11,
@@ -15387,9 +15800,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hrbeu-regular-undergraduate",
@@ -15440,7 +15851,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 28,
+    "left": 25,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "bottom": 28,
+    "left": 25
+   },
    "roles": {
     "heading1": {
      "before": 11,
@@ -15457,9 +15885,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hrbmu-graduate-thesis",
@@ -15604,11 +16030,32 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 182,
+    "height": 257
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "paper": {
+    "width": 182,
+    "height": 257
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "htu-english-action-research-undergraduate-thesis",
@@ -16780,11 +17227,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 30,
+    "right": 20
+   }
+  },
+  "design": {
+   "margins": {
+    "bottom": 25,
+    "right": 20
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hutb-undergraduate-thesis",
@@ -17108,6 +17570,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "running": {
     "odd": "{title}",
     "even": "华中农业大学学士学位论文"
@@ -17139,7 +17602,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 32,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 32
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -17164,9 +17645,7 @@
    }
   },
   "citationStyle": "cn-d4fd74c57111",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "hziee-management-undergraduate-thesis",
@@ -17767,6 +18246,7 @@
    "declaration_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "{title}",
     "even": "江南大学学士学位论文"
@@ -17796,7 +18276,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -17812,9 +18311,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "jju-ce-academic-thesis",
@@ -17855,7 +18352,12 @@
   "cover": {
    "mode": "measured",
    "front": 1,
-   "end": 0,
+   "end": 1,
+   "sensitiveEnd": [
+    0
+   ],
+   "numberedEnd": 1,
+   "restart": true,
    "variants": [
     "standard"
    ]
@@ -17888,9 +18390,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "jlau-graduate-thesis",
@@ -17964,7 +18464,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 26,
+    "right": 26
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 26,
+    "right": 26
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -17987,9 +18504,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "jlu-masters-thesis",
@@ -18119,6 +18634,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "entrySpacing": 0,
    "frontRoman": "upperRoman",
    "bodyHeader": true,
@@ -18140,7 +18656,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "font": "SimSun",
@@ -18180,9 +18715,7 @@
    }
   },
   "citationStyle": "cn-8f69049a874d",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "jnu-self-exam-undergraduate-thesis",
@@ -18401,7 +18934,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "font": "SimSun",
@@ -18438,9 +18988,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "jsu-graduate-thesis",
@@ -18597,6 +19145,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "running": {
     "odd": "第{number}章{chapter}",
     "even": "江苏科技大学硕士学位论文"
@@ -18623,7 +19172,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 28,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 28
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -18640,9 +19206,7 @@
    }
   },
   "citationStyle": "cn-atomic-energy",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "just-stem-undergraduate",
@@ -19291,6 +19855,11 @@
    "language": "en",
    "englishDegree": "doctoral",
    "englishSchool": "King’s College London",
+   "omitFirst": true,
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   },
    "footnoteSize": 10,
    "contentsDepth": 6,
    "entrySpacing": 9.6,
@@ -19326,9 +19895,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "kmcc-2026-vocational-graduation-design",
@@ -20085,7 +20652,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -20111,9 +20695,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "lnu-continuing-education-stem-undergraduate-thesis",
@@ -20171,7 +20753,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -20197,9 +20795,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "lnu-natural-sciences-doctoral-thesis",
@@ -20221,6 +20817,7 @@
    "single_side"
   ],
   "starter": {
+   "trailingAbstract": "both",
    "evenFooter": "left",
    "running": {
     "odd": "第 {number} 章　{chapter}",
@@ -20280,9 +20877,7 @@
    }
   },
   "citationStyle": "cn-8f69049a874d",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "lzu-graduate-thesis",
@@ -20496,7 +21091,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 40,
+    "right": 15
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 40,
+    "right": 15
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -20506,9 +21119,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "michigan-rackham-dissertation",
@@ -20791,6 +21402,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "evenFooter": "left",
    "running": {
     "odd": "{chapter}",
@@ -20823,7 +21435,24 @@
     "blind"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -20853,9 +21482,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "nankai-cs-cyber-undergraduate",
@@ -21343,6 +21970,10 @@
    "mechanics_layout"
   ],
   "starter": {
+   "running": {
+    "odd": "{title}",
+    "even": "宁波大学{department}本科毕业设计（论文）"
+   },
    "footnoteSize": 9,
    "contentsDepth": 3,
    "entrySpacing": 0,
@@ -21401,9 +22032,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "ncepu-doctoral-thesis",
@@ -21718,6 +22347,7 @@
    "catalogs"
   ],
   "starter": {
+   "mirrorMargins": true,
    "footnoteSize": 9,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
@@ -21742,7 +22372,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -21782,9 +22431,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "nchu-ce-2027-undergraduate-thesis",
@@ -21921,11 +22568,28 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 36.7,
+    "right": 26.7
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 36.7,
+    "right": 26.7
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ncu-graduate-thesis",
@@ -21985,12 +22649,31 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 38,
+    "bottom": 38,
+    "left": 32,
+    "right": 32
+   }
+  },
+  "inactiveGraphics": [
+   "seal.png",
+   "wordmark.png"
+  ],
+  "design": {
+   "margins": {
+    "top": 38,
+    "bottom": 38,
+    "right": 32
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "原包未找到以下图片",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ncvcct-graduation-design-portfolio",
@@ -22549,11 +23232,13 @@
   "cover": {
    "mode": "measured",
    "front": 2,
-   "end": 0,
+   "end": 2,
+   "numberedEnd": 1,
    "variants": [
     "standard"
    ]
   },
+  "backLabel": "勤奋创新为人师表",
   "design": {
    "margins": {
     "top": 25.4,
@@ -22603,9 +23288,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "nenu-natural-sciences-graduate-thesis",
@@ -22776,11 +23459,12 @@
   "cover": {
    "mode": "measured",
    "front": 2,
-   "end": 0,
+   "end": 1,
    "variants": [
     "standard"
    ]
   },
+  "backLabel": "勤奋创新为人师表",
   "design": {
    "margins": {
     "top": 20,
@@ -22829,9 +23513,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "neu-continuing-education-undergraduate",
@@ -25109,7 +25791,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 15
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 15
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -25149,9 +25849,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ntu-life-undergraduate-thesis",
@@ -25196,7 +25894,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -25235,9 +25951,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ntu-singapore-mae-coursework-msc-dissertation",
@@ -25423,6 +26137,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 15
+   }
+  },
   "design": {
    "margins": {
     "top": 20,
@@ -25470,9 +26196,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ntust-graduate-thesis",
@@ -25647,6 +26371,7 @@
    "restricted_term"
   ],
   "starter": {
+   "mirrorMargins": true,
    "evenFooter": "left",
    "folioRule": {
     "pattern": "-{page}-"
@@ -25681,7 +26406,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -25712,9 +26456,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "nudt-graduate-thesis",
@@ -26696,9 +27438,7 @@
    }
   },
   "citationStyle": "cn-47c71bee52b2",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "nwpu-undergraduate-thesis",
@@ -26910,6 +27650,7 @@
    "archive_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "folioRule": {
     "pattern": "{page}",
     "continuous": true
@@ -26936,7 +27677,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 45,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 45,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -26961,9 +27721,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "nxu-graduate-thesis",
@@ -27223,11 +27981,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 30,
+    "right": 25
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ouc-humanities-graduate-thesis",
@@ -27527,13 +28300,29 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 31,
+    "bottom": 37,
+    "left": 34,
+    "right": 24
+   }
+  },
   "design": {
+   "margins": {
+    "top": 31,
+    "bottom": 37,
+    "left": 34,
+    "right": 24
+   },
    "firstLine": 18
   },
   "citationStyle": "springer-lecture-notes-in-computer-science-alphabetical",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "oxford-oii-dphil",
@@ -27569,7 +28358,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 32,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25
+   },
    "roles": {
     "caption": {
      "size": 11
@@ -27577,9 +28382,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "pku-graduate-thesis",
@@ -27616,6 +28419,10 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "running": {
+    "odd": "",
+    "even": "北京大学硕士学位论文"
+   },
    "footnoteSize": 9,
    "frontRoman": "upperRoman",
    "university": "北京大学",
@@ -27669,9 +28476,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "polyu-eie-msc-dissertation",
@@ -28439,7 +29244,25 @@
     "english"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 25,
+    "left": 27.5,
+    "right": 27.5
+   }
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "bottom": 25,
+    "left": 27.5,
+    "right": 27.5
+   },
    "rules": {
     "page": {
      "footer": {
@@ -28450,9 +29273,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sbs-continuing-undergraduate-thesis",
@@ -28503,7 +29324,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 35,
+    "bottom": 25,
+    "left": 35,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 35,
+    "bottom": 25,
+    "left": 35,
+    "right": 20
+   },
    "firstLine": 21,
    "roles": {
     "body": {
@@ -28533,9 +29372,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "scau-doctoral-thesis",
@@ -29970,6 +30807,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 420,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25,
+    "right": 25
+   }
+  },
   "design": {
    "margins": {
     "top": 25,
@@ -29992,6 +30841,9 @@
      "size": 14
     }
    },
+   "paper": {
+    "width": 420
+   },
    "rules": {
     "page": {
      "footer": {
@@ -30001,9 +30853,7 @@
    }
   },
   "citationStyle": "cn-scut-public-admin",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sdjzu-graduate-thesis",
@@ -30369,11 +31219,27 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 30,
+    "right": 30
+   }
+  },
+  "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "right": 30
+   }
+  },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sdu-environment-undergraduate-thesis",
@@ -30675,6 +31541,15 @@
    "exclude_bib_keys"
   ],
   "starter": {
+   "mirrorMargins": true,
+   "intro": {
+    "odd": "山东科技大学法学硕士学位论文　0.{chapter}",
+    "even": "山东科技大学法学硕士学位论文　0.{chapter}"
+   },
+   "running": {
+    "odd": "山东科技大学法学硕士学位论文　{number}.{chapter}",
+    "even": "山东科技大学法学硕士学位论文　{number}.{chapter}"
+   },
    "bibliographySize": 10.5,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -30703,7 +31578,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 20,
+    "left": 30,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -30722,10 +31616,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
-  "review": [
-   "动态或图文页眉",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sdut-computing-undergraduate-thesis",
@@ -30890,7 +31781,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 20,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 20,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -30911,9 +31820,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "seu-undergraduate-2025",
@@ -30958,7 +31865,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -30988,9 +31913,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "shanghaitech-graduate-thesis",
@@ -31050,7 +31973,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -31071,9 +32012,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "shanghaitech-undergraduate-thesis",
@@ -31130,6 +32069,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 34,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   }
+  },
   "headerImages": [
    {
     "file": "wordmark.png",
@@ -31140,6 +32091,12 @@
    }
   ],
   "design": {
+   "margins": {
+    "top": 34,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -31169,9 +32126,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "shiep-undergraduate-thesis",
@@ -32324,7 +33279,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 27,
+    "bottom": 23,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "top": 27,
+    "bottom": 23
+   },
    "rules": {
     "page": {
      "header": {
@@ -32348,9 +33319,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "shutcm-continuing-education-pharmacy-thesis",
@@ -32391,7 +33360,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 27,
+    "bottom": 23,
+    "left": 32,
+    "right": 32
+   }
+  },
   "design": {
+   "margins": {
+    "top": 27,
+    "bottom": 23,
+    "left": 32,
+    "right": 32
+   },
    "rules": {
     "page": {
      "header": {
@@ -32415,9 +33402,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "shutcm-graduate-thesis",
@@ -33407,6 +34392,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 190,
+    "height": 260
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 30,
+    "left": 30,
+    "right": 30
+   }
+  },
   "design": {
    "margins": {
     "top": 20,
@@ -33431,12 +34428,14 @@
     "caption": {
      "size": 10
     }
+   },
+   "paper": {
+    "width": 190,
+    "height": 260
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "stanford-axess-thesis",
@@ -33475,7 +34474,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 215.9,
+    "height": 279.4
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 38.1,
+    "right": 25.4
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 38.1,
+    "right": 25.4
+   },
    "firstLine": 18,
    "roles": {
     "caption": {
@@ -33488,9 +34505,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "stbu-undergraduate-thesis",
@@ -34768,11 +35783,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   }
+  },
+  "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   }
+  },
   "citationStyle": "cn-16baef1dd374",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "swu-professional-masters-research-thesis",
@@ -34837,7 +35867,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   },
    "roles": {
     "heading1": {
      "size": 15,
@@ -34872,9 +35918,7 @@
    }
   },
   "citationStyle": "cn-d6ba92890ecc",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "swu-standard-undergraduate-thesis",
@@ -34932,11 +35976,26 @@
     "standard"
    ]
   },
-  "design": {},
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   }
+  },
+  "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   }
+  },
   "citationStyle": "cn-16baef1dd374",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "swufe-academic-master-thesis",
@@ -35282,7 +36341,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 19.39,
+    "bottom": 27.48,
+    "left": 27.25,
+    "right": 7.36
+   }
+  },
   "design": {
+   "margins": {
+    "top": 19.39,
+    "bottom": 27.48,
+    "left": 27.25,
+    "right": 7.36
+   },
    "firstLine": 21,
    "roles": {
     "body": {
@@ -35314,9 +36391,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sxu-english-graduate-thesis",
@@ -35514,7 +36589,25 @@
   "cover": {
    "mode": "editable"
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 25,
+    "right": 20
+   },
    "firstLine": 21,
    "roles": {
     "body": {
@@ -35553,9 +36646,7 @@
    }
   },
   "citationStyle": "cn-f31b2ce3c2cf",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sxu-science-graduate-thesis",
@@ -35686,7 +36777,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 19.385,
+    "bottom": 27.481,
+    "left": 27.252,
+    "right": 7.355
+   }
+  },
   "design": {
+   "margins": {
+    "top": 19.385,
+    "bottom": 27.481,
+    "left": 27.252,
+    "right": 7.355
+   },
    "firstLine": 21,
    "roles": {
     "body": {
@@ -35707,9 +36816,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-author-date",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sxu-self-study-undergraduate-thesis",
@@ -35751,7 +36858,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 19.385,
+    "bottom": 27.481,
+    "left": 27.252,
+    "right": 7.355
+   }
+  },
   "design": {
+   "margins": {
+    "top": 19.385,
+    "bottom": 27.481,
+    "left": 27.252,
+    "right": 7.355
+   },
    "firstLine": 21,
    "roles": {
     "body": {
@@ -35772,9 +36897,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-note",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sydney-hdr-thesis-exam",
@@ -35846,6 +36969,7 @@
    "back_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "contentsDepth": 2,
    "frontRoman": "upperRoman",
    "coverKeys": [
@@ -35867,7 +36991,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 27,
+    "left": 32,
+    "right": 28
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "right": 28
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -35900,9 +37041,7 @@
    }
   },
   "citationStyle": "cn-063115d63b7e",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sysu-medicine-doctor",
@@ -35923,6 +37062,7 @@
    "back_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "contentsDepth": 3,
    "frontRoman": "upperRoman",
    "coverKeys": [
@@ -35944,7 +37084,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 27,
+    "left": 32,
+    "right": 28
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "right": 28
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -35977,9 +37134,7 @@
    }
   },
   "citationStyle": "cn-063115d63b7e",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sysu-mpa",
@@ -36002,6 +37157,7 @@
    "spine_only"
   ],
   "starter": {
+   "mirrorMargins": true,
    "contentsDepth": 2,
    "frontRoman": "upperRoman",
    "coverKeys": [
@@ -36024,7 +37180,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 28,
+    "bottom": 27,
+    "left": 32,
+    "right": 28
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 28,
+    "right": 28
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -36058,9 +37231,7 @@
    }
   },
   "citationStyle": "apa-6th-edition",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "sysu-undergraduate",
@@ -36387,6 +37558,18 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 27,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
    "roles": {
     "heading1": {
@@ -36401,9 +37584,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2025-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "tiangong-graduate-thesis",
@@ -36549,6 +37730,11 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "firstMode": "zero",
+   "running": {
+    "odd": "天津工业大学继续教育本科生毕业论文",
+    "even": "天津工业大学继续教育本科生毕业论文"
+   },
    "contentsDepth": 2,
    "coverKeys": [
     "title",
@@ -36583,10 +37769,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉",
-   "动态或图文页脚"
-  ]
+  "review": []
  },
  {
   "id": "tit-undergraduate-thesis",
@@ -36718,6 +37901,14 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "intro": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   },
+   "running": {
+    "odd": "{cnNumber}、{chapter}",
+    "even": "{cnNumber}、{chapter}"
+   },
    "bibliographySize": 9,
    "contentsDepth": 2,
    "entrySpacing": 3,
@@ -36764,9 +37955,7 @@
    }
   },
   "citationStyle": "chicago-notes-bibliography",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "tju-earth-graduate-thesis",
@@ -36949,6 +38138,10 @@
    "abstract": true,
    "english": true,
    "opening": "contents",
+   "running": {
+    "odd": "铜陵学院毕业论文（设计）",
+    "even": "{author}：{title}"
+   },
    "footnoteSize": 9,
    "contentsDepth": 2,
    "university": "铜陵学院"
@@ -36991,9 +38184,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "tmu-graduate-thesis",
@@ -37348,7 +38539,13 @@
    "language": "en",
    "neutralDegree": true,
    "englishSchool": "Delft University of Technology",
+   "mirrorMargins": true,
    "evenFooter": "right",
+   "omitFirst": true,
+   "running": {
+    "odd": "{number}.{chapter}",
+    "even": "{number}.{chapter}"
+   },
    "bibliographySize": 10,
    "footnoteSize": 8,
    "entrySpacing": 3,
@@ -37366,7 +38563,26 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 22,
+    "bottom": 29.7,
+    "left": 21,
+    "right": 31.5
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 22,
+    "bottom": 29.7,
+    "left": 21,
+    "right": 31.5
+   },
    "firstLine": 13.5,
    "roles": {
     "body": {
@@ -37396,10 +38612,7 @@
    }
   },
   "citationStyle": "ieee",
-  "review": [
-   "动态或图文页眉",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "tudelft-doctoral-dissertation",
@@ -37767,7 +38980,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 215.9,
+    "height": 279.4
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
    "roles": {
     "heading1": {
      "size": 18
@@ -37790,9 +39021,7 @@
    }
   },
   "citationStyle": "harvard-cite-them-right",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ubc-vancouver-graduate-thesis",
@@ -37830,7 +39059,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 215.9,
+    "height": 279.4
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -37858,9 +39105,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ucas-graduate",
@@ -38101,7 +39346,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 20,
+    "bottom": 20,
+    "left": 40,
+    "right": 20
+   },
    "roles": {
     "caption": {
      "size": 12
@@ -38109,9 +39372,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ucsd-dissertation-thesis",
@@ -38602,7 +39863,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 29.525,
+    "left": 25,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 29.525,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -38632,9 +39911,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "um-doctoral-thesis-en",
@@ -38652,6 +39929,7 @@
    "language": "en",
    "englishDegree": "doctoral",
    "englishSchool": "University of Macau",
+   "mirrorMargins": true,
    "referenceSection": "References",
    "contentsDepth": 6,
    "contentsTitle": "Table of Contents",
@@ -38672,7 +39950,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 40,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 40
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -38682,9 +39978,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "unc-charlotte-dissertation-thesis",
@@ -38745,7 +40039,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 215.9,
+    "height": 279.4
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 25.4,
+    "right": 25.4
+   },
    "firstLine": 36,
    "roles": {
     "body": {
@@ -38782,9 +40094,7 @@
    }
   },
   "citationStyle": "apa",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "unimelb-research-thesis",
@@ -39428,6 +40738,7 @@
    "endnotes"
   ],
   "starter": {
+   "mirrorMargins": true,
    "evenFooter": "left",
    "running": {
     "odd": "{title}",
@@ -39459,7 +40770,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "top": 25,
+    "bottom": 25
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -39489,9 +40817,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ustb-graduate-thesis",
@@ -39525,6 +40851,7 @@
    "dataset_pdf"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "北京科技大学硕士学位论文",
     "even": "{title}"
@@ -39550,16 +40877,36 @@
   "cover": {
    "mode": "measured",
    "front": 6,
-   "end": 1,
+   "end": 2,
    "sensitiveEnd": [
-    0
+    0,
+    1
    ],
-   "numberedEnd": 1,
+   "numberedEnd": 2,
+   "recto": true,
    "variants": [
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 40,
+    "right": 30
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 40,
+    "right": 30
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -39583,10 +40930,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ustb-humanities-law-masters-thesis",
@@ -39617,6 +40961,7 @@
    "duplex"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "北京科技大学硕士学位论文",
     "even": "{title}"
@@ -39641,16 +40986,36 @@
   "cover": {
    "mode": "measured",
    "front": 6,
-   "end": 1,
+   "end": 2,
    "sensitiveEnd": [
-    0
+    0,
+    1
    ],
-   "numberedEnd": 1,
+   "numberedEnd": 2,
+   "recto": true,
    "variants": [
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 40,
+    "right": 30
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 40,
+    "right": 30
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -39674,10 +41039,7 @@
    }
   },
   "citationStyle": "cn-39cb280966de",
-  "review": [
-   "文后有动态栏目或带页码的附页",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ustb-regular-undergraduate",
@@ -41235,6 +42597,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "evenFooter": "left",
    "running": {
     "odd": "第 {number} 章 {chapter}",
@@ -41263,7 +42626,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 30,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 30
+   },
    "roles": {
     "heading1": {
      "before": 16,
@@ -41283,9 +42663,7 @@
    }
   },
   "citationStyle": "cn-01cbd2604a93",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "xidian-academic-thesis-zh",
@@ -41315,6 +42693,7 @@
    "statement_pdf_pages"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "第{cnNumber}章{chapter}",
     "even": "西安电子科技大学硕士学位论文"
@@ -41347,7 +42726,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 30,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 30
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -41369,9 +42765,7 @@
    }
   },
   "citationStyle": "cn-ab046089710a",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "xidian-professional-thesis-zh",
@@ -41401,6 +42795,7 @@
    "statement_pdf_pages"
   ],
   "starter": {
+   "mirrorMargins": true,
    "running": {
     "odd": "第{cnNumber}章{chapter}",
     "even": "西安电子科技大学硕士学位论文"
@@ -41433,7 +42828,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 20,
+    "left": 30,
+    "right": 25
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "bottom": 20,
+    "left": 30
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -41455,9 +42867,7 @@
    }
   },
   "citationStyle": "cn-ab046089710a",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "xjau-undergraduate-thesis",
@@ -42320,7 +43730,22 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 30,
+    "right": 25
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25
+   },
    "rules": {
     "page": {
      "header": {
@@ -42340,9 +43765,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "xzit-2027-undergraduate-thesis",
@@ -42946,6 +44369,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "running": {
     "odd": "云南大学硕士学位论文",
     "even": "{chapter}"
@@ -42974,7 +44398,29 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 35,
+    "right": 25
+   },
+   "mirror": true
+  },
+  "inactiveGraphics": [
+   "back-cover.png",
+   "cover-brand.png",
+   "cover-wordmark.png"
+  ],
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 35
+   },
    "roles": {
     "heading1": {
      "before": 8,
@@ -42991,10 +44437,7 @@
    }
   },
   "citationStyle": "cn-8f69049a874d",
-  "review": [
-   "原包未找到以下图片",
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ynu-standard-undergraduate-thesis",
@@ -43028,6 +44471,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "mirrorMargins": true,
    "folioRule": {
     "pattern": "第{page}页（共{last}页）"
    },
@@ -43059,7 +44503,23 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 27,
+    "left": 30,
+    "right": 20
+   },
+   "mirror": true
+  },
   "design": {
+   "margins": {
+    "right": 20
+   },
    "roles": {
     "heading1": {
      "before": 8,
@@ -43076,9 +44536,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "ysu-graduate-thesis",
@@ -44205,6 +45663,7 @@
   "starter": {
    "abstract": true,
    "english": true,
+   "resultsSection": true,
    "running": {
     "odd": "{cnNumber}{chapter}",
     "even": "{cnNumber}{chapter}"
@@ -44263,9 +45722,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "文后有动态栏目或带页码的附页"
-  ]
+  "review": []
  },
  {
   "id": "zjnu-undergraduate-thesis-en",
@@ -44737,7 +46194,25 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   }
+  },
   "design": {
+   "margins": {
+    "top": 25.4,
+    "bottom": 25.4,
+    "left": 31.7,
+    "right": 31.7
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -44759,9 +46234,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "zjut-physics-undergraduate-thesis",
@@ -44815,7 +46288,24 @@
     "standard"
    ]
   },
+  "frame": {
+   "paper": {
+    "width": 210,
+    "height": 297
+   },
+   "margins": {
+    "top": 30,
+    "bottom": 25,
+    "left": 25,
+    "right": 20
+   }
+  },
   "design": {
+   "margins": {
+    "bottom": 25,
+    "left": 25,
+    "right": 20
+   },
    "roles": {
     "body": {
      "lineSpacing": {
@@ -44854,9 +46344,7 @@
    }
   },
   "citationStyle": "china-national-standard-gb-t-7714-2015-numeric",
-  "review": [
-   "存在动态页面设置"
-  ]
+  "review": []
  },
  {
   "id": "zjxz-2027-humanities-undergraduate-thesis",
@@ -45209,6 +46697,14 @@
    "attendance"
   ],
   "starter": {
+   "intro": {
+    "odd": "{title}",
+    "even": "{chapter}"
+   },
+   "running": {
+    "odd": "{title}",
+    "even": "第{cnNumber}章{chapter}"
+   },
    "bibliographySize": 12,
    "footnoteSize": 9,
    "contentsDepth": 3,
@@ -45257,9 +46753,7 @@
    }
   },
   "citationStyle": "cn-39cb280966de",
-  "review": [
-   "动态或图文页眉"
-  ]
+  "review": []
  },
  {
   "id": "zufe-2027-undergraduate-thesis",

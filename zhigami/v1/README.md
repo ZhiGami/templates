@@ -13,10 +13,14 @@
 - starter.opening 的 inline 表示题名、作者与摘要同页，contents 表示目录先行，abstract 表示摘要先行。按 slots 原顺序查 [栏目词表](sections.json)，scope 为 blind 时对应匿名栏目，unspecified 不推断适用版本，review 需查原包。栏目名称不授予隐去作者或代填声明的权限。
 - profiles 的 header 和 footer 是测量得到的位置与内容，roman 为前置页码候选。starter.running 的 odd、even 对应正文奇偶页。{title}、{chapter}、{number}、{cnNumber}、{page} 依次表示题名、章名、阿拉伯章号、中文章号、页码。章号按正文一级标题更新。evenFooter 指定偶数页页码对齐方式。分段页眉和镜像页码限 Word。旧客户端不应套用不认识的字段，仍可使用原包。
 - headerImages 对应当前 ZIP 的 PNG 或 JPEG。file 是包内路径，x、y 是距页面左上角的点数，w、h 为宽高。只允许经过本地核对的资源。starter.mixedHeader 开启图文共存，headSides 为奇偶页文字对齐位置。profiles.line 是横线粗细的候选值，blankHead、blankFoot 指探测中未见重复文字，仍应保留装饰线和明确的静态设置。
-- starter.folioRule.pattern 含一个 {page}，可用 {last} 引用最后一段可编辑内容所在的页码。全文件物理页数另用 {pages}。continuous 表示正文接续前置页的阿拉伯数字。页眉带 {page} 时不再重复输出页脚页码。
+- starter.folioRule.pattern 含一个 {page}，可用 {last} 引用最后一段可编辑内容所在的页码。全文件物理页数另用 {pages}。continuous 表示正文接续前置页的阿拉伯数字。页眉带 {page} 时，除指定章首页的规则外，不重复输出页脚页码。
 - starter.referenceSection 指定 Word 结构化文献的另页标题。cover.backArt 表示识别到封底图。cover.numberedEnd 表示从附页开头接续编页的张数，在 profiles.cover.numberedEnd 下另存 count 和探针数值 first，仅用于定位并移除原图中的试排页码。sensitiveEnd 是需要复核个人资料、签字与授权的附页下标，从 0 开始，不构成匿名安全保证。
+- frame 保存三组相邻页实测一致的正文纸张和页边距，单位毫米。mirror 为真时，margins 的左右值指奇数页，偶数页交换。starter.mirrorMargins 与 evenFooter 各自控制内外边距和页码位置。更改条件后须重新确认，未验证的动态设置仍提示核对。
+- starter.running 中的 {author}、{department} 由项目可见封面填写，目录不含作者和学号。intro 的 odd、even 指定绪论或引言例外。omitFirst 隐藏章首页页眉。firstMode 为 footer 时章首页在页脚印号，续页改在页眉。zero 表示正文首页页码从零起，首面省去页眉。
+- starter.trailingAbstract 为 english 或 both 时，英文或中英文摘要位于正文后，resultsSection 提供可填写的成果栏目。cover.restart 让固定附页从 1 计数，cover.recto 让各表单从奇数页开始。backLabel 是已验证的固定封底文字。profiles 的 numberedEnd 保留原始测量依据。
+- inactiveGraphics 列出当前固定条件下未启用且原包未附带的图片。它们没有被补入 ZIP。重新启用对应条件时要检查资源，未知条件和实际引用缺图不得免检。
 - review 列出未确认的页带、动态栏目和缺图等情况。profiles 是识别依据，实际设置以分类文件中的 starter、cover、design 和 review 为准。ZIP 和目录均不授予执行权限。
 
 ## 更新
 
-使用同一组本机可信 ZIP。以 probe-oni-pages.py 分别生成 base、--alternate 和 --chapters 三组实排，覆盖字段替换、有无英文题名、真实跨章与每章连续三页。通过 build-oni-profiles.mjs 生成本地索引，核对后使用 verify-oni-catalog.mjs 和 export-oni-overlay.mjs 生成并验证全部分类。按 ID 与 SHA-256 绑定，原包更新后重新测量。不要提交用户文件、测试稿或截图。
+使用同一组本机可信 ZIP。以 probe-oni-pages.py 分别生成 base、--alternate 和 --chapters 三组实排，覆盖字段替换、有无英文题名、真实跨章与每章连续三页。用 list-oni-frames.mjs 筛选动态设置，再对该清单执行三组 --geometry --only 探测，依次生成 frame-base、frame-alt、frame-chapters 的 JSONL。通过 build-oni-profiles.mjs 生成本地索引，核对后使用 verify-oni-catalog.mjs 和 export-oni-overlay.mjs 生成并验证全部分类。按 ID 与 SHA-256 绑定，原包更新后重新测量。不要提交用户文件、测试稿或截图。

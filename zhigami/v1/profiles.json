@@ -547,6 +547,18 @@
    "hash": "14390ddf65b69af51a4fa46d5240be341211d345c95eb5dd301674b6df2ce4ba",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 25,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3
@@ -780,6 +792,18 @@
    "hash": "4d877b69a27e53f4a1c5dcd1857fc7159d0f2b2bc43b15bb082beebfa680ce73",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -1001,6 +1025,18 @@
    "hash": "521140ab8b2d899c6d9d17bc77ef1f35357e2f66837209e30efaaf614abba920",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4,
@@ -1156,6 +1192,19 @@
    "hash": "0803f59fb7c3ded1209a0c1e1fa4ac8c6e3661bfc7ce219b9e66ce66a1f26813",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
     "rest": 7
@@ -1187,6 +1236,18 @@
    "hash": "93317f8e5cb11af9184e0694e9f1c4b137ca39cff11cf8f5d8a5b3a24697e10e",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 31.75,
+     "right": 31.75
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3
@@ -1206,6 +1267,18 @@
    "hash": "19e7fcb38f72ca209b59470931352bc3caeb0db0254a85518389d79a52b86005",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 31.75,
+     "right": 31.75
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3
@@ -1278,6 +1351,19 @@
    "hash": "310a4ca8c0cf31d9001884dd19f1d00daa54bac0b497a64789920ff40a1ec258",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 30,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -1296,6 +1382,19 @@
    "hash": "53fa6f7d43467ab16edbb9566ca2827fd6ef4009e77f4276ff80428a683ee77f",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 30,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -1619,13 +1718,33 @@
    "header": [
     "center",
     "首都医科大学硕士学位论文"
-   ]
+   ],
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "folioRule": {
+    "pattern": "{page}",
+    "continuous": true
+   }
   },
   {
    "id": "ccnu-doctoral-thesis",
    "hash": "6857e28acdc67f879168744f277e305e3f09b3ea923c9d86688e5c3244bf2592",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 39,
+     "bottom": 35,
+     "left": 29,
+     "right": 29
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4
@@ -1648,6 +1767,18 @@
    "hash": "7498cfd7f9f76aff0e386839314a513da2787487e40806ed9d2d9e9e59d7650c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 39,
+     "bottom": 35,
+     "left": 28,
+     "right": 30
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4
@@ -1691,6 +1822,19 @@
    "hash": "b311416c1fc9f2b0c62d235f9348aaf45475e9ae0c3f42ffd6f0a115345aa348",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 297,
+     "height": 210
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 5
@@ -1863,6 +2007,18 @@
    "hash": "a82f0273702ef9fa177a4de075e584a6cbf994a96ff99ee035ee97f5f3131cd4",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -1908,6 +2064,18 @@
    "hash": "9a700f1efd7093279e1153d5946be257f3858d579e08d0d89b1bfc718f17da4f",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 29,
+     "left": 28,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -2737,6 +2905,19 @@
    "hash": "57eafd2668778444d9c2092f5ead174717138e98464487f8ecceffe9d48fb0ae",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 8,
     "rest": 4,
@@ -2780,6 +2961,18 @@
    "hash": "ffcc3b904c00557b8b14397611ac947bc39082c7fd732665d49b3d5e55a35d67",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4,
@@ -2820,6 +3013,19 @@
    "hash": "ef5ab11474aa8c6b5532f9e7d398433d6749072a35e5bbb75533efd4802dc846",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 40,
+     "left": 35,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 5,
@@ -2981,6 +3187,18 @@
    "hash": "fa317b04455ebe9f14516292f92838feae0b5d152533ad4bd50828a97d933a9b",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 30,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -3087,6 +3305,10 @@
     "right",
     "{page}"
    ],
+   "running": {
+    "odd": "中国地质大学学士学位论文",
+    "even": "{author}：{title}"
+   },
    "line": 1
   },
   {
@@ -3130,6 +3352,18 @@
    "hash": "999b5c945551276742ec94c1d81305abf6cf4e7b1251df96e54a2ad2521972d8",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 31.75,
+     "right": 31.75
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -3244,7 +3478,15 @@
     "center",
     "{page}"
    ],
-   "roman": "upperRoman"
+   "roman": "upperRoman",
+   "running": {
+    "odd": "中国石油大学（北京）硕士学位论文",
+    "even": "第{number}章{chapter}"
+   },
+   "intro": {
+    "odd": "中国石油大学（北京）硕士学位论文",
+    "even": "引言"
+   }
   },
   {
    "id": "cup-beijing-undergraduate-2027",
@@ -3669,6 +3911,18 @@
    "hash": "236554ddd34e69026c10356ef34a01fd893772d5b6070d75ec49e9b0450efbad",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -3677,7 +3931,15 @@
     "center",
     "{page}"
    ],
-   "line": 1
+   "running": {
+    "odd": "东华理工大学毕业论文　{chapter}",
+    "even": "东华理工大学毕业论文　{chapter}"
+   },
+   "line": 1,
+   "intro": {
+    "odd": "东华理工大学毕业论文　引言",
+    "even": "东华理工大学毕业论文　引言"
+   }
   },
   {
    "id": "edinburgh-pgr-thesis",
@@ -3928,7 +4190,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "第{cnNumber}章{chapter}",
+    "even": "福建师范大学（{author}）硕士学位论文"
+   }
   },
   {
    "id": "fjnu-mfa-thesis",
@@ -3942,7 +4208,11 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "福建师范大学{author}硕士学位论文",
+    "even": "福建师范大学{author}硕士学位论文"
+   }
   },
   {
    "id": "fjnu-undergraduate-thesis",
@@ -3961,7 +4231,6 @@
      0
     ]
    },
-   "trailingReview": true,
    "blankHead": true,
    "footer": [
     "center",
@@ -3970,7 +4239,8 @@
    "folioRule": {
     "pattern": "{page}",
     "continuous": true
-   }
+   },
+   "trailingAbstract": "english"
   },
   {
    "id": "fjny-off-campus-internship-inspection-record",
@@ -4173,7 +4443,16 @@
     "front": 1,
     "rest": 4,
     "contentsFirst": true
-   }
+   },
+   "running": {
+    "odd": "{page}",
+    "even": "{page}　第{cnNumber}章{chapter}"
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "firstMode": "footer"
   },
   {
    "id": "fuji-technology-press-four-journals-word-en-submission",
@@ -4370,6 +4649,10 @@
     "center",
     "{page}"
    ],
+   "running": {
+    "odd": "广东财经大学{department}　{title}",
+    "even": "广东财经大学{department}　{title}"
+   },
    "line": 1
   },
   {
@@ -4531,6 +4814,10 @@
     "{page}"
    ],
    "roman": "upperRoman",
+   "running": {
+    "odd": "广西科技大学本科毕业设计（论文）",
+    "even": "{author}　{title}"
+   },
    "line": 0.5
   },
   {
@@ -4826,6 +5113,18 @@
    "hash": "a381ee7dd3bd3a2ff34ad68e8f94e25152e021b554c9b445943c3ca0bb165368",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -4841,6 +5140,18 @@
    "hash": "7c737440266786b408cc7f0abb527b64511eef595e3846b5f453efcbdf655768",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 40,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -4852,6 +5163,9 @@
    "footer": [
     "center",
     "{page}"
+   ],
+   "inactiveGraphics": [
+    "wordmark.png"
    ]
   },
   {
@@ -4878,6 +5192,18 @@
    "hash": "857d445c43cea4e399c412a59e2ccff893ca3c9f5ae89109e851d66c2639b5a6",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 40,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -4932,11 +5258,11 @@
     "front": 2,
     "rest": 4
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "trailingAbstract": "english"
   },
   {
    "id": "hebtu-physical-education-graduate-proposal",
@@ -5419,6 +5745,18 @@
    "hash": "b1fe84cd57ede5fe17766c7800a87193445dfcbe9e520b3eeabea4895e4b68c6",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 25,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 5,
@@ -5515,7 +5853,8 @@
     "rest": 3
    },
    "line": 1.5,
-   "blankFoot": true
+   "blankFoot": true,
+   "blankHead": true
   },
   {
    "id": "hntou-english-undergraduate-thesis",
@@ -5688,6 +6027,18 @@
    "hash": "1f85aa12e73ce37206808ca34c4349a0243f45508870bf5c6efad4109b0d8dbf",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 28,
+     "left": 25,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -5714,6 +6065,18 @@
    "hash": "b007bae61d817ef23b1ef0089b1a1d056aa9610371cf0840d3407e0b6f35cbc6",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 28,
+     "left": 25,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -5762,6 +6125,18 @@
    "hash": "24f1610bd8d6b89f92ae268e1e212e8930cb8348d53bc17f2b33b80d935333b8",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 182,
+     "height": 257
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -6144,6 +6519,18 @@
    "hash": "370216132d34cee2b4016905e5a025fe41d944164ae729392b80533e394ec9f1",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 30,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4,
@@ -6246,6 +6633,19 @@
    "hash": "e4138456b2eb7ae77d881eb356d960f1729749963fb1397cdcb126eb5c7768d5",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 32,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 3,
     "rest": 4,
@@ -6724,6 +7124,19 @@
    "hash": "2637a32efb076e320737a6a4b89006daada3205d97478e6291b9bc5378e00044",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -6811,9 +7224,17 @@
    "version": "2026.12.22",
    "cover": {
     "front": 1,
-    "rest": 5
+    "rest": 4,
+    "end": 1,
+    "numberedEnd": {
+     "count": 1,
+     "first": 1,
+     "restart": true
+    },
+    "sensitiveEnd": [
+     0
+    ]
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -6825,6 +7246,18 @@
    "hash": "5b96d461ac79cbb94146b31a17a9f48c17c3eb28b9b0fe3baf4b767fb3aa7b14",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 26,
+     "right": 26
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -6923,6 +7356,19 @@
    "hash": "c4d4edb9d19f4a8cd1b640f7d555e0ec86e6f13e75ba0360037f79236c7f9140",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -7003,6 +7449,18 @@
    "hash": "7f16e8a528a60d62d66b9b1350811faade51256aa36836f3652b043321e415b2",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -7489,6 +7947,19 @@
    "hash": "9fd6e6439896f86e6ffc96496220136e346a98bc66e6e7f625d7e9b81aa7e48c",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 28,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 5,
@@ -7683,7 +8154,12 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   },
+   "omitFirst": true
   },
   {
    "id": "kinesiology-zagreb-en-submission",
@@ -7802,6 +8278,14 @@
     "front": 1,
     "rest": 4,
     "contentsFirst": true
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "folioRule": {
+    "pattern": "{page}",
+    "continuous": true
    }
   },
   {
@@ -7926,6 +8410,18 @@
    "hash": "c2a1038fe210282cebeaf1f9951049639a1f0cc3ed5e031e7773264fc4673b59",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 30,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -7941,6 +8437,18 @@
    "hash": "261e700f46e7b9dc0b4b262bd6fb3925421d50a92afb54831b3b00d5aee62676",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -7960,7 +8468,6 @@
     "front": 3,
     "rest": 4
    },
-   "trailingReview": true,
    "evenFooter": "left",
    "footer": [
     "right",
@@ -7971,7 +8478,8 @@
     "odd": "第 {number} 章　{chapter}",
     "even": "辽宁大学博士学位论文"
    },
-   "line": 1
+   "line": 1,
+   "trailingAbstract": "both"
   },
   {
    "id": "lszjy-continuing-graduation-practice-monthly",
@@ -8084,6 +8592,18 @@
    "hash": "3824042323d1d9141f138026f501a6419c80e52005335d9fc8d923a9c28ebfa3",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 40,
+     "right": 15
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 6,
@@ -8311,6 +8831,19 @@
    "hash": "1683c3d042ee70e8e09b9000413749086e185fb1dcadee8351d6fdb7bc17a72a",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
     "rest": 4,
@@ -8528,6 +9061,10 @@
     "{page}"
    ],
    "roman": "lowerRoman",
+   "running": {
+    "odd": "{title}",
+    "even": "宁波大学{department}本科毕业设计（论文）"
+   },
    "line": 1
   },
   {
@@ -8613,6 +9150,19 @@
    "hash": "fb02aaa8f7712349da93a4438c124271ca9cb940b1b83744e0df3820b40d527b",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -8656,6 +9206,18 @@
    "hash": "433ce2f282ab7fceb62d012a1be52a30be67d203cc955e5c776487e238f782b0",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 36.7,
+     "right": 26.7
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -8675,10 +9237,26 @@
    "hash": "6b572cc42d509c5ec2c5da3cbf33a3e305bf54634222e1f0deb81b68665e771d",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 38,
+     "bottom": 38,
+     "left": 32,
+     "right": 32
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
    },
+   "inactiveGraphics": [
+    "seal.png",
+    "wordmark.png"
+   ],
    "line": 1,
    "footer": [
     "center",
@@ -8837,9 +9415,14 @@
    "version": "2026.12.22.2",
    "cover": {
     "front": 2,
-    "rest": 7
+    "rest": 5,
+    "backLabel": "勤奋创新为人师表",
+    "end": 2,
+    "numberedEnd": {
+     "count": 1,
+     "first": 5
+    }
    },
-   "trailingReview": true,
    "header": [
     "center",
     "东北师范大学学士学位论文"
@@ -8882,9 +9465,10 @@
    "version": "2026.12.22",
    "cover": {
     "front": 2,
-    "rest": 6
+    "rest": 5,
+    "backLabel": "勤奋创新为人师表",
+    "end": 1
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -9474,6 +10058,18 @@
    "hash": "91b3aaa16ad66e7b230ce938a5a36c30465b07321f5caaeddb2e59796a31bb23",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 25,
+     "right": 15
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -9493,6 +10089,18 @@
    "hash": "2471273edb431f9c694a51bd29d6e98cd5feb487d8cf5acccba07478ea3fb6ff",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -9547,6 +10155,18 @@
    "hash": "9e716357e572fdbc076496cc768d7ec993760ec395da2932c62b202b10bfe95a",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 25,
+     "right": 15
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -9615,6 +10235,19 @@
    "hash": "b777db1e6827de9087947f03293b7cd3776368c4be7aedbe14941a46d35942c1",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 5
@@ -9944,7 +10577,6 @@
     "artEnd": true,
     "end": 1
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -10013,6 +10645,19 @@
    "hash": "3c40bf2f3c3a8e36a883b83d26cd5efe19c7e19b1d53d4c4517af199ba82901c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 45,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -10077,6 +10722,18 @@
    "hash": "ff5d1709813e5f75c5630f8e47e0bae11d349a07724507ffa6b36aee50cff95c",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4,
@@ -10267,6 +10924,18 @@
    "hash": "d7ea3893298919e807cef3a7be08ddc97407c33e3bf7a5a8847feb23a27f3092",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 31,
+     "bottom": 37,
+     "left": 34,
+     "right": 24
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3,
@@ -10284,6 +10953,18 @@
    "hash": "2adc35b3d184417209944a704d04d0d975de1803ee575b43d988ae8b06bbf52b",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 32,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3
@@ -10389,7 +11070,11 @@
     "center",
     "{page}"
    ],
-   "roman": "upperRoman"
+   "roman": "upperRoman",
+   "running": {
+    "odd": "",
+    "even": "北京大学硕士学位论文"
+   }
   },
   {
    "id": "plos-one-manuscript",
@@ -10817,6 +11502,18 @@
    "hash": "d5d19c91d580f1ef32915896fbd7416b86e9d74190b263e593e9946906c6ea8d",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 25,
+     "left": 27.5,
+     "right": 27.5
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 2
@@ -10854,6 +11551,18 @@
    "hash": "21789d7618a9e37e73c0d1bab24e10ea4b6d7719e0a830f8680b7c0e7925d49f",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 35,
+     "bottom": 25,
+     "left": 35,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3,
@@ -11329,6 +12038,18 @@
    "hash": "3c2301ea77b418b06159912fb409d3a857ebdf4133518b58e627391e19765ff4",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 420,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 25,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4
@@ -11461,6 +12182,18 @@
    "hash": "b158d917c29d53aa057146d73b4969ad46c18f18d3501e5c3feeb6aefa4c7c4a",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 30,
+     "right": 30
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3
@@ -11566,6 +12299,19 @@
    "hash": "18e6913e8b537728f23340b481cf4ec1e6ecd7c7e89c2958d4d93b023549089b",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 20,
+     "left": 30,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
     "rest": 5,
@@ -11579,7 +12325,15 @@
     "center",
     "{page}"
    ],
-   "roman": "upperRoman"
+   "roman": "upperRoman",
+   "running": {
+    "odd": "山东科技大学法学硕士学位论文　{number}.{chapter}",
+    "even": "山东科技大学法学硕士学位论文　{number}.{chapter}"
+   },
+   "intro": {
+    "odd": "山东科技大学法学硕士学位论文　0.{chapter}",
+    "even": "山东科技大学法学硕士学位论文　0.{chapter}"
+   }
   },
   {
    "id": "sdut-computing-undergraduate-thesis",
@@ -11614,6 +12368,18 @@
    "hash": "1ef1c6f9ab169a1d89c02df750cf54333e5236cbdcead6987ab9e49afb51386c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 20,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4
@@ -11633,6 +12399,18 @@
    "hash": "bcec24d284abff2f44ef141e0f8a66527774eaf1569160eaf109fe04a73c1206",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 25,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4,
@@ -11720,6 +12498,18 @@
    "hash": "1bdafd276c193e62d7c459d244e22cc6f6e24397088670042036ec5f11d41818",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 31.7,
+     "right": 31.7
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 5
@@ -11747,6 +12537,18 @@
    "hash": "84c071dca86ba6a513af3edff485e4f34eb63928b8139f529f27cb651f525850",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 34,
+     "bottom": 25.4,
+     "left": 31.7,
+     "right": 31.7
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4
@@ -12103,6 +12905,18 @@
    "hash": "6276e52b5954b5c6da497e07800a01b4b90c9c42977d9e30612ad8901ef71b95",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 27,
+     "bottom": 23,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -12124,6 +12938,18 @@
    "hash": "a0506e3301b220e27fe67ce91b298ce4a89eb087df1f9ecc3e3be17ef2e7e75c",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 27,
+     "bottom": 23,
+     "left": 32,
+     "right": 32
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4,
@@ -12483,6 +13309,18 @@
    "hash": "2e9958438b820019016540ac254020703bffcc2706a3adec4893bfee623ced2e",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 190,
+     "height": 260
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 30,
+     "left": 30,
+     "right": 30
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3
@@ -12571,6 +13409,18 @@
    "hash": "d8308ab906f10293d11ee8bf5554bcce99bca4f5cc59b708894f2726501efc82",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 215.9,
+     "height": 279.4
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 38.1,
+     "right": 25.4
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3
@@ -12937,6 +13787,18 @@
    "hash": "c2e6c8e36877d032611d8963283d6dd2da3dbd0ea746fd9fd639fdbbe2b2b72f",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 4,
@@ -12958,6 +13820,18 @@
    "hash": "7b02bc8bbc9e6ff7d1f4cbe0061c1cd4ce84d8e68050721fce42ebc999d48ddd",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 5,
@@ -12978,6 +13852,18 @@
    "hash": "ab9e200bb308c155764444fcf45f84ac596fd9801c11cc047644ada5f269aa3b",
    "purpose": "thesis",
    "version": "2026.12.22.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -13089,6 +13975,18 @@
    "hash": "6ef7e97ba3c3942bf4f5cb45426fe46da2181585c2d191ddf0f9e8e45ffeaa97",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 19.39,
+     "bottom": 27.48,
+     "left": 27.25,
+     "right": 7.36
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3,
@@ -13164,6 +14062,18 @@
    "hash": "70936e8e83ca4e7df38f39ce8c1f26c43a536a9cf45eb9c665dfa8121a2c6fc6",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 25,
+     "right": 20
+    }
+   },
    "opening": "inline",
    "footer": [
     "right",
@@ -13205,6 +14115,18 @@
    "hash": "64a5fb4dde8d0cad50a8941b0e37fce8c8f145de8cfcd40c56392cdda072eae3",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 19.385,
+     "bottom": 27.481,
+     "left": 27.252,
+     "right": 7.355
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -13227,6 +14149,18 @@
    "hash": "d11aa81a3575796e0e704ee0433c588275c721a7f7914ebfa32cded38e5fc4a9",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 19.385,
+     "bottom": 27.481,
+     "left": 27.252,
+     "right": 7.355
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 3,
@@ -13279,6 +14213,19 @@
    "hash": "d7080ad93f1efa3acb1dc61f1de9b042fc3d1de9433ee3a3bbeffaa4d3fadb28",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 27,
+     "left": 32,
+     "right": 28
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -13307,6 +14254,19 @@
    "hash": "e45354ac77aa50a5abb4b8d1129729a1e6ab87862942059fc73dce6342ff40cf",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 27,
+     "left": 32,
+     "right": 28
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -13323,6 +14283,19 @@
    "hash": "e70881cb7faa2f9beb3535f539e79918dbb48d1f67b22e094c500a9c9ec71526",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 28,
+     "bottom": 27,
+     "left": 32,
+     "right": 28
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -13540,6 +14513,18 @@
    "hash": "6f488cb931378170a5e06703d84bf26f788185d6c09125aa2ad10c32d8db9cd4",
    "purpose": "thesis",
    "version": "2.0.0",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 27,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 1,
     "rest": 4
@@ -13583,7 +14568,16 @@
     "front": 5,
     "rest": 4
    },
-   "line": 1.5
+   "line": 1.5,
+   "running": {
+    "odd": "天津工业大学继续教育本科生毕业论文",
+    "even": "天津工业大学继续教育本科生毕业论文"
+   },
+   "footer": [
+    "center",
+    "{page}"
+   ],
+   "firstMode": "zero"
   },
   {
    "id": "tianjin-university-of-sport-journal-cn-submission",
@@ -13621,7 +14615,15 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{cnNumber}、{chapter}",
+    "even": "{cnNumber}、{chapter}"
+   },
+   "intro": {
+    "odd": "{chapter}",
+    "even": "{chapter}"
+   }
   },
   {
    "id": "tju-earth-graduate-thesis",
@@ -13676,7 +14678,11 @@
    "footer": [
     "center",
     "-{page}-"
-   ]
+   ],
+   "running": {
+    "odd": "铜陵学院毕业论文（设计）",
+    "even": "{author}：{title}"
+   }
   },
   {
    "id": "tmlr",
@@ -13846,6 +14852,19 @@
    "hash": "324b3009aaeb1861cbfc8ec7f5d517e9dd8030e5c8df604edddc8867509cd7cb",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 22,
+     "bottom": 29.7,
+     "left": 21,
+     "right": 31.5
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -13854,7 +14873,12 @@
    "footer": [
     "left",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{number}.{chapter}",
+    "even": "{number}.{chapter}"
+   },
+   "omitFirst": true
   },
   {
    "id": "tudelft-doctoral-dissertation",
@@ -13938,6 +14962,18 @@
    "hash": "9de544d8f804f8f630b28f50c1d3adf135d3ffd229c89e7cfe3767fb43a7bcdd",
    "purpose": "thesis",
    "version": "2026.12.16.3",
+   "frame": {
+    "paper": {
+     "width": 215.9,
+     "height": 279.4
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 25.4,
+     "right": 25.4
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 5,
@@ -13955,6 +14991,18 @@
    "hash": "7e08121fa23af9c7fb5a9f31c3b2e8cbbc84857544af7573b2fda645738c31f8",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 215.9,
+     "height": 279.4
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 25.4,
+     "right": 25.4
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 5,
@@ -14022,6 +15070,18 @@
    "hash": "8b16fac20f8e467b1617f801fba74cb0c74bfb9a0bda82455993399ad71e0ddc",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 20,
+     "bottom": 20,
+     "left": 40,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -14133,6 +15193,18 @@
    "hash": "273e495602d042741939ab37c438d9d0a0251d8d528403bcd676a94b6eb55bce",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 29.525,
+     "left": 25,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -14154,6 +15226,19 @@
    "hash": "f8167d7abe4ea4f87e56c61ce7b91e8e041cfb74d81f99bc801b44e1351e1f5c",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 40,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
     "rest": 6
@@ -14171,6 +15256,18 @@
    "hash": "90d12ecf04d3b6c0de31c0d90338b6c34a26bc5a83a1efd4b1c56bb6ad0056e5",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 215.9,
+     "height": 279.4
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 25.4,
+     "right": 25.4
+    }
+   },
    "cover": {
     "front": 2,
     "rest": 3
@@ -14387,6 +15484,19 @@
    "hash": "9343d1fe2c90203822f7dcd469ee2dd4ef6049b9cd42b22c4089d3daeb6a0583",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 4,
     "rest": 7
@@ -14407,19 +15517,33 @@
    "hash": "fda3d5b1750623e44213fbb6736bf124dc5b0da8f970dd7080eaf570f35fe277",
    "purpose": "thesis",
    "version": "2026.12.18.2",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 40,
+     "right": 30
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
-    "rest": 10,
-    "end": 1,
+    "rest": 9,
+    "end": 2,
     "numberedEnd": {
-     "count": 1,
-     "first": 7
+     "count": 2,
+     "first": 5,
+     "recto": true
     },
     "sensitiveEnd": [
-     0
+     0,
+     1
     ]
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -14435,19 +15559,33 @@
    "hash": "f24d13240cdb7661c7f164cabc6a50e0167229fae471ef5a34ad842ba53efcfb",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 40,
+     "right": 30
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 6,
-    "rest": 10,
-    "end": 1,
+    "rest": 9,
+    "end": 2,
     "numberedEnd": {
-     "count": 1,
-     "first": 7
+     "count": 2,
+     "first": 5,
+     "recto": true
     },
     "sensitiveEnd": [
-     0
+     0,
+     1
     ]
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -15027,6 +16165,19 @@
    "hash": "ff8fd9236067e978445966ff1b22385e6893af107bf590e815cc47952d2d9cba",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 30,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 5,
     "rest": 4
@@ -15059,6 +16210,19 @@
    "hash": "d98be30ffb7303e49f1ff5a89e1216ede9f54a71b607439ff71e9d9e4ad24fbf",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 30,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 8,
     "rest": 7
@@ -15078,6 +16242,19 @@
    "hash": "cc590415848240d4ca84a222269384920fd68a6a17188c5a2e6ddc95021e2a58",
    "purpose": "thesis",
    "version": "2026.12.18",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 20,
+     "left": 30,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 8,
     "rest": 7
@@ -15308,6 +16485,18 @@
    "hash": "dd8e50e627b7663c2bbe7a7c0c313857d93c00fcaaaf0bb11425136d5578877b",
    "purpose": "thesis",
    "version": "2026.12.19",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 30,
+     "right": 25
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 3,
@@ -15475,6 +16664,19 @@
    "hash": "26a978fd2fb06cee78278840b785f8d4c83ac5c33e7caa2ee6ce5830a4d88f80",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 35,
+     "right": 25
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4
@@ -15487,13 +16689,31 @@
    "running": {
     "odd": "云南大学硕士学位论文",
     "even": "{chapter}"
-   }
+   },
+   "inactiveGraphics": [
+    "back-cover.png",
+    "cover-brand.png",
+    "cover-wordmark.png"
+   ]
   },
   {
    "id": "ynu-standard-undergraduate-thesis",
    "hash": "ff3fb777ba3f70bf5306d69c488984d158d55cee69cf263908315a0350426f78",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 27,
+     "left": 30,
+     "right": 20
+    },
+    "mirror": true
+   },
    "cover": {
     "front": 2,
     "rest": 4,
@@ -15846,7 +17066,6 @@
      1
     ]
    },
-   "trailingReview": true,
    "footer": [
     "center",
     "{page}"
@@ -15854,7 +17073,8 @@
    "running": {
     "odd": "{cnNumber}{chapter}",
     "even": "{cnNumber}{chapter}"
-   }
+   },
+   "resultsSection": true
   },
   {
    "id": "zjnu-physics-undergraduate-thesis-assignment",
@@ -15978,6 +17198,18 @@
    "hash": "85ae8240298a2a26648d4a83e7021a863a88ca9ab2a3de8be1a3cca517c88c07",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 25.4,
+     "bottom": 25.4,
+     "left": 31.7,
+     "right": 31.7
+    }
+   },
    "cover": {
     "front": 4,
     "rest": 5,
@@ -16003,6 +17235,18 @@
    "hash": "bbdf8df9e6e77f10130f398c652ce7208d4d812fbeae28614d708e5033132fd7",
    "purpose": "thesis",
    "version": "2026.12.22",
+   "frame": {
+    "paper": {
+     "width": 210,
+     "height": 297
+    },
+    "margins": {
+     "top": 30,
+     "bottom": 25,
+     "left": 25,
+     "right": 20
+    }
+   },
    "cover": {
     "front": 3,
     "rest": 4
@@ -16110,7 +17354,15 @@
    "footer": [
     "center",
     "{page}"
-   ]
+   ],
+   "running": {
+    "odd": "{title}",
+    "even": "第{cnNumber}章{chapter}"
+   },
+   "intro": {
+    "odd": "{title}",
+    "even": "{chapter}"
+   }
   },
   {
    "id": "zufe-2027-undergraduate-thesis",
